@@ -1,0 +1,1362 @@
+{
+  "entries": 226,
+  "failures": [],
+  "rows": [
+    {
+      "id": "PI-ACC-001",
+      "ok": true,
+      "backend": "native binary splitting with rational tail correction",
+      "steps": 5
+    },
+    {
+      "id": "PI-ACC-002",
+      "ok": true,
+      "backend": "native binary splitting with rational tail correction",
+      "steps": 5
+    },
+    {
+      "id": "PI-ACC-003",
+      "ok": true,
+      "backend": "native binary splitting with rational tail correction",
+      "steps": 5
+    },
+    {
+      "id": "PI-ACC-004",
+      "ok": true,
+      "backend": "native binary splitting with rational tail correction",
+      "steps": 5
+    },
+    {
+      "id": "PI-ACC-005",
+      "ok": true,
+      "backend": "native binary splitting with rational tail correction",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-001",
+      "ok": true,
+      "backend": "parallel native arctangent component sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-002",
+      "ok": true,
+      "backend": "parallel native arctangent component sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-003",
+      "ok": true,
+      "backend": "parallel native arctangent component sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-004",
+      "ok": true,
+      "backend": "parallel native arctangent component sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-005",
+      "ok": true,
+      "backend": "parallel native arctangent component sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-006",
+      "ok": true,
+      "backend": "parallel native arctangent component sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-007",
+      "ok": true,
+      "backend": "native rational-parameter finite sum",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-008",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-009",
+      "ok": true,
+      "backend": "parallel Euler component sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-010",
+      "ok": true,
+      "backend": "stable MPFR radical chain plus native finite sums",
+      "steps": 2
+    },
+    {
+      "id": "PI-ARC-011",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-012",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-013",
+      "ok": true,
+      "backend": "stable MPFR radical chain plus native finite sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-014",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-ARC-015",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-001",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-002",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-003",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-004",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-005",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-006",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-007",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-008",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-009",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-010",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-011",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-012",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-013",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-014",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-015",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-018",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-019",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-020",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-021",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-022",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-BIN-023",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-001",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-002",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-003",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-004",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-005",
+      "ok": true,
+      "backend": "compiled parallel compensated binary64",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-006",
+      "ok": true,
+      "backend": "MPFR roots and fused native arithmetic",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-007",
+      "ok": true,
+      "backend": "GMP integer matrix binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-008",
+      "ok": true,
+      "backend": "GMP integer matrix binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-CLS-009",
+      "ok": true,
+      "backend": "GMP integer matrix binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-CMP-001",
+      "ok": true,
+      "backend": "stable MPFR radical chain plus native finite sums",
+      "steps": 2
+    },
+    {
+      "id": "PI-CMP-002",
+      "ok": true,
+      "backend": "stable MPFR radical chain plus native finite sums",
+      "steps": 2
+    },
+    {
+      "id": "PI-DIG-001",
+      "ok": true,
+      "backend": "parallel native rational block sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-DIG-002",
+      "ok": true,
+      "backend": "parallel native rational block sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-DIG-003",
+      "ok": true,
+      "backend": "parallel native rational block sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-DIG-004",
+      "ok": true,
+      "backend": "parallel native rational block sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-DIG-005",
+      "ok": true,
+      "backend": "parallel native rational block sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-DIG-006",
+      "ok": true,
+      "backend": "parallel native rational block sums",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-001",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-002",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-003",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-004",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-005",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-006",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-007",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-008",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-009",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-010",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-011",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-012",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-013",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-014",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-015",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-016",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-017",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-018",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-019",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-020",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-021",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-022",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-023",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-024",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-025",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-026",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-027",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-028",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-029",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-030",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-031",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-032",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-033",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-034",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-035",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-036",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-037",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-038",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-039",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-040",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-041",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-042",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-043",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-044",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-045",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-046",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-047",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-048",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-049",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-050",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-051",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-052",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-053",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-054",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-055",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-056",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-057",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-058",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-059",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-060",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-061",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-062",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-063",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-064",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-065",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-066",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-067",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-068",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-069",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-070",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-071",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-072",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-073",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-074",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-075",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-076",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-077",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-078",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-079",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-080",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-081",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-082",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-083",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-084",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-085",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-086",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-087",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-088",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-089",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-090",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-091",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-092",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-093",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-094",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-095",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-096",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-097",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-098",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-099",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-100",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-101",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-102",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-103",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-104",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-105",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-106",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-107",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-108",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-109",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-110",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-111",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-112",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-113",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-114",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-115",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-116",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-117",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-118",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-119",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-120",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-121",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-122",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-123",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-124",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-125",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-126",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-127",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-128",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-129",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-130",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-131",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-132",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-133",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-134",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-135",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-136",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-137",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-138",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-139",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-140",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-141",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-142",
+      "ok": true,
+      "backend": "FLINT integer-polynomial binary splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-143",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-144",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-145",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-146",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-147",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-148",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-149",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-150",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-151",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-152",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-153",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-HYP-154",
+      "ok": true,
+      "backend": "FLINT finite contiguous sums with native splitting",
+      "steps": 5
+    },
+    {
+      "id": "PI-INT-001",
+      "ok": true,
+      "backend": "MPFR quadrature with native elementary functions",
+      "steps": 5
+    },
+    {
+      "id": "PI-INT-002",
+      "ok": true,
+      "backend": "MPFR quadrature with native elementary functions",
+      "steps": 5
+    },
+    {
+      "id": "PI-INT-003",
+      "ok": true,
+      "backend": "MPFR quadrature with native elementary functions",
+      "steps": 5
+    },
+    {
+      "id": "PI-INT-004",
+      "ok": true,
+      "backend": "MPFR quadrature with native elementary functions",
+      "steps": 5
+    },
+    {
+      "id": "PI-INT-005",
+      "ok": true,
+      "backend": "MPFR quadrature with native elementary functions",
+      "steps": 5
+    },
+    {
+      "id": "PI-ITR-001",
+      "ok": true,
+      "backend": "MPFR roots and fused native arithmetic",
+      "steps": 5
+    },
+    {
+      "id": "PI-ITR-002",
+      "ok": true,
+      "backend": "MPFR roots and fused native arithmetic",
+      "steps": 5
+    },
+    {
+      "id": "PI-ITR-003",
+      "ok": true,
+      "backend": "MPFR roots and fused native arithmetic",
+      "steps": 5
+    },
+    {
+      "id": "PI-ITR-004",
+      "ok": true,
+      "backend": "MPFR roots and fused native arithmetic",
+      "steps": 5
+    },
+    {
+      "id": "PI-ITR-005",
+      "ok": true,
+      "backend": "MPFR roots and fused native arithmetic",
+      "steps": 5
+    },
+    {
+      "id": "PI-PAR-001",
+      "ok": true,
+      "backend": "native finite rising factorials",
+      "steps": 5
+    },
+    {
+      "id": "PI-SAT-001",
+      "ok": true,
+      "backend": "GMP coefficient recurrence",
+      "steps": 5
+    },
+    {
+      "id": "PI-SAT-002",
+      "ok": true,
+      "backend": "FLINT exact polynomial convolution",
+      "steps": 5
+    },
+    {
+      "id": "PI-SAT-003",
+      "ok": true,
+      "backend": "GMP combinatorics and adjacent inner-term recurrence",
+      "steps": 5
+    }
+  ]
+}

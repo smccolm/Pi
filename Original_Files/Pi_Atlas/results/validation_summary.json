@@ -1,0 +1,29 @@
+{
+  "formulas": 58,
+  "profile_points": 464,
+  "tests": 14,
+  "browser": {
+    "entry_count": 58,
+    "latex_errors": [],
+    "javascript_errors": [],
+    "external_requests": [],
+    "mobile_overflow": false,
+    "parallel_calculation": true,
+    "live_compare": true,
+    "csv_export": 7,
+    "benchmark": true,
+    "hex_verified": true,
+    "report_status": 200
+  },
+  "runtime_dependency_check": "python -S: site packages disabled; CLI and test suite passed using bundled mpmath",
+  "native_platform_tested": "Linux x86-64; Windows launcher supplied, not executed on native Windows",
+  "cpu": "Intel Xeon Platinum 8573C; 9 logical CPUs reported; shared host",
+  "python": "3.12.16",
+  "authoring": {
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.8"
+  },
+  "report": "40-page native LaTeX PDF",
+  "precision_limit": 20000,
+  "parallel_backend": "Chudnovsky binary splitting, spawned processes"
+}

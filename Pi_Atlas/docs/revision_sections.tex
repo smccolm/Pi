@@ -1,0 +1,81 @@
+\section{Source coverage and admission rules}
+This edition contains @COUNT@ executable records in @FAMILIES@ mathematical families. It expands the first edition's implementation boundary through explicit source audits. The count is an outcome of those audits, not a target or a claim to enumerate every identity for $\pi$.
+
+Every entry has a displayed identity or limit, a finite approximation rule, a source locator, runnable arithmetic and numerical checks. A parameter preset or execution backend keeps the same identity ID. Exact normalized duplicates are merged. Different coefficient sequences or truncation rules can retain separate IDs even when transformations connect them; those relationships are stated. Historical priority is not inferred from the place where a formula was found.
+
+\begin{longtable}{@{}p{1.65in}p{4.95in}@{}}
+\toprule Source corpus & Coverage in this edition\\\midrule\endhead
+Ramanujan 1914 [S01] & All seventeen explicit series, equations 28--44, are implemented in a common normalization.\\
+Campbell--Cooper--Ye 2026 [S24] & All 168 rows of Tables 5--11 audited. There are 129 newly admitted records, 24 exact matches to existing records, 11 divergent ordinary series and four rows with undefined coefficients. The 153 convergent rows represent 153 distinct normalized records in this corpus.\\
+Bailey catalogue [S02] & All 72 numbered items classified in the coverage ledger. Implemented additions include Newton, inverse-binomial series, rational digit blocks and the nonic iteration. Remaining integrals, related regroupings and unresolved expressions are identified individually.\\
+Madhava correction study [S25] & Three historical corrections and two later continued-fraction extensions, all with explicitly defined truncations.\\
+Sun papers [S27--S29] & Six proved examples implemented, including rational-weight, trinomial and polynomial-convolution coefficients. The full theorem and conjecture lists remain a separate expansion task.\\
+NIST [S06, S19] & Inverse-trigonometric identities and two additional continued fractions.\\\bottomrule
+\end{longtable}
+
+The audit also distinguishes source formats. In [S24], Table 6, $\nu=13$, the HTML renders $\sqrt{1}$ followed by $3$. The original PDF, page 44, gives $\sqrt{13}$. The implementation uses the PDF reading and retains the discrepancy in the machine-readable audit. Its normalized series passes the same numerical checks as the other admitted entries.
+
+Two expressions in [S02], formulas 34 and 35, fail with the printed lower index $n=0$. Exact rational tail bounds prove that the resulting putative values of $\pi$ exceed 11 and 6, respectively; see \texttt{audit\_source\_expressions.py}. Both the author PDF and journal HTML were checked. Beginning at $n=1$ removes exactly the constant term and restores numerical agreement, but this possible repair is not silently substituted into the admitted catalogue. Formula 50 has a separate unresolved proof-status review. These are source-review issues, distinct from a valid slow series missing a runtime target.
+
+\subsection*{Search across periods and languages}
+The historical range extends from polygon methods through Kerala corrections, early European infinite series and products, nineteenth-century binomial identities, twentieth-century modular and AGM methods, and papers from 2020--2026. Dates attached to sources are distinguished from dates of first discovery.
+
+\begin{longtable}{@{}p{1.35in}p{5.25in}@{}}\toprule Route & What was actually examined\\\midrule\endhead
+English & Author papers, journal articles, arXiv manuscripts, DLMF and their reference trails.\\
+Latin & Euler's reciprocal-sum paper through its primary-text archive and translation [S30].\\
+Chinese & Liu Hui's circle-division commentary in a primary-text transcription [S31]; searches also led to Sun's English-language papers.\\
+French & UNISCIEL's series course [S32], including the integrated binomial identity implemented as PI-ARC-015.\\
+Japanese & The National Diet Library's Edo-mathematics catalogue as a discovery route. Original wasan manuscripts have not yet been independently examined.\\
+German and Russian & Native-language searches for continued fractions, series and Borwein methods. These searches do not establish coverage of either full corpus.\\
+Persian & Native-language searches for al-Kashi and the circumference treatise. Original manuscript analysis remains open.\\
+Indian texts & A scholarly study reproducing verses, translations and Kerala rationales [S25]. This is not an independent philological review of all Sanskrit or Malayalam manuscripts.\\\bottomrule
+\end{longtable}
+
+Exact queries, links, source outcomes and the 72-item Bailey ledger are in \texttt{results/search\_coverage.json}; the readable research record is \texttt{docs/RESEARCH\_LOG.md}. A translated statement does not become a new identity. A historical approximation such as $355/113$ does not become an arbitrary-precision algorithm unless an actual convergent sequence is supplied.
+
+\subsection*{Named remaining work}
+The next source passes are [S24] Tables 12--54 and their higher-level coefficient constructions; the remaining proved identities and separately labelled conjectures in Sun's papers; quintic, septic and other modular iterations; the remaining Bailey quadratures; and exact approximation sequences from historical manuscripts. Each candidate needs its own coefficient implementation, branch choices, truncation convention and checks. These gaps are recorded as RQ-001 through RQ-006. They are not counted as runnable entries.
+
+\subsection*{Identifier system}
+\begin{tabular}{@{}lp{5.4in}@{}}\toprule Prefix & Mathematical class\\\midrule
+PI-ACC & Rational tail corrections and acceleration sequences\\
+PI-ARC & Inverse-trigonometric and integrated binomial expansions\\
+PI-BIN & Weighted binomial and factorial series, including inverse powers of $\pi$\\
+PI-CLS & Classical sums, products and continued fractions\\
+PI-CMP & Explicit nested and variable-depth constructions\\
+PI-DIG & Digit-oriented rational-block series\\
+PI-HYP & Hypergeometric and modular series\\
+PI-INT & Integral identities with a specified quadrature rule\\
+PI-ITR & Iterative algorithms\\
+PI-PAR & Parameter-dependent series\\
+PI-SAT & Sato-type and finite-convolution coefficient series\\\bottomrule
+\end{tabular}
+
+\section{A common framework for modular series}
+For levels $\ell=1,2,3,4$, write
+\begin{equation}
+\frac1\pi=\frac1K\sum_{n=0}^{\infty}
+\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(\lambda+n)z^n.
+\end{equation}
+The parameter triples are $(1/6,1/2,5/6)$, $(1/4,1/2,3/4)$, $(1/3,1/2,2/3)$ and $(1/2,1/2,1/2)$, respectively. If the source uses $T_\ell(n)X^n$, the conversion is $z=\mu_\ell X$ with
+\begin{equation}
+(\mu_1,\mu_2,\mu_3,\mu_4)=(1728,256,108,64).
+\end{equation}
+The source's table parameter is denoted $\nu$, to separate it from the computation step $N$. Theorem 2.4 in [S24] gives
+\begin{equation}
+K=\frac{\sqrt{h/\nu}}{2\sqrt{1-z}},\qquad
+h=\begin{cases}\ell,&z>0,\\4\ell/\gcd(4,\ell),&z<0.\end{cases}
+\end{equation}
+Only the tabulated special values satisfy the required modular relation; arbitrary choices of $z$ and $\lambda$ do not produce identities for $\pi$.
+
+The limiting term ratio is $z$. For $0<|z|<1$ the asymptotic gain is $-\log_{10}|z|$ digits per term. Conjugate algebraic constants can produce a divergent series even when another branch converges. The alternating boundary $z=-1$ includes Bauer's conditionally convergent series, whose error decreases algebraically rather than by a positive constant digits-per-term slope.
+
+The importer retains exact algebraic expressions. Duplicate tests compare the parameter triple, $z$ and $A/B$ symbolically after numerical screening; the normalization is checked separately through the source theorem and computed value. All 128 newly admitted geometric rows and the additional Bauer boundary row have executable checks. Numerical agreement supports transcription and implementation; the cited theorem supplies the identity, and no computer-assisted formal proof of that theorem is claimed here.
+
+At level 2 the factorial form
+\begin{equation}
+\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n}
+\end{equation}
+is equivalent through $z=256/D$. Existing factored forms remain ordinary members of this family. Their normalization checks and the generic table audit are reproducible from the supplied scripts.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/series_convergence.pdf}\caption{Several mathematical mechanisms on the same sequential-digit metric. Work within a step varies, particularly when coefficients contain finite sums.}\end{figure}

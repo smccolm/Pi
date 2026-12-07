@@ -1,0 +1,10 @@
+{
+  "id": "PI-ITR-002",
+  "target_hex_places": 82000000,
+  "solver_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+  "runner_sha256": "06a655adb20c0bc403dbb0168169b759f89ccb2da1e89d13a805a75861fe623a",
+  "formula_sha256": "cdad2d8dd46a888b6ef70bd386d41f9b2ebafb4aca769ab9deee0d24b13f81b9",
+  "budget_ns": 10000000000,
+  "repeats": 1,
+  "baseline_sha256": "9b51c753e992fb56d6aa5ad08afc06639a206d851fed3b3db9c3b0988021f9c3"
+}

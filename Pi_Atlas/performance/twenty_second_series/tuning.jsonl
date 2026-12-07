@@ -1,0 +1,17 @@
+{"id": "PI-HYP-017", "hex_places": 120000000, "variant": "builtin", "mode": "all", "seconds": 3.9908256999915466}
+{"id": "PI-HYP-017", "hex_places": 120000000, "variant": "reduced", "mode": "all", "seconds": 3.976360600005137}
+{"id": "PI-HYP-017", "hex_places": 120000000, "variant": "custom", "mode": "all", "seconds": 4.0683860999997705}
+{"id": "PI-HYP-017", "hex_places": 120000000, "variant": "reduced", "mode": "physical", "seconds": 3.7456005999993067}
+{"id": "PI-HYP-017", "hex_places": 410000000, "variant": "reduced", "mode": "physical", "seconds": 14.555635600001551}
+{"id": "PI-HYP-017", "hex_places": 410000000, "variant": "reduced", "mode": "all", "seconds": 14.992693700012751}
+{"id": "PI-HYP-018", "hex_places": 120000000, "variant": "builtin", "mode": "all", "seconds": 2.9138630000234116}
+{"id": "PI-HYP-018", "hex_places": 120000000, "variant": "reduced", "mode": "all", "seconds": 2.8933845999999903}
+{"id": "PI-HYP-018", "hex_places": 120000000, "variant": "custom", "mode": "all", "seconds": 2.944838900002651}
+{"id": "PI-HYP-018", "hex_places": 120000000, "variant": "reduced", "mode": "physical", "seconds": 2.765703700017184}
+{"id": "PI-HYP-018", "hex_places": 536000000, "variant": "reduced", "mode": "physical", "seconds": 13.917167000006884}
+{"id": "PI-HYP-018", "hex_places": 536000000, "variant": "reduced", "mode": "all", "seconds": 14.612802699994063}
+{"id": "PI-HYP-012", "hex_places": 120000000, "variant": "single", "mode": "all", "seconds": 4.791125500021735}
+{"id": "PI-HYP-012", "hex_places": 120000000, "variant": "paired", "mode": "all", "seconds": 4.893227599997772}
+{"id": "PI-HYP-012", "hex_places": 120000000, "variant": "single", "mode": "physical", "seconds": 4.6235625999979675}
+{"id": "PI-HYP-012", "hex_places": 340000000, "variant": "single", "mode": "physical", "seconds": 14.635525499994401}
+{"id": "PI-HYP-012", "hex_places": 340000000, "variant": "single", "mode": "all", "seconds": 15.178348699992057}

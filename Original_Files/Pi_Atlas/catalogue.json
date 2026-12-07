@@ -1,0 +1,1480 @@
+{
+  "version": "1.0",
+  "research_date": "2026-12-04",
+  "scope": "Curated, finite inventory, not an exhaustive list of all pi identities. Parameter presets and execution backends are not extra formula IDs.",
+  "sources": {
+    "S01": {
+      "title": "Ramanujan, Modular equations and approximations to pi (1914)",
+      "url": "https://ramanujan.sirinudi.org/Volumes/published/ram06.html",
+      "note": "Original paper, re-typeset transcription; equations 28–44."
+    },
+    "S02": {
+      "title": "Bailey, A catalogue of mathematical formulas involving pi (2021/2022)",
+      "url": "https://www.davidhbailey.com/dhbpapers/pi-formulas.pdf",
+      "note": "Author manuscript; discovery index and algorithm definitions."
+    },
+    "S03": {
+      "title": "Bellard, Computation of 2700 billion decimal digits of Pi (2010)",
+      "url": "https://bellard.org/pi/pi2700e9/pipcrecord.pdf",
+      "note": "Sections 2–3: Chudnovsky, binary splitting, parallel execution and verification."
+    },
+    "S04": {
+      "title": "Bailey, The BBP Algorithm for Pi (2006)",
+      "url": "https://www.davidhbailey.com/dhbpapers/bbp-alg.pdf",
+      "note": "Formula 1 and digit extraction."
+    },
+    "S05": {
+      "title": "Bellard, A new formula to compute the nth binary digit of pi (1997)",
+      "url": "https://bellard.org/pi/pi_bin/pi_bin.html",
+      "note": "Equations 1 and 5."
+    },
+    "S06": {
+      "title": "NIST DLMF, Inverse trigonometric functions",
+      "url": "https://dlmf.nist.gov/4.24",
+      "note": "Equations 4.24.1 and 4.24.3, plus angle addition."
+    },
+    "S07": {
+      "title": "NIST DLMF, Zeta function at integer arguments",
+      "url": "https://dlmf.nist.gov/25.6",
+      "note": "Equation 25.6.1."
+    },
+    "S08": {
+      "title": "Brink, Nilakantha’s accelerated series for pi (2015)",
+      "url": "https://www.impan.pl/shop/publication/transaction/download/product/91166",
+      "note": "Equations 1–4, including the accelerated factorial series."
+    },
+    "S09": {
+      "title": "Brent, The Borwein brothers, Pi and the AGM (2018, revised 2021)",
+      "url": "https://arxiv.org/abs/1802.07558",
+      "note": "Error bounds and equivalence of one quartic step and two AGM steps."
+    },
+    "S10": {
+      "title": "Brent, Fast algorithms for high-precision computation of elementary functions",
+      "url": "https://maths-people.anu.edu.au/~brent/pd/RNC7-Brent.pdf",
+      "note": "Argument reduction and arctangent power series."
+    },
+    "S11": {
+      "title": "Borwein project, Ramanujan type series",
+      "url": "https://www.cecm.sfu.ca/organics/papers/borwein/paper/html/local/omlink9/html/node1.html",
+      "note": "Class-number-two context; explicit constants cross-checked in S24."
+    },
+    "S12": {
+      "title": "Bailey and Borwein authors, expanded Ramanujan paper",
+      "url": "https://www.cecm.sfu.ca/~pborwein/PAPERS/P40_ORGANICS.pdf",
+      "note": "Supplemental archival scan; the executable constants were checked against S24."
+    },
+    "S13": {
+      "title": "Kira Kira, I Discovered a New Pi Formula",
+      "url": "https://www.youtube.com/watch?v=_epnm_xn3kc",
+      "note": "User-supplied image credited to @kirakira91625; five displayed identities. Exact literature correspondence is established through S24; historical priority is not determined."
+    },
+    "S14": {
+      "title": "Saha and Sinha, Field theory expansions of string theory amplitudes (2024)",
+      "url": "https://arxiv.org/html/2401.05733v4",
+      "note": "Supplement, section IV; parametric pi representation."
+    },
+    "S15": {
+      "title": "Rosengren, String theory amplitudes and partial fractions (2025)",
+      "url": "https://link.springer.com/article/10.1007/s11139-025-01080-z",
+      "note": "Mathematical treatment of the parametric identities."
+    },
+    "S16": {
+      "title": "Abrarov and Quine, A formula for pi involving nested radicals (2016/2018)",
+      "url": "https://arxiv.org/abs/1610.07713",
+      "note": "Related half-angle and nested-radical constructions."
+    },
+    "S17": {
+      "title": "Cho et al., Chebyshev polynomials boost the pi-series convergence (2025)",
+      "url": "https://link.springer.com/article/10.1007/s40042-025-01356-z",
+      "note": "Related variable-depth constructions; not a priority claim for our particular nesting."
+    },
+    "S18": {
+      "title": "This conversation, combined Euler–Machin and nested half-angle constructions",
+      "url": "",
+      "note": "Derived from standard identities. The nested entries make the visible half-angle/nesting description precise; the earlier assistant display was not supplied. Historical novelty is not established."
+    },
+    "S19": {
+      "title": "NIST DLMF, Continued fractions",
+      "url": "https://dlmf.nist.gov/4.25",
+      "note": "Inverse tangent continued fraction; standard elementary identities."
+    },
+    "S20": {
+      "title": "NIST DLMF, Integral representations of the error function",
+      "url": "https://dlmf.nist.gov/7.7",
+      "note": "Gaussian integral context. Integral identities in the catalogue are also derived directly."
+    },
+    "S21": {
+      "title": "Hemmecke, Paule and Radu, Computer-assisted construction of Ramanujan–Sato series (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12946297/",
+      "note": "Research frontier and algebraic construction, not an additional counted runnable formula."
+    },
+    "S22": {
+      "title": "Guillera, Some binomial series obtained by the WZ-method (2002; arXiv 2005)",
+      "url": "https://arxiv.org/pdf/math/0503345",
+      "note": "Section 3, final k=0 identities for 1/pi squared."
+    },
+    "S23": {
+      "title": "Khrushchev, A recovery of Brouncker’s proof (2006)",
+      "url": "https://ddd.uab.cat/record/5124?ln=en",
+      "note": "Brouncker continued fraction and its relation to Euler’s transformation."
+    },
+    "S24": {
+      "title": "Campbell, Cooper and Ye, Quadratic irrational analogues of Ramanujan’s series for 1/pi (2026)",
+      "url": "https://arxiv.org/pdf/2602.09352",
+      "note": "Table 7, printed page 45: level 2, N=7,15,23,35,71. Abstract verifies the Borwein sqrt(61) constants. Exact algebraic checks are supplied."
+    }
+  },
+  "entries": [
+    {
+      "id": "PI-ARC-001",
+      "name": "Euler two-angle",
+      "family": "ARC",
+      "kind": "machin",
+      "latex": "\\pi=4\\arctan\\!\\frac{1}{2}+4\\arctan\\!\\frac{1}{3},\\qquad \\arctan x=\\sum_{n=0}^{\\infty}\\frac{(-1)^nx^{2n+1}}{2n+1}",
+      "sources": [
+        "S02",
+        "S06"
+      ],
+      "locator": "Formula 2",
+      "step": "N Taylor terms in EACH angle",
+      "convergence": "-2\\log_{10}(\\max_j|x_j|)\\ \\mathrm{digits/step}",
+      "params": {
+        "angles": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.",
+      "relation": "Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.",
+      "asymptotic_digits_per_step": 0.6020599913279624
+    },
+    {
+      "id": "PI-ARC-002",
+      "name": "Machin",
+      "family": "ARC",
+      "kind": "machin",
+      "latex": "\\pi=16\\arctan\\!\\frac{1}{5}-4\\arctan\\!\\frac{1}{239},\\qquad \\arctan x=\\sum_{n=0}^{\\infty}\\frac{(-1)^nx^{2n+1}}{2n+1}",
+      "sources": [
+        "S02",
+        "S06"
+      ],
+      "locator": "Formula 3",
+      "step": "N Taylor terms in EACH angle",
+      "convergence": "-2\\log_{10}(\\max_j|x_j|)\\ \\mathrm{digits/step}",
+      "params": {
+        "angles": [
+          [
+            16,
+            5
+          ],
+          [
+            -4,
+            239
+          ]
+        ]
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.",
+      "relation": "Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.",
+      "asymptotic_digits_per_step": 1.3979400086720377
+    },
+    {
+      "id": "PI-ARC-003",
+      "name": "Dase three-angle",
+      "family": "ARC",
+      "kind": "machin",
+      "latex": "\\pi=4\\arctan\\!\\frac{1}{2}+4\\arctan\\!\\frac{1}{5}+4\\arctan\\!\\frac{1}{8},\\qquad \\arctan x=\\sum_{n=0}^{\\infty}\\frac{(-1)^nx^{2n+1}}{2n+1}",
+      "sources": [
+        "S02",
+        "S06"
+      ],
+      "locator": "Formula 4",
+      "step": "N Taylor terms in EACH angle",
+      "convergence": "-2\\log_{10}(\\max_j|x_j|)\\ \\mathrm{digits/step}",
+      "params": {
+        "angles": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.",
+      "relation": "Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.",
+      "asymptotic_digits_per_step": 0.6020599913279624
+    },
+    {
+      "id": "PI-ARC-004",
+      "name": "Ferguson three-angle",
+      "family": "ARC",
+      "kind": "machin",
+      "latex": "\\pi=12\\arctan\\!\\frac{1}{4}+4\\arctan\\!\\frac{1}{20}+4\\arctan\\!\\frac{1}{1985},\\qquad \\arctan x=\\sum_{n=0}^{\\infty}\\frac{(-1)^nx^{2n+1}}{2n+1}",
+      "sources": [
+        "S02",
+        "S06"
+      ],
+      "locator": "Formula 5",
+      "step": "N Taylor terms in EACH angle",
+      "convergence": "-2\\log_{10}(\\max_j|x_j|)\\ \\mathrm{digits/step}",
+      "params": {
+        "angles": [
+          [
+            12,
+            4
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            4,
+            1985
+          ]
+        ]
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.",
+      "relation": "Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.",
+      "asymptotic_digits_per_step": 1.2041199826559248
+    },
+    {
+      "id": "PI-ARC-005",
+      "name": "Kanada four-angle A",
+      "family": "ARC",
+      "kind": "machin",
+      "latex": "\\pi=48\\arctan\\!\\frac{1}{49}+128\\arctan\\!\\frac{1}{57}-20\\arctan\\!\\frac{1}{239}+48\\arctan\\!\\frac{1}{110443},\\qquad \\arctan x=\\sum_{n=0}^{\\infty}\\frac{(-1)^nx^{2n+1}}{2n+1}",
+      "sources": [
+        "S02",
+        "S06"
+      ],
+      "locator": "Formula 6",
+      "step": "N Taylor terms in EACH angle",
+      "convergence": "-2\\log_{10}(\\max_j|x_j|)\\ \\mathrm{digits/step}",
+      "params": {
+        "angles": [
+          [
+            48,
+            49
+          ],
+          [
+            128,
+            57
+          ],
+          [
+            -20,
+            239
+          ],
+          [
+            48,
+            110443
+          ]
+        ]
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.",
+      "relation": "Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.",
+      "asymptotic_digits_per_step": 3.3803921600570273
+    },
+    {
+      "id": "PI-ARC-006",
+      "name": "Kanada four-angle B",
+      "family": "ARC",
+      "kind": "machin",
+      "latex": "\\pi=176\\arctan\\!\\frac{1}{57}+28\\arctan\\!\\frac{1}{239}-48\\arctan\\!\\frac{1}{682}+96\\arctan\\!\\frac{1}{12943},\\qquad \\arctan x=\\sum_{n=0}^{\\infty}\\frac{(-1)^nx^{2n+1}}{2n+1}",
+      "sources": [
+        "S02",
+        "S06"
+      ],
+      "locator": "Formula 7",
+      "step": "N Taylor terms in EACH angle",
+      "convergence": "-2\\log_{10}(\\max_j|x_j|)\\ \\mathrm{digits/step}",
+      "params": {
+        "angles": [
+          [
+            176,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            -48,
+            682
+          ],
+          [
+            96,
+            12943
+          ]
+        ]
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.",
+      "relation": "Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.",
+      "asymptotic_digits_per_step": 3.511749711344983
+    },
+    {
+      "id": "PI-ARC-007",
+      "name": "Madhava geometric arctangent",
+      "family": "ARC",
+      "kind": "madhava",
+      "latex": "\\pi=\\sqrt{12}\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{3^n(2n+1)}",
+      "sources": [
+        "S06"
+      ],
+      "locator": "Arctan(1/sqrt(3))=pi/6",
+      "step": "N summands",
+      "convergence": "\\log_{10}3\\ \\mathrm{digits/term}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 0.47712125471966244
+    },
+    {
+      "id": "PI-ARC-008",
+      "name": "Euler transformed Leibniz",
+      "family": "ARC",
+      "kind": "euler",
+      "latex": "\\pi=\\sum_{n=0}^{\\infty}\\frac{2^{n+1}(n!)^2}{(2n+1)!}",
+      "sources": [
+        "S08"
+      ],
+      "locator": "Equation 4",
+      "step": "N summands",
+      "convergence": "\\log_{10}2\\ \\mathrm{digits/term}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 0.3010299956639812
+    },
+    {
+      "id": "PI-ARC-009",
+      "name": "Euler–Machin combination",
+      "family": "ARC",
+      "kind": "euler_machin",
+      "latex": "\\pi=\\sum_{n=0}^{\\infty}\\frac{2^{n+1}(n!)^2}{(2n+1)!}\\left(\\frac{20}{13^{n+1}}-\\frac{239}{28561^{n+1}}\\right)",
+      "sources": [
+        "S18",
+        "S06"
+      ],
+      "locator": "Earlier conversation; substitution in Euler arctangent expansion",
+      "step": "N paired summands",
+      "convergence": "\\log_{10}26\\ \\mathrm{digits/step}",
+      "params": {},
+      "status": "derived combination; novelty unestablished",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Euler arctangent expansion applied to Machin, not an independent identity family.",
+      "asymptotic_digits_per_step": 1.414973347970818
+    },
+    {
+      "id": "PI-ARC-010",
+      "name": "Half-angle reduced arctangent",
+      "family": "ARC",
+      "kind": "halfangle",
+      "latex": "\\pi=2^{m+2}\\sum_{n=0}^{\\infty}\\frac{(-1)^na_m^{2n+1}}{2n+1},\\qquad a_0=1,\\quad a_{j+1}=\\frac{a_j}{1+\\sqrt{1+a_j^2}}",
+      "sources": [
+        "S10",
+        "S16"
+      ],
+      "locator": "Standard argument reduction; m=1660 preset from this conversation",
+      "step": "N Taylor terms AFTER m radical steps",
+      "convergence": "-2\\log_{10}a_m\\ \\mathrm{digits/term}",
+      "params": {
+        "depth": 1660
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Preprocessing chain is sequential. Taylor summation can be split; setup must be counted.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "error_latex": "|e_{N,m}|\\leq\\frac{2^{m+2}a_m^{2N+1}}{2N+1}",
+      "asymptotic_digits_per_step": 999.6294058416852
+    },
+    {
+      "id": "PI-ARC-011",
+      "name": "Arcsine at one half",
+      "family": "ARC",
+      "kind": "arcsin",
+      "latex": "\\pi=3\\sum_{n=0}^{\\infty}\\frac{\\binom{2n}{n}}{16^n(2n+1)}",
+      "sources": [
+        "S06"
+      ],
+      "locator": "4.24.1 at z=1/2",
+      "step": "N summands",
+      "convergence": "\\log_{10}4\\ \\mathrm{digits/term}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 0.6020599913279624
+    },
+    {
+      "id": "PI-ARC-012",
+      "name": "Brink accelerated Nilakantha transform",
+      "family": "ARC",
+      "kind": "brink",
+      "latex": "\\pi=\\sum_{n=0}^{\\infty}\\frac{(5n+3)n!(2n)!}{2^{n-1}(3n+2)!}",
+      "sources": [
+        "S08"
+      ],
+      "locator": "Equation 3",
+      "step": "N summands",
+      "convergence": "\\log_{10}(27/2)\\ \\mathrm{digits/term}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 1.130333768495006
+    },
+    {
+      "id": "PI-ARC-013",
+      "name": "Half-angle reduced arcsine",
+      "family": "ARC",
+      "kind": "halfangle_asin",
+      "latex": "\\begin{gathered}s_0=1/\\sqrt2,\\quad s_{j+1}=\\frac{s_j}{\\sqrt{2(1+\\sqrt{1-s_j^2})}},\\\\\\pi=2^{m+2}\\sum_{n=0}^{\\infty}\\frac{\\binom{2n}{n}s_m^{2n+1}}{4^n(2n+1)}.\\end{gathered}",
+      "sources": [
+        "S17",
+        "S06"
+      ],
+      "locator": "Half-angle arcsine series; stable rationalized recurrence; index shifted so m=0 is pi/4",
+      "step": "N arcsine terms AFTER m radical steps",
+      "convergence": "-2\\log_{10}s_m\\ \\mathrm{digits/term}",
+      "params": {
+        "depth": 16
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Sequential radical setup; series blocks can be summed independently.",
+      "relation": "Half-angle family related to ARC-010; a sine coefficient and arcsine series replace tangent and arctangent.",
+      "asymptotic_digits_per_step": 9.842780098535847
+    },
+    {
+      "id": "PI-CLS-001",
+      "name": "Madhava–Gregory–Leibniz",
+      "family": "CLS",
+      "kind": "leibniz",
+      "latex": "\\pi=4\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{2n+1}",
+      "sources": [
+        "S06",
+        "S08"
+      ],
+      "locator": "DLMF 4.24.3 at z=1",
+      "step": "N summands",
+      "convergence": "|e_N|=\\Theta(N^{-1})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "error_latex": "|e_N|\\leq \\frac{4}{2N+1}"
+    },
+    {
+      "id": "PI-CLS-002",
+      "name": "Nilakantha alternating series",
+      "family": "CLS",
+      "kind": "nilakantha",
+      "latex": "\\pi=3+4\\sum_{n=1}^{\\infty}\\frac{(-1)^{n+1}}{(2n)(2n+1)(2n+2)}",
+      "sources": [
+        "S08"
+      ],
+      "locator": "Equation 2",
+      "step": "N corrections after 3",
+      "convergence": "|e_N|=\\Theta(N^{-3})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "error_latex": "|e_N|\\leq\\frac{4}{(2N+2)(2N+3)(2N+4)}"
+    },
+    {
+      "id": "PI-CLS-003",
+      "name": "Basel square-root series",
+      "family": "CLS",
+      "kind": "basel",
+      "latex": "\\pi=\\sqrt{6\\sum_{n=1}^{\\infty}\\frac{1}{n^2}}",
+      "sources": [
+        "S07"
+      ],
+      "locator": "25.6.1",
+      "step": "N summands",
+      "convergence": "|e_N|=\\Theta(N^{-1})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence."
+    },
+    {
+      "id": "PI-CLS-004",
+      "name": "Alternating zeta square-root series",
+      "family": "CLS",
+      "kind": "eta",
+      "latex": "\\pi=\\sqrt{12\\sum_{n=1}^{\\infty}\\frac{(-1)^{n-1}}{n^2}}",
+      "sources": [
+        "S07"
+      ],
+      "locator": "25.6.1; separate even and odd summands",
+      "step": "N summands",
+      "convergence": "|e_N|=\\Theta(N^{-2})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Alternating rearrangement derived from the Basel identity."
+    },
+    {
+      "id": "PI-CLS-005",
+      "name": "Wallis product",
+      "family": "CLS",
+      "kind": "wallis",
+      "latex": "\\pi=2\\prod_{n=1}^{\\infty}\\frac{4n^2}{4n^2-1}",
+      "sources": [
+        "S02"
+      ],
+      "locator": "Formula 10",
+      "step": "N product factors",
+      "convergence": "|e_N|=\\Theta(N^{-1})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Product tree can be split across workers.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence."
+    },
+    {
+      "id": "PI-CLS-006",
+      "name": "Viete radical product",
+      "family": "CLS",
+      "kind": "viete",
+      "latex": "\\pi=\\frac{2}{\\prod_{j=1}^{\\infty}(r_j/2)},\\qquad r_0=0,\\quad r_{j+1}=\\sqrt{2+r_j}",
+      "sources": [
+        "S06"
+      ],
+      "locator": "Repeated cosine half-angle and sin(x)/x limit; elementary derivation",
+      "step": "N radicals and factors",
+      "convergence": "|e_N|=\\Theta(4^{-N})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Radical chain is sequential; product can be reduced in parallel.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 0.6020599913279624
+    },
+    {
+      "id": "PI-CLS-007",
+      "name": "Brouncker continued fraction",
+      "family": "CLS",
+      "kind": "brouncker",
+      "latex": "\\pi=\\frac{4}{1+\\cfrac{1^2}{2+\\cfrac{3^2}{2+\\cfrac{5^2}{2+\\cdots}}}}",
+      "sources": [
+        "S23"
+      ],
+      "locator": "Classical Brouncker fraction; finite continuants evaluated explicitly",
+      "step": "N odd-square numerators",
+      "convergence": "|e_N|=\\Theta(N^{-1})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Sequential backward evaluation; matrix-product tree is an alternative.",
+      "relation": "These finite continued-fraction approximants equal Leibniz sums with N+1 terms. Different notation and execution, same approximants."
+    },
+    {
+      "id": "PI-CMP-001",
+      "name": "Nested binomial–arctangent, fixed depth",
+      "family": "CMP",
+      "kind": "nested",
+      "latex": "\\begin{gathered}a_0=1,\\ a_{j+1}=\\frac{a_j}{1+\\sqrt{1+a_j^2}},\\quad b=a_{m-1},\\\\h_N(b)=\\sum_{k=1}^N\\frac{(-1)^{k-1}(2k)!b^{2k-1}}{4^k(k!)^2(2k-1)},\\\\\\pi=\\lim_{N\\to\\infty}2^{m+2}\\sum_{n=0}^{N-1}\\frac{(-1)^n h_N(b)^{2n+1}}{2n+1}.\\end{gathered}",
+      "sources": [
+        "S18",
+        "S10"
+      ],
+      "locator": "Earlier conversation, fixed m=1660",
+      "step": "N terms in BOTH sums, after m-1 radical steps",
+      "convergence": "-2\\log_{10}b\\ \\mathrm{digits/step}",
+      "params": {
+        "depth": 1660
+      },
+      "status": "derived combination; proof in report, novelty unestablished",
+      "parallelism": "Sequential radical preprocessing; both polynomial evaluations can be split, but precision and setup cost dominate.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 999.0273458503573
+    },
+    {
+      "id": "PI-CMP-002",
+      "name": "Nested binomial–arctangent, growing depth",
+      "family": "CMP",
+      "kind": "growing",
+      "latex": "\\begin{gathered}f(x)=\\frac{x}{1+\\sqrt{1+x^2}},\\quad L_N=N+c,\\quad c=1658\\ \\text{by default},\\\\\\pi=\\lim_{N\\to\\infty}2^{N+c+3}\\sum_{n=0}^{N-1}\\frac{(-1)^n}{2n+1}\\left[\\sum_{k=1}^{N}\\frac{(-1)^{k-1}(2k)!\\bigl(f^{\\circ L_N}(1)\\bigr)^{2k-1}}{4^k(k!)^2(2k-1)}\\right]^{2n+1}.\\end{gathered}",
+      "sources": [
+        "S18",
+        "S10",
+        "S17"
+      ],
+      "locator": "Earlier conversation, diagonal truncation",
+      "step": "N terms in each sum AND N+c radical steps; c is the offset parameter",
+      "convergence": "d_N\\geq (\\log_{10}4)N(N+c)-O(1)",
+      "params": {
+        "offset": 1658
+      },
+      "status": "derived combination; proof in report, novelty unestablished",
+      "parallelism": "Radical chain is sequential; separately computing several N values can be parallelized.",
+      "relation": "Variable-depth schedule of the nested family. Quadratic growth of digits in N is not quadratic iteration order.",
+      "error_latex": "|e_N|\\leq\\left(1+\\frac{4^{1-N}}{2N+1}\\right)4^{-N(N+c)}"
+    },
+    {
+      "id": "PI-DIG-001",
+      "name": "Bailey–Borwein–Plouffe",
+      "family": "DIG",
+      "kind": "bbp",
+      "latex": "\\pi=\\sum_{n=0}^{\\infty}\\frac{1}{16^n}\\left(\\frac{4}{8n+1}-\\frac{2}{8n+4}-\\frac{1}{8n+5}-\\frac{1}{8n+6}\\right)",
+      "sources": [
+        "S04"
+      ],
+      "locator": "Equation 1",
+      "step": "N complete four-fraction blocks",
+      "convergence": "\\log_{10}16\\ \\mathrm{digits/step}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Blocks and hexadecimal digit requests can be independent. Decimal prefix summation and remote hex extraction are separate modes.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 1.2041199826559248
+    },
+    {
+      "id": "PI-DIG-002",
+      "name": "Bellard binary-digit series",
+      "family": "DIG",
+      "kind": "bellard",
+      "latex": "\\begin{aligned}\\pi=\\frac{1}{64}\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{1024^n}\\Bigl(&-\\frac{32}{4n+1}-\\frac{1}{4n+3}+\\frac{256}{10n+1}\\\\&-\\frac{64}{10n+3}-\\frac{4}{10n+5}-\\frac{4}{10n+7}+\\frac{1}{10n+9}\\Bigr).\\end{aligned}",
+      "sources": [
+        "S05"
+      ],
+      "locator": "Equation 1",
+      "step": "N complete seven-fraction blocks",
+      "convergence": "\\log_{10}1024\\ \\mathrm{digits/step}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 3.010299956639812
+    },
+    {
+      "id": "PI-DIG-003",
+      "name": "Alternating base-four BBP-type series",
+      "family": "DIG",
+      "kind": "base4",
+      "latex": "\\pi=\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{4^n}\\left(\\frac{2}{4n+1}+\\frac{2}{4n+2}+\\frac{1}{4n+3}\\right)",
+      "sources": [
+        "S05"
+      ],
+      "locator": "Equation 5",
+      "step": "N complete three-fraction blocks",
+      "convergence": "\\log_{10}4\\ \\mathrm{digits/step}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 0.6020599913279624
+    },
+    {
+      "id": "PI-HYP-001",
+      "name": "Ramanujan 1914 equation 28",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{2},\\frac{1}{2}),\\quad (A,B)=(1,6),\\\\z=\\frac{1}{4},\\quad K=4.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 28; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "A": "1",
+        "B": "6",
+        "z": "1/4",
+        "K": "4"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 0.6020599913279624
+    },
+    {
+      "id": "PI-HYP-002",
+      "name": "Ramanujan 1914 equation 29",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{2},\\frac{1}{2}),\\quad (A,B)=(5,42),\\\\z=\\frac{1}{64},\\quad K=16.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 29; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "A": "5",
+        "B": "42",
+        "z": "1/64",
+        "K": "16"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 1.806179973983887
+    },
+    {
+      "id": "PI-HYP-003",
+      "name": "Ramanujan 1914 equation 30",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{2},\\frac{1}{2}),\\quad (A,B)=(-1 + 5 \\sqrt{5},30 + 42 \\sqrt{5}),\\\\z=\\frac{\\left(- \\frac{1}{2} + \\frac{\\sqrt{5}}{2}\\right)^{8}}{64},\\quad K=32.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 30; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "A": "5*sqrt(5)-1",
+        "B": "42*sqrt(5)+30",
+        "z": "((sqrt(5)-1)/2)**8/64",
+        "K": "32"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 3.478081095983717
+    },
+    {
+      "id": "PI-HYP-004",
+      "name": "Ramanujan 1914 equation 31",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{3},\\frac{2}{3}),\\quad (A,B)=(2,15),\\\\z=\\frac{2}{27},\\quad K=\\frac{27}{4}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 31; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/3",
+          "2/3"
+        ],
+        "A": "2",
+        "B": "15",
+        "z": "2/27",
+        "K": "27/4"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 1.130333768495006
+    },
+    {
+      "id": "PI-HYP-005",
+      "name": "Ramanujan 1914 equation 32",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{3},\\frac{2}{3}),\\quad (A,B)=(4,33),\\\\z=\\frac{4}{125},\\quad K=\\frac{15 \\sqrt{3}}{2}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 32; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/3",
+          "2/3"
+        ],
+        "A": "4",
+        "B": "33",
+        "z": "4/125",
+        "K": "15*sqrt(3)/2"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 1.494850021680094
+    },
+    {
+      "id": "PI-HYP-006",
+      "name": "Ramanujan 1914 equation 33",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{6},\\frac{5}{6}),\\quad (A,B)=(1,11),\\\\z=\\frac{4}{125},\\quad K=\\frac{5 \\sqrt{15}}{6}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 33; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/6",
+          "5/6"
+        ],
+        "A": "1",
+        "B": "11",
+        "z": "4/125",
+        "K": "5*sqrt(5)/(2*sqrt(3))"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 1.494850021680094
+    },
+    {
+      "id": "PI-HYP-007",
+      "name": "Ramanujan 1914 equation 34",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{6},\\frac{5}{6}),\\quad (A,B)=(8,133),\\\\z=\\frac{64}{614125},\\quad K=\\frac{85 \\sqrt{255}}{54}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 34; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/6",
+          "5/6"
+        ],
+        "A": "8",
+        "B": "133",
+        "z": "(4/85)**3",
+        "K": "85*sqrt(85)/(18*sqrt(3))"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 3.982076803158991
+    },
+    {
+      "id": "PI-HYP-008",
+      "name": "Ramanujan 1914 equation 35",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(3,20),\\\\z=- \\frac{1}{4},\\quad K=8.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 35; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "3",
+        "B": "20",
+        "z": "-1/4",
+        "K": "8"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 0.6020599913279624
+    },
+    {
+      "id": "PI-HYP-009",
+      "name": "Ramanujan 1914 equation 36",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(3,28),\\\\z=- \\frac{1}{48},\\quad K=\\frac{16 \\sqrt{3}}{3}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 36; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "3",
+        "B": "28",
+        "z": "-1/48",
+        "K": "16/sqrt(3)"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 1.6812412373755872
+    },
+    {
+      "id": "PI-HYP-010",
+      "name": "Ramanujan 1914 equation 37",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(23,260),\\\\z=- \\frac{1}{324},\\quad K=72.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 37; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "23",
+        "B": "260",
+        "z": "-1/324",
+        "K": "72"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 2.510545010206612
+    },
+    {
+      "id": "PI-HYP-011",
+      "name": "Ramanujan 1914 equation 38",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(41,644),\\\\z=- \\frac{1}{25920},\\quad K=\\frac{288 \\sqrt{5}}{5}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 38; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "41",
+        "B": "644",
+        "z": "-1/(5*72**2)",
+        "K": "288/sqrt(5)"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 4.413634997198556
+    },
+    {
+      "id": "PI-HYP-012",
+      "name": "Ramanujan 1914 equation 39",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(1123,21460),\\\\z=- \\frac{1}{777924},\\quad K=3528.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 39; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "1123",
+        "B": "21460",
+        "z": "-1/882**2",
+        "K": "3528"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 5.89093717026364
+    },
+    {
+      "id": "PI-HYP-013",
+      "name": "Ramanujan 1914 equation 40",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(1,8),\\\\z=\\frac{1}{9},\\quad K=2 \\sqrt{3}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 40; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "1",
+        "B": "8",
+        "z": "1/9",
+        "K": "2*sqrt(3)"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 0.9542425094393249
+    },
+    {
+      "id": "PI-HYP-014",
+      "name": "Ramanujan 1914 equation 41",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(1,10),\\\\z=\\frac{1}{81},\\quad K=\\frac{9 \\sqrt{2}}{4}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 41; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "1",
+        "B": "10",
+        "z": "1/81",
+        "K": "9/(2*sqrt(2))"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 1.9084850188786497
+    },
+    {
+      "id": "PI-HYP-015",
+      "name": "Ramanujan 1914 equation 42",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(3,40),\\\\z=\\frac{1}{2401},\\quad K=\\frac{49 \\sqrt{3}}{9}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 42; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "3",
+        "B": "40",
+        "z": "1/2401",
+        "K": "49/(3*sqrt(3))"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 3.3803921600570273
+    },
+    {
+      "id": "PI-HYP-016",
+      "name": "Ramanujan 1914 equation 43",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(19,280),\\\\z=\\frac{1}{9801},\\quad K=18 \\sqrt{11}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 43; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "19",
+        "B": "280",
+        "z": "1/9801",
+        "K": "198/sqrt(11)"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 3.9912703891951
+    },
+    {
+      "id": "PI-HYP-017",
+      "name": "Ramanujan 1914 equation 44 (1103 series)",
+      "family": "HYP",
+      "kind": "hyper",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\\\(r_1,r_2,r_3)=(\\frac{1}{2},\\frac{1}{4},\\frac{3}{4}),\\quad (A,B)=(1103,26390),\\\\z=\\frac{1}{96059601},\\quad K=\\frac{9801 \\sqrt{2}}{4}.\\end{gathered}",
+      "sources": [
+        "S01"
+      ],
+      "locator": "Equation 44; normalized Pochhammer form",
+      "step": "N summands before reciprocal",
+      "convergence": "-\\log_{10}|z|\\ \\mathrm{digits/term}",
+      "params": {
+        "r": [
+          "1/2",
+          "1/4",
+          "3/4"
+        ],
+        "A": "1103",
+        "B": "26390",
+        "z": "1/99**4",
+        "K": "9801/(2*sqrt(2))"
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.",
+      "asymptotic_digits_per_step": 7.9825407783902
+    },
+    {
+      "id": "PI-HYP-018",
+      "name": "Chudnovsky",
+      "family": "HYP",
+      "kind": "chudnovsky",
+      "latex": "\\frac{1}{\\pi}=12\\sum_{n=0}^{\\infty}\\frac{(-1)^n(6n)!(13591409+545140134n)}{(3n)!(n!)^3\\,640320^{3n+3/2}}",
+      "sources": [
+        "S03"
+      ],
+      "locator": "Section 2.1",
+      "step": "N summands before reciprocal",
+      "convergence": "\\log_{10}(640320^3/1728)\\approx14.18164746",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Implemented serial recurrence, integer binary splitting, and process-parallel binary splitting. Same formula ID for all three backends.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 14.181647462725477
+    },
+    {
+      "id": "PI-HYP-019",
+      "name": "Borwein class-number-two (sqrt 61)",
+      "family": "HYP",
+      "kind": "borwein25",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=12\\sum_{n=0}^{\\infty}\\frac{(-1)^n(6n)!(A+Bn)}{(3n)!(n!)^3C^{n+1/2}},\\\\A=1657145277365+212175710912\\sqrt{61},\\\\B=107578229802750+13773980892672\\sqrt{61},\\\\C=\\bigl(5280(236674+30303\\sqrt{61})\\bigr)^3.\\end{gathered}",
+      "sources": [
+        "S11",
+        "S24"
+      ],
+      "locator": "Class number two, discriminant -427",
+      "step": "N summands before reciprocal",
+      "convergence": "\\log_{10}(C/1728)\\approx24.95589966",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Blocks can be split; exact arithmetic lies in a quadratic field, unlike integer-only Chudnovsky splitting.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "asymptotic_digits_per_step": 24.955899657654268
+    },
+    {
+      "id": "PI-HYP-020",
+      "name": "Guillera inverse-square series",
+      "family": "HYP",
+      "kind": "guillera",
+      "latex": "\\frac{128}{\\pi^2}=\\sum_{n=0}^{\\infty}\\frac{(-1)^n\\binom{2n}{n}^{5}(820n^2+180n+13)}{2^{20n}}",
+      "sources": [
+        "S22"
+      ],
+      "locator": "Section 3, last k=0 identity",
+      "step": "N summands, then positive square root of the reciprocal",
+      "convergence": "\\log_{10}1024\\ \\mathrm{digits/term}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "A series for 1/pi squared; the positive square root recovers pi.",
+      "asymptotic_digits_per_step": 3.010299956639812
+    },
+    {
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1",
+      "family": "IMG",
+      "kind": "factorial4",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(4n)!}{(n!)^4}\\frac{A+Bn}{D^n},\\\\K=2 \\sqrt{1 + 2 \\sqrt{2}},\\quad A=-3 + 3 \\sqrt{2},\\\\B=-8 + 16 \\sqrt{2},\\\\D=256 \\left(1 + \\sqrt{2}\\right)^{4} \\left(1 + 2 \\sqrt{2}\\right)^{2}.\\end{gathered}",
+      "sources": [
+        "S13",
+        "S24"
+      ],
+      "locator": "Attached image, top-to-bottom row 1; Campbell–Cooper–Ye Table 7, printed p.45, level 2, N=7",
+      "step": "N summands before reciprocal",
+      "convergence": "\\log_{10}(D/256)\\ \\mathrm{digits/term}",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "status": "exact algebraic match to a tabulated literature identity; 500-digit numerical check",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Equivalent to level-2 table entry N=7; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.",
+      "asymptotic_digits_per_step": 2.6971435105183685
+    },
+    {
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2",
+      "family": "IMG",
+      "kind": "factorial4",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(4n)!}{(n!)^4}\\frac{A+Bn}{D^n},\\\\K=98 \\sqrt{3},\\quad A=71 - 12 \\sqrt{2},\\\\B=120 \\sqrt{2} + 760,\\\\D=2304 \\left(5 + 4 \\sqrt{2}\\right)^{4}.\\end{gathered}",
+      "sources": [
+        "S13",
+        "S24"
+      ],
+      "locator": "Attached image, top-to-bottom row 2; Campbell–Cooper–Ye Table 7, printed p.45, level 2, N=15",
+      "step": "N summands before reciprocal",
+      "convergence": "\\log_{10}(D/256)\\ \\mathrm{digits/term}",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "status": "exact algebraic match to a tabulated literature identity; 500-digit numerical check",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Equivalent to level-2 table entry N=15; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.",
+      "asymptotic_digits_per_step": 5.064758613865425
+    },
+    {
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3",
+      "family": "IMG",
+      "kind": "factorial4",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(4n)!}{(n!)^4}\\frac{A+Bn}{D^n},\\\\K=18 \\sqrt{3 + 4 \\sqrt{2}},\\quad A=31 - 10 \\sqrt{2},\\\\B=56 \\sqrt{2} + 280,\\\\D=20736 \\left(1 + \\sqrt{2}\\right)^{8} \\left(3 + 4 \\sqrt{2}\\right)^{2}.\\end{gathered}",
+      "sources": [
+        "S13",
+        "S24"
+      ],
+      "locator": "Attached image, top-to-bottom row 3; Campbell–Cooper–Ye Table 7, printed p.45, level 2, N=23",
+      "step": "N summands before reciprocal",
+      "convergence": "\\log_{10}(D/256)\\ \\mathrm{digits/term}",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "status": "exact algebraic match to a tabulated literature identity; 500-digit numerical check",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Equivalent to level-2 table entry N=23; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.",
+      "asymptotic_digits_per_step": 6.845410712803253
+    },
+    {
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4",
+      "family": "IMG",
+      "kind": "factorial4",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(4n)!}{(n!)^4}\\frac{A+Bn}{D^n},\\\\K=162 \\sqrt{7},\\quad A=- 25 \\sqrt{5} + 136 \\sqrt{2},\\\\B=440 \\sqrt{5} + 1840 \\sqrt{2},\\\\D=1016064 \\left(5 \\sqrt{5} + 8 \\sqrt{2}\\right)^{4}.\\end{gathered}",
+      "sources": [
+        "S13",
+        "S24"
+      ],
+      "locator": "Attached image, top-to-bottom row 4; Campbell–Cooper–Ye Table 7, printed p.45, level 2, N=35",
+      "step": "N summands before reciprocal",
+      "convergence": "\\log_{10}(D/256)\\ \\mathrm{digits/term}",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "status": "exact algebraic match to a tabulated literature identity; 500-digit numerical check",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Equivalent to level-2 table entry N=35; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.",
+      "asymptotic_digits_per_step": 9.006951598939583
+    },
+    {
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5",
+      "family": "IMG",
+      "kind": "factorial4",
+      "latex": "\\begin{gathered}\\frac{1}{\\pi}=\\frac{1}{K}\\sum_{n=0}^{\\infty}\\frac{(4n)!}{(n!)^4}\\frac{A+Bn}{D^n},\\\\K=882 \\sqrt{1 + 6 \\sqrt{2}},\\quad A=106983 - 75037 \\sqrt{2},\\\\B=445320 - 292000 \\sqrt{2},\\\\D=20736 \\left(1 + \\sqrt{2}\\right)^{20} \\left(1 + 2 \\sqrt{2}\\right)^{4} \\left(1 + 6 \\sqrt{2}\\right)^{2}.\\end{gathered}",
+      "sources": [
+        "S13",
+        "S24"
+      ],
+      "locator": "Attached image, top-to-bottom row 5; Campbell–Cooper–Ye Table 7, printed p.45, level 2, N=71",
+      "step": "N summands before reciprocal",
+      "convergence": "\\log_{10}(D/256)\\ \\mathrm{digits/term}",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "status": "exact algebraic match to a tabulated literature identity; 500-digit numerical check",
+      "parallelism": "Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.",
+      "relation": "Equivalent to level-2 table entry N=71; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.",
+      "asymptotic_digits_per_step": 13.850180700885456
+    },
+    {
+      "id": "PI-INT-001",
+      "name": "Arctangent integral, Simpson evaluation",
+      "family": "INT",
+      "kind": "integral_atan",
+      "latex": "\\pi=4\\int_0^1\\frac{dx}{1+x^2}",
+      "sources": [
+        "S06"
+      ],
+      "locator": "Fundamental theorem of calculus",
+      "step": "N Simpson panels (2N subintervals)",
+      "convergence": "|e_N|=O(N^{-4})\\ \\text{(bound, not necessarily sharp)}",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Quadrature samples are independent; parallel reduction is straightforward.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence."
+    },
+    {
+      "id": "PI-INT-002",
+      "name": "Quarter-circle area, midpoint evaluation",
+      "family": "INT",
+      "kind": "integral_circle",
+      "latex": "\\pi=4\\int_0^1\\sqrt{1-x^2}\\,dx",
+      "sources": [
+        "S06"
+      ],
+      "locator": "Circle area; direct substitution x=sin(t)",
+      "step": "N midpoint subintervals",
+      "convergence": "|e_N|=\\Theta(N^{-3/2})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Quadrature samples are independent.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence."
+    },
+    {
+      "id": "PI-INT-003",
+      "name": "Gaussian integral, transformed midpoint evaluation",
+      "family": "INT",
+      "kind": "integral_gaussian",
+      "latex": "\\pi=4\\left[\\int_0^1\\frac{\\exp\\!\\left(-\\left(\\frac{t}{1-t}\\right)^2\\right)}{(1-t)^2}\\,dt\\right]^2",
+      "sources": [
+        "S20"
+      ],
+      "locator": "Gaussian integral with x=t/(1-t)",
+      "step": "N midpoint subintervals",
+      "convergence": "|e_N|=O(N^{-2})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Quadrature samples are independent; transcendental function costs are included.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence."
+    },
+    {
+      "id": "PI-ITR-001",
+      "name": "Archimedes polygon iteration",
+      "family": "ITR",
+      "kind": "archimedes",
+      "latex": "\\begin{gathered}u_0=2\\sqrt3,\\quad l_0=3,\\quad u_{k+1}=\\frac{2u_kl_k}{u_k+l_k},\\quad l_{k+1}=\\sqrt{u_{k+1}l_k},\\\\\\pi=\\lim_{N\\to\\infty}\\frac{u_N+l_N}{2},\\qquad l_N<\\pi<u_N.\\end{gathered}",
+      "sources": [
+        "S02"
+      ],
+      "locator": "Algorithm 68; midpoint chosen as reported approximation",
+      "step": "N polygon doublings",
+      "convergence": "|e_N|=\\Theta(4^{-N})",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Iterations depend on preceding values.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence.",
+      "error_latex": "|e_N|\\leq (u_N-l_N)/2",
+      "asymptotic_digits_per_step": 0.6020599913279624
+    },
+    {
+      "id": "PI-ITR-002",
+      "name": "Gauss–Legendre / Brent–Salamin",
+      "family": "ITR",
+      "kind": "agm",
+      "latex": "\\begin{gathered}a_0=1,\\ b_0=1/\\sqrt2,\\ t_0=1/4,\\ p_0=1,\\\\a_{k+1}=(a_k+b_k)/2,\\quad b_{k+1}=\\sqrt{a_kb_k},\\\\t_{k+1}=t_k-p_k(a_k-a_{k+1})^2,\\quad p_{k+1}=2p_k,\\\\\\pi=\\lim_{N\\to\\infty}\\frac{(a_N+b_N)^2}{4t_N}.\\end{gathered}",
+      "sources": [
+        "S09"
+      ],
+      "locator": "Gauss–Legendre quadratic algorithm",
+      "step": "N AGM updates",
+      "convergence": "d_{N+1}\\sim 2d_N",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Iteration chain is sequential; high precision multiplications and roots can use a parallel arithmetic library.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence."
+    },
+    {
+      "id": "PI-ITR-003",
+      "name": "Borwein cubic",
+      "family": "ITR",
+      "kind": "cubic",
+      "latex": "\\begin{gathered}a_0=1/3,\\quad s_0=(\\sqrt3-1)/2,\\\\r_{k+1}=\\frac{3}{1+2(1-s_k^3)^{1/3}},\\quad s_{k+1}=(r_{k+1}-1)/2,\\\\a_{k+1}=r_{k+1}^2a_k-3^k(r_{k+1}^2-1),\\quad\\pi=\\lim_{N\\to\\infty}a_N^{-1}.\\end{gathered}",
+      "sources": [
+        "S02"
+      ],
+      "locator": "Algorithm 70",
+      "step": "N cubic updates",
+      "convergence": "d_{N+1}\\sim 3d_N",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Sequential updates; arithmetic-level parallelism is possible.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence."
+    },
+    {
+      "id": "PI-ITR-004",
+      "name": "Borwein quartic",
+      "family": "ITR",
+      "kind": "quartic",
+      "latex": "\\begin{gathered}a_0=6-4\\sqrt2,\\quad y_0=\\sqrt2-1,\\\\y_{k+1}=\\frac{1-(1-y_k^4)^{1/4}}{1+(1-y_k^4)^{1/4}},\\\\a_{k+1}=a_k(1+y_{k+1})^4-2^{2k+3}y_{k+1}(1+y_{k+1}+y_{k+1}^2),\\\\\\pi=\\lim_{N\\to\\infty}a_N^{-1}.\\end{gathered}",
+      "sources": [
+        "S09",
+        "S02"
+      ],
+      "locator": "Algorithm 71; equivalence proved by Brent",
+      "step": "N quartic updates",
+      "convergence": "d_{N+1}\\sim4d_N",
+      "params": {},
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Sequential updates; arithmetic-level parallelism is possible.",
+      "relation": "One quartic update is equivalent to two Gauss–Legendre updates in exact arithmetic."
+    },
+    {
+      "id": "PI-PAR-001",
+      "name": "Saha–Sinha parametric expansion",
+      "family": "PAR",
+      "kind": "saha",
+      "latex": "\\begin{gathered}\\pi=4+\\sum_{n=1}^{\\infty}\\frac{1}{n!}\\left(\\frac{1}{n+\\lambda}-\\frac{4}{2n+1}\\right)\\left(\\frac{(2n+1)^2}{4(n+\\lambda)}-n\\right)_{n-1},\\\\\\lambda>0,\\qquad (a)_j=\\prod_{r=0}^{j-1}(a+r).\\end{gathered}",
+      "sources": [
+        "S14",
+        "S15"
+      ],
+      "locator": "Supplement section IV; corrected transcription of earlier image",
+      "step": "N corrections after 4",
+      "convergence": "\\text{Parameter-dependent; measured rather than assigned a universal slope}",
+      "params": {
+        "lambda": 3
+      },
+      "status": "published identity; numerical implementation checked",
+      "parallelism": "Summands are independent, but naive rising products require quadratic total work.",
+      "relation": "Distinct catalogue entry; family membership is not a claim of mathematical independence."
+    }
+  ]
+}

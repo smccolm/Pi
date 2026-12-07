@@ -1,0 +1,83 @@
+{
+  "id": "Campbell-13260",
+  "backend": "native",
+  "implementation": "Campbell finite sum via specialized elliptic recurrence",
+  "workers": 16,
+  "strategy": "fresh-targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 131768088172700,
+  "deadline_qpc_ns": 131778088172700,
+  "pid": 34032,
+  "kill_requested_ns": 10000103200,
+  "joined_ns": 10016300800,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 58208900,
+      "steps": 750,
+      "working_dps": 115450,
+      "work": 12,
+      "bytes": 47985
+    },
+    {
+      "received_ns": 8607688800,
+      "steps": 800000,
+      "working_dps": 123098626,
+      "work": 21,
+      "bytes": 51115648,
+      "cfg_sha256": "ad93ab8283d6a8b310660b2158bc78a72b92458a1041b71753f523bdfe97f7b0",
+      "solver_log": "trial-01-0.txt",
+      "core_audit": {
+        "samples": 148,
+        "core_masks": [
+          "0x3",
+          "0xc",
+          "0x30",
+          "0xc0",
+          "0x300",
+          "0xc00",
+          "0x3000",
+          "0xc000",
+          "0x30000",
+          "0xc0000",
+          "0x300000",
+          "0xc00000",
+          "0x3000000",
+          "0xc000000",
+          "0x30000000",
+          "0xc0000000"
+        ],
+        "pinned_thread_cpu_seconds_per_core": [
+          0.140625,
+          0.15625,
+          0.203125,
+          0.15625,
+          0.109375,
+          0.09375,
+          0.125,
+          0.09375,
+          0.140625,
+          0.109375,
+          0.125,
+          0.140625,
+          0.140625,
+          0.140625,
+          0.078125,
+          0.0625
+        ],
+        "cores_with_measured_cpu": 16,
+        "affinity_audit_completed": true
+      }
+    }
+  ],
+  "status": "published",
+  "steps": 800000,
+  "working_dps": 123098626,
+  "work": 21,
+  "last_report_ns": 8607688800,
+  "certificate_sha256": "412f02a3ad6c5d7ee3c0db82132bb340f6f073dc38b09e600baa31b8ce870680",
+  "trial": 1,
+  "started_utc": "2026-12-06T09:04:53.304705+00:00"
+}

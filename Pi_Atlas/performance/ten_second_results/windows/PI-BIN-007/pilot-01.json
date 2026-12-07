@@ -1,0 +1,75 @@
+{
+  "plan": {
+    "backend": "native",
+    "workers": 16,
+    "target": 7962310,
+    "elasticity": 0.76,
+    "first": 0.1,
+    "kernel": "catalogue",
+    "implementation": "FLINT integer-polynomial binary splitting"
+  },
+  "mode": "batch",
+  "run": {
+    "id": "PI-BIN-007",
+    "backend": "native",
+    "implementation": "FLINT integer-polynomial binary splitting",
+    "workers": 16,
+    "strategy": "batch",
+    "budget_ns": 10000000000,
+    "window_start_qpc_ns": 74100758811400,
+    "deadline_qpc_ns": 74110758811400,
+    "pid": 32712,
+    "kill_requested_ns": 10000123900,
+    "joined_ns": 10011726000,
+    "observed_exit_code": -15,
+    "cpu_seconds": 82.5,
+    "average_cpu_cores": 8.25,
+    "rejected_late_messages": 0,
+    "checkpoint_count": 4,
+    "checkpoints": [
+      {
+        "received_ns": 1050900,
+        "steps": 2,
+        "working_dps": 80,
+        "work": 2,
+        "bytes": 47
+      },
+      {
+        "received_ns": 374748400,
+        "steps": 704433,
+        "working_dps": 796261,
+        "work": 796231,
+        "bytes": 330654
+      },
+      {
+        "received_ns": 3665637700,
+        "steps": 8104762,
+        "working_dps": 9161102,
+        "work": 9161072,
+        "bytes": 3804079
+      },
+      {
+        "received_ns": 9103691100,
+        "steps": 9239427,
+        "working_dps": 10443652,
+        "work": 10443622,
+        "bytes": 4336646
+      }
+    ],
+    "status": "published",
+    "steps": 9239427,
+    "working_dps": 10443652,
+    "work": 10443622,
+    "last_report_ns": 9103691100,
+    "matching_digits": 10443622,
+    "verification_places": 10485760,
+    "integer_part_matches": true,
+    "candidate_mismatch_digit": 3,
+    "pi_mismatch_digit": 4,
+    "certificate_sha256": "ce0475d1e7937282e4a57191ddfbf5bf69ca6895f9401d7ad7affdfead836cd2",
+    "certificate_bytes": 4336654,
+    "verification_seconds": 1.0741253000014694,
+    "started_utc": "2026-12-05T17:03:47.446699+00:00",
+    "finished_utc": "2026-12-05T17:03:58.926414+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "budget_seconds": 10,
+  "trials_per_formula": 10,
+  "verified_reference_hex_places": 240500173,
+  "formulas": {
+    "PI-HYP-017": {
+      "name": "Ramanujan 1914 equation 44 (1103 series)",
+      "historical_best": 24225464,
+      "historical_median": 22380052.5,
+      "scores": [
+        289590856,
+        289590856,
+        289590856,
+        289590856,
+        289590856,
+        289590856,
+        289590856,
+        289590856,
+        289590856,
+        289590856
+      ],
+      "median": 289590856.0,
+      "best": 289590856,
+      "minimum": 289590856,
+      "median_ratio": 12.939686178126705,
+      "best_ratio": 11.953985938102155,
+      "mean_correct_digits_per_second": 28959085.6,
+      "target_hex_places": 240500000,
+      "target_receipts": 10,
+      "measured_steps": [
+        36278061,
+        36278061,
+        36278061,
+        36278061,
+        36278061,
+        36278061,
+        36278061,
+        36278061,
+        36278061,
+        36278061
+      ],
+      "last_receipt_seconds": [
+        8.951972,
+        8.8143069,
+        8.9097741,
+        8.7923741,
+        8.8117273,
+        8.8850528,
+        8.857345,
+        8.8614414,
+        8.9072924,
+        8.8312494
+      ]
+    },
+    "PI-ITR-002": {
+      "name": "Gauss\u2013Legendre / Brent\u2013Salamin",
+      "historical_best": 4615238,
+      "historical_median": 4615238.0,
+      "scores": [
+        105360498,
+        105360498,
+        105360498,
+        105360498,
+        105360498,
+        105360498,
+        105360498,
+        105360498,
+        105360498,
+        105360498
+      ],
+      "median": 105360498.0,
+      "best": 105360498,
+      "minimum": 105360498,
+      "median_ratio": 22.828833095931348,
+      "best_ratio": 22.828833095931348,
+      "mean_correct_digits_per_second": 10536049.8,
+      "target_hex_places": 87500000,
+      "target_receipts": 10,
+      "measured_steps": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "last_receipt_seconds": [
+        8.3770922,
+        8.276074,
+        8.0816224,
+        8.0928326,
+        8.1206742,
+        8.0346247,
+        8.0289119,
+        8.1141408,
+        8.003333,
+        8.0057675
+      ]
+    }
+  },
+  "historical_chudnovsky": {
+    "scores": [
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796
+    ],
+    "hex_places": [
+      240000000,
+      240000000,
+      240000000,
+      240000000,
+      240000000,
+      240000000,
+      240000000,
+      240000000,
+      240000000,
+      240000000
+    ],
+    "median_receipt_seconds": 8.3517627,
+    "configuration_sha256": "0458863f269f6fa87459ed543f7b7799110fd311621f526bdf124061350572e9"
+  },
+  "comparison_basis": "Historical Atlas ten-run distribution versus fresh ten hard-cutoff windows",
+  "verification": "Arb interval and independent y-cruncher Chudnovsky, exact integer first-mismatch check",
+  "report_sha256": "34bbc3bae1f80b9b9a5da5f33acd57ea797cc3abfd1725de22ce471ce1a8cab1"
+}

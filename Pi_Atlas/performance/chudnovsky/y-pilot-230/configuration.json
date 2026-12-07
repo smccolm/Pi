@@ -1,0 +1,17 @@
+{
+  "plan": {
+    "exe": "E:\\Pi\\.work\\y-cruncher v0.8.7.9547b\\Binaries\\22-ZN4 ~ Kizuna.exe",
+    "hex_digits": [
+      1000,
+      230000000
+    ],
+    "stride": 120000000,
+    "workers": 32,
+    "backend": "native",
+    "implementation": "y-cruncher Zen 4 Chudnovsky (1988), hexadecimal output"
+  },
+  "repeats": 1,
+  "calibration": true,
+  "budget_ns": 10000000000,
+  "solver_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51"
+}

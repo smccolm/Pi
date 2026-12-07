@@ -1,0 +1,286 @@
+[
+  [
+    0.020787500019650906,
+    "Running from console..."
+  ],
+  [
+    0.02084640000248328,
+    "Checking processor/OS features..."
+  ],
+  [
+    0.020851100009167567,
+    "Required Features:"
+  ],
+  [
+    0.02085200001602061,
+    "x64, ABM, BMI1, BMI2, ADX,"
+  ],
+  [
+    0.020852600020589307,
+    "SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2,"
+  ],
+  [
+    0.02085359999909997,
+    "AVX, FMA3, AVX2,"
+  ],
+  [
+    0.020854300004430115,
+    "AVX512-(F/CD/VL/BW/DQ/IFMA/VBMI/VBMI2/GFNI)"
+  ],
+  [
+    0.06658310000784695,
+    "Reading Hardware Topology..."
+  ],
+  [
+    0.06659940001554787,
+    "Logical Cores:"
+  ],
+  [
+    0.06660069999634288,
+    "0-31"
+  ],
+  [
+    0.06662389999837615,
+    "Physical Cores:"
+  ],
+  [
+    0.06662570001208223,
+    "even{0-30}"
+  ],
+  [
+    0.06667319999542087,
+    "NUMA Node 0:"
+  ],
+  [
+    0.06667580001521856,
+    "0-31"
+  ],
+  [
+    0.06669030000921339,
+    "Scheduling Group 0:"
+  ],
+  [
+    0.0666923999961,
+    "0-31"
+  ],
+  [
+    0.07718009999371134,
+    "Custom Compute a Constant"
+  ],
+  [
+    0.07718399999430403,
+    "1     Constant:   Pi"
+  ],
+  [
+    0.07719949999591336,
+    "2     Algorithm:  Chudnovsky (1988) (reduced memory)"
+  ],
+  [
+    0.07720280002104118,
+    "3     Decimal Digits:         289,281,826"
+  ],
+  [
+    0.07720900001004338,
+    "4     Hexadecimal Digits:     240,243,357"
+  ],
+  [
+    0.07721879999735393,
+    "5     Digit Output:           Compressed YCD (.ycd)"
+  ],
+  [
+    0.07722040000953712,
+    "6     Verify Output:          Disabled"
+  ],
+  [
+    0.07722560002002865,
+    "7     Computation Mode:       Ram Only"
+  ],
+  [
+    0.07724700000835583,
+    "8     Multi-Threading:        Task Queue  ->  24 / ? / 16  (suppress SMT)"
+  ],
+  [
+    0.0772593000147026,
+    "9     Logical Memory Needed:  1.26 GiB     C malloc()"
+  ],
+  [
+    0.07726970000658184,
+    "Logical Disk Needed:     0 bytes  +   231 MiB for output"
+  ],
+  [
+    0.07727480001631193,
+    "20/21  Load/Save Configuration File"
+  ],
+  [
+    0.07728670001961291,
+    "0     Start Computation!"
+  ],
+  [
+    0.14527550002094358,
+    "Constant:   Pi"
+  ],
+  [
+    0.14527830001316033,
+    "Algorithm:  Chudnovsky (1988) (reduced memory)"
+  ],
+  [
+    0.14527940002153628,
+    "Decimal Digits:       289,281,826"
+  ],
+  [
+    0.14528170000994578,
+    "Hexadecimal Digits:   240,243,357"
+  ],
+  [
+    0.1453052000142634,
+    "Computation Mode:     Ram Only"
+  ],
+  [
+    0.14532260000123642,
+    "Multi-Threading:      Task Queue  ->  24 / ? / 16  (suppress SMT)"
+  ],
+  [
+    0.1453357000136748,
+    "Start Time: Sun Dec  6 05:22:49 2026"
+  ],
+  [
+    0.3086884999938775,
+    "Working Memory...  1.25 GiB  (spread: 100%/1)"
+  ],
+  [
+    0.3263624999963213,
+    "Twiddle Tables...  11.2 MiB  (spread: 100%/1)"
+  ],
+  [
+    0.32637070000055246,
+    "Begin Computation:"
+  ],
+  [
+    0.326373899995815,
+    "Series CommonP2B3...  20,398,336 terms  (Expansion Factor = 2.585)"
+  ],
+  [
+    4.1796288000186905,
+    "Time:    3.853 seconds  ( 0.064 minutes )"
+  ],
+  [
+    4.17964060002123,
+    "Large Division..."
+  ],
+  [
+    4.442803200014168,
+    "Time:    0.263 seconds  ( 0.004 minutes )"
+  ],
+  [
+    4.44282630001544,
+    "InvSqrt(10005)..."
+  ],
+  [
+    4.625184200005606,
+    "Time:    0.182 seconds  ( 0.003 minutes )"
+  ],
+  [
+    4.62519630001043,
+    "Large Multiply..."
+  ],
+  [
+    4.743978100013919,
+    "Time:    0.119 seconds  ( 0.002 minutes )"
+  ],
+  [
+    4.744007400004193,
+    "Pi:  4.418 seconds  ( 0.074 minutes )"
+  ],
+  [
+    4.744033499999205,
+    "Writing Hexadecimal Digits:"
+  ],
+  [
+    5.005243000021437,
+    "Time:    0.261 seconds  ( 0.004 minutes )"
+  ],
+  [
+    5.005252600007225,
+    "Base Converting:"
+  ],
+  [
+    5.366900299995905,
+    "Time:    0.362 seconds  ( 0.006 minutes )"
+  ],
+  [
+    5.366910500015365,
+    "Writing Decimal Digits:"
+  ],
+  [
+    5.634909100015648,
+    "Time:    0.268 seconds  ( 0.004 minutes )"
+  ],
+  [
+    5.636124700016808,
+    "Start Time: Sun Dec  6 05:22:49 2026"
+  ],
+  [
+    5.636126299999887,
+    "End Time:   Sun Dec  6 05:22:55 2026"
+  ],
+  [
+    5.636131300008856,
+    "Total Computation Time:     4.779 seconds  ( 0.080 minutes )"
+  ],
+  [
+    5.636144699994475,
+    "Start-to-End Wall Time:     5.492 seconds  ( 0.092 minutes )"
+  ],
+  [
+    5.636172600003192,
+    "CPU Utilization:         1344.02 %  +   37.92 % kernel overhead"
+  ],
+  [
+    5.636185600014869,
+    "Multi-core Efficiency:     42.00 %  +    1.19 % kernel overhead"
+  ],
+  [
+    5.636197000014363,
+    "Last Decimal Digits:  Pi"
+  ],
+  [
+    5.636212000012165,
+    "8215623059 7433754666 4438480508 6659378486 6581424991  :  289,281,800"
+  ],
+  [
+    5.636214199999813,
+    "3314990921 6429567899 663335"
+  ],
+  [
+    5.636469200020656,
+    "Spot Check: Unavailable - Digit file not found."
+  ],
+  [
+    5.842622099997243,
+    "Program:              y-cruncher v0.8.7 Build 9547-icx"
+  ],
+  [
+    5.842634000000544,
+    "Tuning Profile:       Windows/22-ZN4 ~ Kizuna => Kizuna (20241023)"
+  ],
+  [
+    5.842635300010443,
+    "Processor(s):         AMD Ryzen 9 7950X 16-Core Processor"
+  ],
+  [
+    5.842675599997165,
+    "Topology:             32 threads / 16 cores / 1 socket / 1 NUMA node"
+  ],
+  [
+    5.842676600004779,
+    "Usable Memory:        67,756,347,392 (63.1 GiB)"
+  ],
+  [
+    5.842677100008586,
+    "Est. CPU Frequency:   5,439,470,380 Hz"
+  ],
+  [
+    6.020587600010913,
+    "Validation File: Pi - 20261206-052255.txt"
+  ]
+]

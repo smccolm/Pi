@@ -1,0 +1,103 @@
+{
+  "plan": {
+    "backend": "native",
+    "workers": 1,
+    "target": 3824137,
+    "elasticity": 0.76,
+    "first": 0.65,
+    "kernel": "catalogue",
+    "implementation": "MPFR recurrence with completed-update checkpoints"
+  },
+  "mode": "batch",
+  "run": {
+    "id": "PI-ITR-005",
+    "backend": "native",
+    "implementation": "MPFR recurrence with completed-update checkpoints",
+    "workers": 1,
+    "strategy": "batch",
+    "budget_ns": 10000000000,
+    "window_start_qpc_ns": 99521596735600,
+    "deadline_qpc_ns": 99531596735600,
+    "pid": 34024,
+    "kill_requested_ns": 10000000100,
+    "joined_ns": 10007073100,
+    "observed_exit_code": -15,
+    "cpu_seconds": 10.0,
+    "average_cpu_cores": 1.0,
+    "rejected_late_messages": 0,
+    "checkpoint_count": 8,
+    "checkpoints": [
+      {
+        "received_ns": 368200,
+        "steps": 2,
+        "working_dps": 80,
+        "work": 2,
+        "bytes": 46
+      },
+      {
+        "received_ns": 1413427100,
+        "steps": 2,
+        "working_dps": 2485689,
+        "work": 2485689,
+        "bytes": 1032175
+      },
+      {
+        "received_ns": 1999056900,
+        "steps": 3,
+        "working_dps": 2485689,
+        "work": 2485689,
+        "bytes": 1032175
+      },
+      {
+        "received_ns": 2576208200,
+        "steps": 4,
+        "working_dps": 2485689,
+        "work": 2485689,
+        "bytes": 1032175
+      },
+      {
+        "received_ns": 3175097600,
+        "steps": 5,
+        "working_dps": 2485689,
+        "work": 2485689,
+        "bytes": 1032175
+      },
+      {
+        "received_ns": 3766441000,
+        "steps": 6,
+        "working_dps": 2485689,
+        "work": 2485689,
+        "bytes": 1032176
+      },
+      {
+        "received_ns": 4258150200,
+        "steps": 7,
+        "working_dps": 2485689,
+        "work": 2485689,
+        "bytes": 1032176
+      },
+      {
+        "received_ns": 4511439100,
+        "steps": 8,
+        "working_dps": 2485689,
+        "work": 2485689,
+        "bytes": 1032175
+      }
+    ],
+    "status": "published",
+    "steps": 8,
+    "working_dps": 2485689,
+    "work": 2485689,
+    "last_report_ns": 4511439100,
+    "matching_digits": 2485720,
+    "verification_places": 2490368,
+    "integer_part_matches": true,
+    "candidate_mismatch_digit": 6,
+    "pi_mismatch_digit": 4,
+    "certificate_sha256": "c3e4213e9f6af77c0823c887516f903e2336632ba3a4c4c0c59d24b8e6190713",
+    "certificate_bytes": 1032183,
+    "verification_seconds": 0.14830570000049192,
+    "started_utc": "2026-12-06T00:07:27.186876+00:00",
+    "finished_utc": "2026-12-06T00:07:37.731965+00:00"
+  }
+}

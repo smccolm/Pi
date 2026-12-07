@@ -1,0 +1,6 @@
+Run Run_One_Second_Benchmark.cmd on the PC to be measured.
+Python 3.10+ (64-bit) is required. Initial setup needs internet access.
+The program validates all 226 formulas, calibrates applicable CPU/GPU candidates, and records three fresh one-second runs per formula.
+Outputs: performance/local_results/One_Second_Results.csv and all_results.json.
+The folder retains progress, so restarting resumes completed formulas.
+This standalone packet is the calculation runner. The full Pi Atlas release also includes the graphical results viewer and reports.

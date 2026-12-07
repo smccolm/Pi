@@ -1,0 +1,12 @@
+{
+  "certificate_sha256": "4013f97bd61fcecb6445e306cd80baa6bbd2f4cac27c00283212f369ed4bd571",
+  "reference_sha256": "9ec557e58715cfd600fde13c6c7e5d702587a3048eb9c052ba4087c0eb9bfab8",
+  "radius_hex_ulps": 4,
+  "score": {
+    "matching_digits": 823618067,
+    "first_mismatch_position": 823618068,
+    "candidate_digit": 5,
+    "pi_digit": 6,
+    "verification_places": 823618117
+  }
+}

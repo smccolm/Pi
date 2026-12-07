@@ -1,0 +1,98 @@
+{
+  "id": "PI-ARC-005",
+  "backend": "native",
+  "implementation": "Integer-polynomial binary splitting per rational component",
+  "workers": 16,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 71498645220600,
+  "deadline_qpc_ns": 71508645220600,
+  "pid": 24696,
+  "kill_requested_ns": 10000018600,
+  "joined_ns": 10007369700,
+  "observed_exit_code": -15,
+  "cpu_seconds": 31.609375,
+  "average_cpu_cores": 3.1609375,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 9,
+  "checkpoints": [
+    {
+      "received_ns": 1441700,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 46
+    },
+    {
+      "received_ns": 59747900,
+      "steps": 56711,
+      "working_dps": 191712,
+      "work": 191682,
+      "bytes": 79620
+    },
+    {
+      "received_ns": 686226000,
+      "steps": 378034,
+      "working_dps": 1277911,
+      "work": 1277881,
+      "bytes": 530654
+    },
+    {
+      "received_ns": 1408245700,
+      "steps": 430958,
+      "working_dps": 1456814,
+      "work": 1456784,
+      "bytes": 604942
+    },
+    {
+      "received_ns": 2245741400,
+      "steps": 491291,
+      "working_dps": 1660763,
+      "work": 1660733,
+      "bytes": 689630
+    },
+    {
+      "received_ns": 3453696400,
+      "steps": 560070,
+      "working_dps": 1893265,
+      "work": 1893235,
+      "bytes": 786175
+    },
+    {
+      "received_ns": 5179196100,
+      "steps": 638479,
+      "working_dps": 2158317,
+      "work": 2158287,
+      "bytes": 896235
+    },
+    {
+      "received_ns": 7091802300,
+      "steps": 727865,
+      "working_dps": 2460477,
+      "work": 2460447,
+      "bytes": 1021704
+    },
+    {
+      "received_ns": 9373571100,
+      "steps": 829765,
+      "working_dps": 2804939,
+      "work": 2804909,
+      "bytes": 1164739
+    }
+  ],
+  "status": "published",
+  "steps": 829765,
+  "working_dps": 2804939,
+  "work": 2804909,
+  "last_report_ns": 9373571100,
+  "matching_digits": 2804937,
+  "verification_places": 2818048,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 9,
+  "pi_mismatch_digit": 5,
+  "certificate_sha256": "cbe03cb6161c899912cd60079666d40ac65381c723afbf767994c34c682eabc1",
+  "certificate_bytes": 1164747,
+  "verification_seconds": 0.003199200000381097,
+  "started_utc": "2026-12-05T16:20:25.333572+00:00",
+  "finished_utc": "2026-12-05T16:20:35.728301+00:00"
+}

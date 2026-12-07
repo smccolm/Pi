@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "source": "S02",
+      "formula_number": 34,
+      "terms": 128,
+      "exact_lower_bound_exceeds_four": true,
+      "conservative_lower_bound_integer": 11,
+      "tail_bound_upper_scientific": "1.21884e-62",
+      "certificate": "Exact Fraction arithmetic; binomial(4n,n)>=4^n; polynomial absolute coefficient bound; sum of n^2 r^n; 0<log(2), sqrt(3)<2, pi<4.",
+      "printed_index": 0,
+      "candidate_repaired_index": 1
+    },
+    {
+      "source": "S02",
+      "formula_number": 35,
+      "terms": 128,
+      "exact_lower_bound_exceeds_four": true,
+      "conservative_lower_bound_integer": 6,
+      "tail_bound_upper_scientific": "1.86663e-62",
+      "certificate": "Exact Fraction arithmetic; binomial(4n,n)>=4^n; polynomial absolute coefficient bound; sum of n^2 r^n; 0<log(2), sqrt(3)<2, pi<4.",
+      "printed_index": 0,
+      "candidate_repaired_index": 1
+    }
+  ],
+  "conclusion": "The two expressions with their printed n=0 index cannot equal pi. This certificate does not by itself prove their proposed n=1 repairs."
+}

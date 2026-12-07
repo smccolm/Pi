@@ -1,0 +1,46 @@
+{
+  "id": "PI-HYP-018",
+  "backend": "native",
+  "implementation": "C Chudnovsky binary splitting with retained prefix",
+  "workers": 32,
+  "strategy": "incremental",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 127240065511400,
+  "deadline_qpc_ns": 127250065511400,
+  "pid": 37492,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10027814400,
+  "observed_exit_code": -15,
+  "cpu_seconds": 88.953125,
+  "average_cpu_cores": 8.8953125,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 3892100,
+      "steps": 2,
+      "working_dps": 53,
+      "work": 2,
+      "bytes": 26
+    },
+    {
+      "received_ns": 7110650100,
+      "steps": 4900000,
+      "working_dps": 69490097,
+      "work": 4900000,
+      "bytes": 28855142
+    }
+  ],
+  "status": "published",
+  "steps": 4900000,
+  "working_dps": 69490097,
+  "work": 4900000,
+  "last_report_ns": 7110650100,
+  "certificate_sha256": "b01a0473753b3c664634bd8ffb75513602c4d05f28e56710e69bc85ab40a3f88",
+  "started_utc": "2026-12-06T07:49:25.651075+00:00",
+  "matching_digits": 69490073,
+  "verification_places": 69533696,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 2,
+  "pi_mismatch_digit": 1
+}

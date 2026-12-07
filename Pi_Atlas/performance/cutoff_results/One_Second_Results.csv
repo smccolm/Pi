@@ -1,0 +1,227 @@
+﻿rank,id,name,family,maximum_digits,median_digits,minimum_digits,budget_seconds,median_cpu_cores,backend,implementation,strategy,workers,best_trial,steps,working_dps,best_last_report_ms,best_checkpoint_count
+1,PI-HYP-018,Chudnovsky,HYP,4856902,4856902,4856902,1,4.890625,native,FLINT integer-polynomial binary splitting,batch,32,1,342478,4856877,779.732,3
+2,PI-HYP-012,Ramanujan 1914 equation 39,HYP,4623174,4623174,273441,1,5.15625,native,FLINT integer-polynomial binary splitting,batch,16,2,784794,4623171,970.6298,3
+3,PI-HYP-017,Ramanujan 1914 equation 44 (1103 series),HYP,3570359,3570359,3570359,1,5.171875,native,FLINT integer-polynomial binary splitting,batch,32,1,447271,3570353,740.5902,3
+4,PI-BIN-023,Sun 2020 rational-weight Chudnovsky transform,BIN,3095118,3095118,3095118,1,5.546875,native,FLINT integer-polynomial binary splitting,batch,32,1,218248,3095089,781.614,3
+5,PI-HYP-011,Ramanujan 1914 equation 38,HYP,2908874,2908874,2908874,1,5.125,native,FLINT integer-polynomial binary splitting,batch,16,1,659065,2908879,780.7099,3
+6,PI-HYP-048,"Ramanujan-type level 1, nu=67, alternating",HYP,2900966,2900966,2900966,1,4.265625,native,FLINT integer-polynomial binary splitting,batch,16,1,365805,2900960,748.1513,3
+7,PI-HYP-016,Ramanujan 1914 equation 43,HYP,2666697,2666697,2666697,1,5.125,native,FLINT integer-polynomial binary splitting,batch,32,1,668132,2666701,826.4037,3
+8,PI-HYP-015,Ramanujan 1914 equation 42,HYP,2577111,2577111,2577111,1,4.984375,native,FLINT integer-polynomial binary splitting,batch,16,1,762370,2577118,844.4327,3
+9,PI-HYP-047,"Ramanujan-type level 1, nu=43, alternating",HYP,2427241,2427241,2427241,1,4.390625,native,FLINT integer-polynomial binary splitting,batch,16,1,425140,2427237,673.7577,3
+10,PI-HYP-046,"Ramanujan-type level 1, nu=27, alternating",HYP,2417909,2417909,2417909,1,5.671875,native,FLINT integer-polynomial binary splitting,batch,16,1,627712,2417913,844.6349,3
+11,PI-HYP-115,"Ramanujan-type level 3, nu=89, alternating",HYP,2355894,2355894,2355894,1,5.15625,native,FLINT integer-polynomial binary splitting,batch,16,1,436443,2355892,592.5547,3
+12,PI-HYP-007,Ramanujan 1914 equation 34,HYP,2342518,2342518,2342518,1,6.09375,native,FLINT integer-polynomial binary splitting,batch,32,1,588265,2342522,753.3692,3
+13,PI-HYP-010,Ramanujan 1914 equation 37,HYP,2219226,2219226,2219226,1,6.359375,native,FLINT integer-polynomial binary splitting,batch,16,1,883961,2219235,735.3278,3
+14,PI-HYP-114,"Ramanujan-type level 3, nu=49, alternating",HYP,2137322,2137322,2137322,1,5.5625,native,FLINT integer-polynomial binary splitting,batch,16,1,614070,2137329,648.9885,3
+15,PI-HYP-113,"Ramanujan-type level 3, nu=41, alternating",HYP,2019043,2019043,2019043,1,5.59375,native,FLINT integer-polynomial binary splitting,batch,16,1,670711,2019052,903.6471,3
+16,PI-BIN-011,"Binomial series, Bailey formula 29",BIN,2005082,2005082,2005082,1,5.25,native,FLINT integer-polynomial binary splitting,batch,16,1,798668,2005103,835.5006,3
+17,PI-HYP-002,Ramanujan 1914 equation 29,HYP,1880305,1880305,1880305,1,6.921875,native,FLINT integer-polynomial binary splitting,batch,16,1,1041039,1880317,803.2504,3
+18,PI-HYP-112,"Ramanujan-type level 3, nu=25, alternating",HYP,1828582,1828582,108156,1,4.515625,native,FLINT integer-polynomial binary splitting,batch,16,2,960848,1828594,997.7921,3
+19,PI-BIN-021,Sun 2022 polynomial-weight inverse-pi series,BIN,1819789,1819789,1819789,1,7.140625,native,FLINT integer-polynomial binary splitting,batch,16,1,1007548,1819826,688.7894,3
+20,PI-HYP-020,Guillera inverse-square series,HYP,1792767,1792767,1792767,1,6.71875,native,FLINT integer-polynomial binary splitting,batch,16,1,595544,1792777,572.2026,3
+21,PI-BIN-022,Sun 2022 inverse-binomial square series,BIN,1778625,1778625,1778625,1,6.390625,native,FLINT integer-polynomial binary splitting,batch,16,1,984758,1778663,701.9163,3
+22,PI-HYP-014,Ramanujan 1914 equation 41,HYP,1702887,1702887,1702887,1,5.65625,native,FLINT integer-polynomial binary splitting,batch,16,1,892271,1702899,808.251,3
+23,PI-HYP-045,"Ramanujan-type level 1, nu=19, alternating",HYP,1630401,1630401,1630401,1,6.109375,native,FLINT integer-polynomial binary splitting,batch,32,1,601786,1630412,720.7367,3
+24,PI-HYP-009,Ramanujan 1914 equation 36,HYP,1567885,1567885,1567885,1,6.078125,native,FLINT integer-polynomial binary splitting,batch,16,1,932575,1567897,813.5134,3
+25,PI-HYP-027,"Ramanujan-type level 1, nu=4, positive",HYP,1502085,1502085,1502085,1,6.28125,native,FLINT integer-polynomial binary splitting,batch,32,1,676283,1502097,761.5086,3
+26,PI-ARC-012,Brink accelerated Nilakantha transform,ARC,1464269,1464269,1464269,1,5.484375,native,FLINT integer-polynomial binary splitting,batch,16,1,1295429,1464283,809.7672,3
+27,PI-DIG-002,Bellard binary-digit series,DIG,1424443,1424443,1424443,1,6.171875,native,parallel native rational block sums,batch,32,1,473188,1424448,573.4391,3
+28,PI-BIN-009,"Binomial series, Bailey formula 27",BIN,1418442,1418442,1418442,1,5.046875,native,FLINT integer-polynomial binary splitting,batch,16,1,1254898,1418470,761.339,3
+29,PI-HYP-005,Ramanujan 1914 equation 32,HYP,1382172,1382172,1382172,1,6.40625,native,FLINT integer-polynomial binary splitting,batch,32,1,924622,1382186,760.2597,3
+30,PI-HYP-006,Ramanujan 1914 equation 33,HYP,1326358,1326358,1326358,1,6.296875,native,FLINT integer-polynomial binary splitting,batch,32,1,887284,1326371,835.1143,3
+31,PI-BIN-007,"Binomial series, Bailey formula 25",BIN,1286834,1286834,1286834,1,5.671875,native,FLINT integer-polynomial binary splitting,batch,16,1,1138465,1286862,625.0061,3
+32,PI-BIN-008,"Binomial series, Bailey formula 26",BIN,1263297,1263297,1263297,1,5.3125,native,FLINT integer-polynomial binary splitting,batch,32,1,882591,1263324,661.8361,3
+33,PI-HYP-004,Ramanujan 1914 equation 31,HYP,1192834,1192834,1192834,1,6.984375,native,FLINT integer-polynomial binary splitting,batch,16,1,1055292,1192848,716.771,3
+34,PI-ITR-002,Gauss–Legendre / Brent–Salamin,ITR,1147569,1147569,1147569,1,1.0,native,MPFR roots and fused native arithmetic,batch,1,1,23,1147540,882.6703,3
+35,PI-BIN-004,"Binomial series, Bailey formula 22",BIN,1123266,1123266,1123266,1,7.578125,native,FLINT integer-polynomial binary splitting,batch,32,1,932872,1123306,973.2778,3
+36,PI-BIN-019,Guillera positive inverse-square series,BIN,1088800,1088800,1088800,1,8.8125,native,FLINT integer-polynomial binary splitting,batch,32,1,904228,1088815,843.7709,3
+37,PI-HYP-111,"Ramanujan-type level 3, nu=17, alternating",HYP,1047227,1047227,1047227,1,6.390625,native,FLINT integer-polynomial binary splitting,batch,16,1,869703,1047242,720.5779,3
+38,PI-BIN-003,"Binomial series, Bailey formula 21",BIN,1030880,1030880,1030880,1,7.78125,native,FLINT integer-polynomial binary splitting,batch,32,1,1141522,1030914,815.0007,3
+39,PI-HYP-013,Ramanujan 1914 equation 40,HYP,1018165,1018165,1018165,1,6.984375,native,FLINT integer-polynomial binary splitting,batch,16,1,1066986,1018180,586.9279,3
+40,PI-ARC-011,Arcsine at one half,ARC,963436,963436,963436,1,6.359375,native,FLINT integer-polynomial binary splitting,staged,16,1,1600219,963446,807.4475,3
+41,PI-HYP-044,"Ramanujan-type level 1, nu=11, alternating",HYP,910298,910298,910298,1,6.359375,native,FLINT integer-polynomial binary splitting,batch,32,1,712334,910311,843.8916,3
+42,PI-BIN-018,"Binomial series, Bailey formula 49",BIN,901933,53346,53346,1,4.71875,native,FLINT integer-polynomial binary splitting,batch,16,1,2996173,901957,939.2834,3
+43,PI-BIN-010,"Binomial series, Bailey formula 28",BIN,809787,809787,47893,1,5.21875,native,FLINT integer-polynomial binary splitting,batch,16,2,1345047,809817,919.8815,3
+44,PI-ITR-003,Borwein cubic,ITR,793059,793059,793059,1,1.0,native,MPFR roots and fused native arithmetic,batch,1,1,15,793036,891.8991,3
+45,PI-DIG-001,Bailey–Borwein–Plouffe,DIG,789734,789734,789734,1,2.671875,native,parallel native rational block sums,stream,32,1,655850,1224097,968.2276,11
+46,PI-HYP-142,"Ramanujan-type level 4, nu=4, alternating",HYP,769869,769869,769869,1,6.25,native,FLINT integer-polynomial binary splitting,batch,16,1,852481,769884,704.6993,3
+47,PI-ARC-008,Euler transformed Leibniz,ARC,761289,761289,761289,1,5.28125,native,FLINT integer-polynomial binary splitting,batch,16,1,2528941,761306,893.4546,3
+48,PI-HYP-001,Ramanujan 1914 equation 28,HYP,744399,744399,744399,1,6.8125,native,FLINT integer-polynomial binary splitting,batch,16,1,1236418,744416,676.096,3
+49,PI-BIN-001,"Binomial series, Bailey formula 19",BIN,735117,735117,735117,1,6.0625,native,FLINT integer-polynomial binary splitting,batch,32,1,1221021,735146,902.4267,3
+50,PI-HYP-026,"Ramanujan-type level 1, nu=2, positive",HYP,718689,718689,718689,1,5.84375,native,FLINT integer-polynomial binary splitting,batch,16,1,1079846,718705,696.6429,3
+51,PI-HYP-008,Ramanujan 1914 equation 35,HYP,674386,674386,674386,1,6.390625,native,FLINT integer-polynomial binary splitting,batch,16,1,1120128,674402,720.2927,3
+52,PI-BIN-005,"Binomial series, Bailey formula 23",BIN,670282,670282,670282,1,7.671875,native,FLINT integer-polynomial binary splitting,batch,16,1,1661877,670312,685.1592,3
+53,PI-ARC-014,Newton integrated binomial series,ARC,663575,663575,663575,1,6.9375,native,FLINT integer-polynomial binary splitting,batch,16,1,1102153,663580,754.5618,3
+54,PI-ITR-004,Borwein quartic,ITR,651063,651063,651063,1,1.015625,native,MPFR roots and fused native arithmetic,batch,1,1,12,651035,858.7561,3
+55,PI-DIG-003,Alternating base-four BBP-type series,DIG,634037,634037,634037,1,2.4375,native,parallel native rational block sums,stream,32,1,1053104,755989,953.0938,14
+56,PI-ITR-005,Borwein nonic iteration,ITR,618082,618082,618082,1,1.0,native,MPFR roots and fused native arithmetic,batch,1,1,9,618059,885.8428,3
+57,PI-DIG-004,"BBP-type block series, Bailey formula 16",DIG,595149,595149,595149,1,4.640625,native,parallel native rational block sums,batch,16,1,329501,595151,527.6462,3
+58,PI-BIN-015,"Binomial series, Bailey formula 33",BIN,522419,522419,522419,1,6.9375,native,FLINT integer-polynomial binary splitting,batch,32,1,1045386,522455,606.5329,3
+59,PI-HYP-065,"Ramanujan-type level 2, nu=2, positive",HYP,453311,453311,453311,1,6.953125,native,FLINT integer-polynomial binary splitting,batch,16,1,1123903,453328,621.3625,3
+60,PI-BIN-020,Sun 2020 inverse-central-binomial square series,BIN,421534,421534,421534,1,8.09375,native,FLINT integer-polynomial binary splitting,batch,32,1,700130,421538,872.5063,3
+61,PI-BIN-006,"Binomial series, Bailey formula 24",BIN,386546,386546,386546,1,3.828125,native,FLINT integer-polynomial binary splitting,batch,16,1,958405,386577,862.2935,3
+62,PI-HYP-094,"Ramanujan-type level 3, nu=2, positive",HYP,383033,383033,383033,1,6.09375,native,FLINT integer-polynomial binary splitting,batch,16,1,1272405,383051,815.063,3
+63,PI-HYP-043,"Ramanujan-type level 1, nu=7, alternating",HYP,362153,362153,362153,1,6.34375,native,FLINT integer-polynomial binary splitting,batch,16,1,1245661,362170,973.1267,3
+64,PI-HYP-077,"Ramanujan-type level 2, nu=7, alternating",HYP,334346,334346,334346,1,3.0625,native,FLINT integer-polynomial binary splitting,stream,16,1,280858,2006103,690.8225,3
+65,PI-HYP-110,"Ramanujan-type level 3, nu=9, alternating",HYP,298220,298220,298220,1,6.46875,native,FLINT integer-polynomial binary splitting,batch,16,1,1193456,298237,443.5491,3
+66,PI-CLS-008,Arctangent continued fraction,CLS,246207,246207,246207,1,1.0,native,GMP integer matrix binary splitting,batch,1,1,328207,246177,825.7302,3
+67,PI-HYP-019,Borwein class-number-two (sqrt 61),HYP,210390,210390,210390,1,1.765625,native,FLINT finite contiguous sums with native splitting,batch,32,1,8432,210360,569.559,3
+68,PI-ARC-013,Half-angle reduced arcsine,ARC,202944,202944,202944,1,1.0,native,stable MPFR radical chain plus native finite sums,batch,1,1,20618,211061,780.5619,3
+69,PI-HYP-064,"Ramanujan-type level 1, nu=403, alternating",HYP,202002,202002,202002,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,16,1,8365,201974,561.5802,3
+70,PI-HYP-063,"Ramanujan-type level 1, nu=267, alternating",HYP,192175,192175,192175,1,1.6875,native,FLINT finite contiguous sums with native splitting,batch,32,1,10085,192146,629.2061,3
+71,PI-HYP-093,"Ramanujan-type level 2, nu=253, alternating",HYP,189662,189662,189662,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,16,1,9831,189633,606.9611,3
+72,PI-HYP-133,"Ramanujan-type level 3, nu=409, alternating",HYP,184874,184874,184874,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,32,1,13303,184846,448.8314,3
+73,PI-HYP-042,"Ramanujan-type level 1, nu=58, positive",HYP,177072,177072,177072,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,32,1,10094,177043,600.4153,3
+74,PI-HYP-062,"Ramanujan-type level 1, nu=235, alternating",HYP,175678,175678,175678,1,1.6875,native,FLINT finite contiguous sums with native splitting,batch,32,1,9938,175649,599.9465,3
+75,PI-HYP-131,"Ramanujan-type level 3, nu=241, alternating",HYP,174717,174717,174717,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,16,1,17137,174700,515.2242,3
+76,PI-HYP-132,"Ramanujan-type level 3, nu=265, alternating",HYP,169788,169788,169788,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,32,1,15736,169775,461.8161,3
+77,PI-HYP-091,"Ramanujan-type level 2, nu=177, alternating",HYP,169354,169354,169354,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,10757,169325,568.6201,3
+78,PI-HYP-109,"Ramanujan-type level 3, nu=59, positive",HYP,167840,167840,167840,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,16,1,16671,167828,485.4923,3
+79,PI-HYP-076,"Ramanujan-type level 2, nu=95, positive",HYP,167837,167837,167837,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,10235,167807,536.9496,3
+80,PI-HYP-061,"Ramanujan-type level 1, nu=187, alternating",HYP,165795,165795,165795,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,10752,165766,551.7273,3
+81,PI-HYP-092,"Ramanujan-type level 2, nu=193, alternating",HYP,165649,165649,165649,1,1.75,native,FLINT finite contiguous sums with native splitting,batch,16,1,10012,165619,513.9734,3
+82,PI-HYP-130,"Ramanujan-type level 3, nu=209, alternating",HYP,162966,162966,162966,1,1.921875,native,FLINT finite contiguous sums with native splitting,batch,16,1,17421,162954,481.0072,3
+83,PI-HYP-041,"Ramanujan-type level 1, nu=37, positive",HYP,157217,157217,157217,1,1.6875,native,FLINT finite contiguous sums with native splitting,batch,32,1,11767,157194,604.0165,3
+84,PI-HYP-153,"Ramanujan-type level 4, nu=58, alternating",HYP,156807,156807,156807,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,16,1,18266,156793,486.8608,3
+85,PI-HYP-129,"Ramanujan-type level 3, nu=185, alternating",HYP,156332,156332,156332,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,16,1,18009,156318,489.4318,3
+86,PI-HYP-090,"Ramanujan-type level 2, nu=133, alternating",HYP,155108,155108,155108,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,32,1,11639,155087,581.1316,3
+87,PI-HYP-060,"Ramanujan-type level 1, nu=147, alternating",HYP,154520,154520,154520,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,16,1,11614,154492,575.8296,3
+88,PI-HYP-127,"Ramanujan-type level 3, nu=161, alternating",HYP,153493,153493,153493,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,16,1,19279,153486,499.592,3
+89,PI-HYP-025,"Ramanujan-type level 2, nu=71",HYP,152643,152643,152643,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,11021,152616,543.7728,3
+90,PI-HYP-074,"Ramanujan-type level 2, nu=51, positive",HYP,152285,152285,152285,1,1.671875,native,FLINT finite contiguous sums with native splitting,batch,32,1,13392,152261,643.4652,3
+91,PI-HYP-075,"Ramanujan-type level 2, nu=65, positive",HYP,150610,150610,150610,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,32,1,11455,150580,538.0957,3
+92,PI-CLS-009,Arcsine continued fraction,CLS,149712,149712,149712,1,1.0,native,GMP integer matrix binary splitting,batch,1,1,299320,149683,828.4272,3
+93,PI-HYP-128,"Ramanujan-type level 3, nu=169, alternating",HYP,148457,148457,148457,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,32,1,18089,148451,450.9123,3
+94,PI-HYP-040,"Ramanujan-type level 1, nu=28, positive",HYP,146249,146249,146249,1,1.6875,native,FLINT finite contiguous sums with native splitting,batch,32,1,13056,146232,592.9581,3
+95,PI-HYP-058,"Ramanujan-type level 1, nu=115, alternating",HYP,145658,145658,145658,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,12784,145635,582.1422,3
+96,PI-HYP-108,"Ramanujan-type level 3, nu=34, positive",HYP,144955,144955,144955,1,1.921875,native,FLINT finite contiguous sums with native splitting,batch,32,1,20265,144946,493.5775,3
+97,PI-HYP-059,"Ramanujan-type level 1, nu=123, alternating",HYP,143729,143729,143729,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,32,1,12084,143702,562.1154,3
+98,PI-HYP-126,"Ramanujan-type level 3, nu=145, alternating",HYP,143138,143138,143138,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,32,1,19208,143129,472.2857,3
+99,PI-HYP-089,"Ramanujan-type level 2, nu=97, alternating",HYP,142233,142233,142233,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,32,1,12896,142210,569.4523,3
+100,PI-BIN-014,"Binomial series, Bailey formula 32",BIN,141228,141228,141228,1,6.5625,native,FLINT integer-polynomial binary splitting,batch,16,1,1914291,141268,814.952,3
+101,PI-HYP-140,"Ramanujan-type level 4, nu=37, positive",HYP,140217,140217,140217,1,1.921875,native,FLINT finite contiguous sums with native splitting,batch,32,1,21595,140214,500.4383,3
+102,PI-HYP-087,"Ramanujan-type level 2, nu=85, alternating",HYP,138271,138271,138271,1,1.6875,native,FLINT finite contiguous sums with native splitting,batch,16,1,13595,138254,585.3225,3
+103,PI-HYP-124,"Ramanujan-type level 3, nu=97, alternating",HYP,137731,137731,137731,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,32,1,24059,137732,534.9573,3
+104,PI-HYP-057,"Ramanujan-type level 1, nu=99, alternating",HYP,137307,137307,137307,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,16,1,13282,137288,558.0431,3
+105,PI-HYP-073,"Ramanujan-type level 2, nu=41, positive",HYP,137225,137225,137225,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,16,1,13796,137214,584.6084,3
+106,PI-HYP-056,"Ramanujan-type level 1, nu=91, alternating",HYP,136420,136420,136420,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,16,1,13952,136408,597.624,3
+107,PI-HYP-107,"Ramanujan-type level 3, nu=31, positive",HYP,134975,134975,134975,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,32,1,20031,134968,473.8795,3
+108,PI-HYP-088,"Ramanujan-type level 2, nu=93, alternating",HYP,134549,134549,134549,1,1.75,native,FLINT finite contiguous sums with native splitting,batch,16,1,12517,134527,519.3905,3
+109,PI-HYP-125,"Ramanujan-type level 3, nu=121, alternating",HYP,134322,134322,134322,1,1.921875,native,FLINT finite contiguous sums with native splitting,batch,32,1,20255,134320,458.4414,3
+110,PI-HYP-039,"Ramanujan-type level 1, nu=25, positive",HYP,133471,133471,133471,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,16,1,12826,133450,527.028,3
+111,PI-ARC-006,Kanada four-angle B,ARC,133008,133008,133008,1,3.515625,native,parallel native arctangent component sums,batch,16,1,37874,133010,559.8933,3
+112,PI-HYP-038,"Ramanujan-type level 1, nu=22, positive",HYP,131824,131824,131824,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,16,1,13787,131808,564.1034,3
+113,PI-HYP-086,"Ramanujan-type level 2, nu=73, alternating",HYP,131734,131734,131734,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,32,1,14243,131725,572.3371,3
+114,PI-HYP-106,"Ramanujan-type level 3, nu=26, positive",HYP,130370,130370,130370,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,16,1,21729,130366,464.2929,3
+115,PI-HYP-072,"Ramanujan-type level 2, nu=39, positive",HYP,130220,130220,130220,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,16,1,13506,130209,534.4632,3
+116,PI-ARC-005,Kanada four-angle A,ARC,129104,129104,129104,1,3.515625,native,parallel native arctangent component sums,batch,32,1,38191,129108,536.4781,3
+117,PI-HYP-037,"Ramanujan-type level 1, nu=18, positive",HYP,127980,127980,127980,1,1.6875,native,FLINT finite contiguous sums with native splitting,batch,16,1,15346,127973,597.9458,3
+118,PI-HYP-024,"Ramanujan-type level 2, nu=35",HYP,127557,127557,127557,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,32,1,14162,127548,550.7027,3
+119,PI-HYP-085,"Ramanujan-type level 2, nu=57, alternating",HYP,125468,125468,125468,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,16,1,15897,125458,597.0283,3
+120,PI-HYP-105,"Ramanujan-type level 3, nu=20, positive",HYP,124904,124904,124904,1,1.921875,native,FLINT finite contiguous sums with native splitting,batch,16,1,24920,124904,489.0076,3
+121,PI-HYP-152,"Ramanujan-type level 4, nu=28, alternating",HYP,124623,124623,124623,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,16,1,23021,124623,452.0736,3
+122,PI-HYP-139,"Ramanujan-type level 4, nu=25, positive",HYP,122885,122885,122885,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,32,1,24500,122886,474.7592,3
+123,PI-HYP-104,"Ramanujan-type level 3, nu=19, positive",HYP,121831,121831,121831,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,32,1,25204,121834,485.9217,3
+124,PI-HYP-055,"Ramanujan-type level 1, nu=75, alternating",HYP,120637,120637,120637,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,14063,120623,518.5982,3
+125,PI-HYP-036,"Ramanujan-type level 1, nu=16, positive",HYP,118126,118126,118126,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,32,1,15386,118117,545.2053,3
+126,PI-HYP-084,"Ramanujan-type level 2, nu=49, alternating",HYP,117636,117636,117636,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,32,1,16470,117627,572.7712,3
+127,PI-HYP-151,"Ramanujan-type level 4, nu=22, alternating",HYP,117345,117345,117345,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,16,1,25547,117348,469.5004,3
+128,PI-HYP-122,"Ramanujan-type level 3, nu=65, alternating",HYP,116358,116358,116358,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,16,1,26951,116362,502.1895,3
+129,PI-HYP-103,"Ramanujan-type level 3, nu=16, positive",HYP,116278,116278,116278,1,1.921875,native,FLINT finite contiguous sums with native splitting,batch,32,1,27242,116282,506.2673,3
+130,PI-HYP-035,"Ramanujan-type level 1, nu=15, positive",HYP,115938,115938,115938,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,32,1,15815,115931,551.8318,3
+131,PI-ARC-004,Ferguson three-angle,ARC,115863,115863,115863,1,1.875,native,parallel native arctangent component sums,batch,32,1,96219,115875,582.3769,3
+132,PI-HYP-054,"Ramanujan-type level 1, nu=51, alternating",HYP,113531,113531,113531,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,32,1,17450,113531,593.7353,3
+133,PI-HYP-150,"Ramanujan-type level 4, nu=18, alternating",HYP,113064,113064,113064,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,16,1,28391,113068,497.9882,3
+134,PI-HYP-123,"Ramanujan-type level 3, nu=73, alternating",HYP,112435,112435,112435,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,16,1,23938,112438,443.0967,3
+135,PI-HYP-023,"Ramanujan-type level 2, nu=23",HYP,110848,110848,110848,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,16,1,16193,110847,522.5591,3
+136,PI-HYP-071,"Ramanujan-type level 2, nu=21, positive",HYP,109538,109538,109538,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,32,1,17025,109536,536.5672,3
+137,PI-HYP-121,"Ramanujan-type level 3, nu=59, alternating",HYP,109252,109252,109252,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,16,1,27196,109256,459.8573,3
+138,PI-HYP-034,"Ramanujan-type level 1, nu=13, positive",HYP,108576,108576,108576,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,16,1,16448,108574,524.4193,3
+139,PI-HYP-083,"Ramanujan-type level 2, nu=45, alternating",HYP,108091,108091,108091,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,32,1,16027,108088,507.0531,3
+140,PI-HYP-033,"Ramanujan-type level 1, nu=12, positive",HYP,107292,107292,107292,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,32,1,17263,107287,539.9925,3
+141,PI-HYP-102,"Ramanujan-type level 3, nu=14, positive",HYP,107274,107274,107274,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,16,1,27781,107278,461.772,3
+142,PI-HYP-003,Ramanujan 1914 equation 30,HYP,105470,105470,105470,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,16,1,30324,105476,482.7499,3
+143,PI-HYP-101,"Ramanujan-type level 3, nu=13, positive",HYP,104993,104993,104993,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,16,1,28789,104998,465.3993,3
+144,PI-HYP-070,"Ramanujan-type level 2, nu=17, positive",HYP,103809,103809,103809,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,32,1,18713,103806,574.5688,3
+145,PI-HYP-149,"Ramanujan-type level 4, nu=16, alternating",HYP,102306,102306,102306,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,16,1,28019,102313,439.2659,3
+146,PI-HYP-022,"Ramanujan-type level 2, nu=15",HYP,101387,101387,101387,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,20018,101387,568.8171,3
+147,PI-HYP-082,"Ramanujan-type level 2, nu=33, alternating",HYP,99963,99963,99963,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,32,1,18411,99965,534.7262,3
+148,PI-HYP-069,"Ramanujan-type level 2, nu=14, positive",HYP,98975,98975,98975,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,20571,98976,578.6007,3
+149,PI-ARC-003,Dase three-angle,ARC,98554,98554,98554,1,1.328125,native,parallel native arctangent component sums,batch,16,1,163687,98567,688.153,3
+150,PI-HYP-032,"Ramanujan-type level 1, nu=10, positive",HYP,98434,98434,98434,1,1.765625,native,FLINT finite contiguous sums with native splitting,batch,16,1,18257,98437,514.7226,3
+151,PI-HYP-031,"Ramanujan-type level 1, nu=9, positive",HYP,96877,96877,96877,1,1.75,native,FLINT finite contiguous sums with native splitting,batch,32,1,19576,96878,547.5908,3
+152,PI-HYP-053,"Ramanujan-type level 1, nu=37, alternating",HYP,96739,96739,96739,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,32,1,19112,96738,532.6793,3
+153,PI-HYP-030,"Ramanujan-type level 1, nu=8, positive",HYP,95539,95539,95539,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,16,1,21323,95542,585.5752,3
+154,PI-ARC-002,Machin,ARC,95376,95376,95376,1,1.671875,native,parallel native arctangent component sums,batch,16,1,68225,95390,585.9543,3
+155,PI-HYP-100,"Ramanujan-type level 3, nu=11, positive",HYP,95172,95172,95172,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,16,1,29817,95180,433.1842,3
+156,PI-HYP-148,"Ramanujan-type level 4, nu=12, alternating",HYP,93883,93883,93883,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,32,1,32152,93892,462.5457,3
+157,PI-HYP-138,"Ramanujan-type level 4, nu=13, positive",HYP,92870,92870,92870,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,32,1,29830,92879,427.076,3
+158,PI-HYP-052,"Ramanujan-type level 1, nu=35, alternating",HYP,92852,92852,92852,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,16,1,19207,92855,515.6562,3
+159,PI-ARC-009,Euler–Machin combination,ARC,92568,92568,92568,1,1.515625,native,parallel Euler component sums,staged,16,1,65420,92582,870.4951,4
+160,PI-HYP-147,"Ramanujan-type level 4, nu=10, alternating",HYP,92104,92104,92104,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,16,1,36726,92114,498.5175,3
+161,PI-HYP-098,"Ramanujan-type level 3, nu=8, positive",HYP,90650,90650,90650,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,16,1,37408,90661,508.8283,3
+162,PI-HYP-099,"Ramanujan-type level 3, nu=10, positive",HYP,90512,90512,90512,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,32,1,30695,90523,428.7,3
+163,PI-ARC-001,Euler two-angle,ARC,88659,88659,88659,1,1.140625,native,parallel native arctangent component sums,batch,16,1,147253,88673,737.1262,3
+164,PI-HYP-120,"Ramanujan-type level 3, nu=33, alternating",HYP,87731,87731,87731,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,16,1,35217,87742,456.7227,3
+165,PI-HYP-081,"Ramanujan-type level 2, nu=21, alternating",HYP,87504,87504,87504,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,16,1,22763,87510,549.2766,3
+166,PI-HYP-119,"Ramanujan-type level 3, nu=31, alternating",HYP,86973,86973,86973,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,32,1,36983,86985,478.3182,3
+167,PI-HYP-051,"Ramanujan-type level 1, nu=25, alternating",HYP,85336,85336,85336,1,1.703125,native,FLINT finite contiguous sums with native splitting,batch,32,1,23808,85344,571.0798,3
+168,PI-BIN-012,"Binomial series, Bailey formula 30",BIN,85204,85204,85204,1,1.28125,native,FLINT integer-polynomial binary splitting,batch,32,1,48355,85237,675.3807,3
+169,PI-HYP-097,"Ramanujan-type level 3, nu=7, positive",HYP,84755,84755,84755,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,32,1,39678,84766,506.9698,3
+170,PI-HYP-137,"Ramanujan-type level 4, nu=9, positive",HYP,83024,83024,83024,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,16,1,36290,83036,445.9012,3
+171,PI-HYP-029,"Ramanujan-type level 1, nu=6, positive",HYP,81361,81361,81361,1,1.75,native,FLINT finite contiguous sums with native splitting,batch,16,1,23606,81368,532.7014,3
+172,PI-HYP-068,"Ramanujan-type level 2, nu=8, positive",HYP,81286,81286,81286,1,1.875,native,FLINT finite contiguous sums with native splitting,stream,32,1,26656,121942,967.4828,9
+173,PI-HYP-146,"Ramanujan-type level 4, nu=8, alternating",HYP,78280,78280,78280,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,32,1,38159,78293,442.1372,3
+174,PI-HYP-080,"Ramanujan-type level 2, nu=17, alternating",HYP,77965,77965,77965,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,32,1,24234,77974,522.4694,3
+175,PI-HYP-096,"Ramanujan-type level 3, nu=6, positive",HYP,76328,76328,76328,1,1.9375,native,FLINT finite contiguous sums with native splitting,batch,16,1,41751,76340,460.9846,3
+176,PI-HYP-079,"Ramanujan-type level 2, nu=15, alternating",HYP,76021,76021,76021,1,1.71875,native,FLINT finite contiguous sums with native splitting,batch,32,1,26435,76029,552.412,3
+177,PI-HYP-028,"Ramanujan-type level 1, nu=5, positive",HYP,74860,74860,74860,1,1.734375,native,FLINT finite contiguous sums with native splitting,batch,32,1,26135,74870,532.3,3
+178,PI-HYP-067,"Ramanujan-type level 2, nu=6, positive",HYP,73020,73020,73020,1,1.890625,native,FLINT finite contiguous sums with native splitting,stream,16,1,31488,109548,974.0724,9
+179,PI-HYP-021,"Ramanujan-type level 2, nu=7",HYP,72991,72991,72991,1,1.75,native,FLINT finite contiguous sums with native splitting,batch,16,1,27062,73002,526.391,3
+180,PI-HYP-145,"Ramanujan-type level 4, nu=7, alternating",HYP,72373,72373,72373,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,32,1,40183,72386,421.2089,3
+181,PI-DIG-005,"BBP-type block series, Bailey formula 17",DIG,72006,72006,72006,1,5.40625,native,parallel native rational block sums,batch,16,1,25150,72009,421.2188,3
+182,PI-HYP-154,"Ramanujan-type level 1, nu=13, alternating",HYP,69587,69587,69587,1,1.875,native,FLINT finite contiguous sums with native splitting,stream,32,1,41472,92818,981.7234,10
+183,PI-HYP-050,"Ramanujan-type level 1, nu=15, alternating",HYP,68123,68123,68123,1,1.890625,native,FLINT finite contiguous sums with native splitting,stream,16,1,33312,102222,962.9164,9
+184,PI-HYP-144,"Ramanujan-type level 4, nu=6, alternating",HYP,67321,67321,67321,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,32,1,43969,67335,424.4077,3
+185,PI-HYP-136,"Ramanujan-type level 4, nu=5, positive",HYP,67041,67041,67041,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,32,1,53464,67056,501.6843,3
+186,PI-DIG-006,"BBP-type block series, Bailey formula 18",DIG,65729,65729,65729,1,7.078125,native,parallel native rational block sums,batch,16,1,22957,65731,532.7534,3
+187,PI-HYP-066,"Ramanujan-type level 2, nu=4, positive",HYP,65699,65699,65699,1,1.890625,native,FLINT finite contiguous sums with native splitting,stream,16,1,45090,87630,985.358,10
+188,PI-ARC-007,Madhava geometric arctangent,ARC,65529,65529,65529,1,1.0,native,native rational-parameter finite sum,batch,1,1,137335,65544,695.2246,3
+189,PI-HYP-118,"Ramanujan-type level 3, nu=19, alternating",HYP,64687,64687,64687,1,1.953125,native,FLINT finite contiguous sums with native splitting,batch,32,1,46422,64702,426.6167,3
+190,PI-HYP-135,"Ramanujan-type level 4, nu=4, positive",HYP,55880,55880,55880,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,32,1,59319,55896,463.4888,3
+191,PI-BIN-013,"Binomial series, Bailey formula 31",BIN,53280,53280,3145,1,7.140625,native,FLINT integer-polynomial binary splitting,batch,16,2,2354856,53319,736.0991,3
+192,PI-HYP-049,"Ramanujan-type level 1, nu=9, alternating",HYP,51648,51648,51648,1,1.921875,native,FLINT finite contiguous sums with native splitting,stream,32,1,62280,68895,979.9352,10
+193,PI-HYP-117,"Ramanujan-type level 3, nu=13, alternating",HYP,49582,49582,49582,1,1.96875,native,FLINT finite contiguous sums with native splitting,batch,32,1,63541,49599,432.5984,3
+194,PI-HYP-095,"Ramanujan-type level 3, nu=3, positive",HYP,49157,49157,49157,1,1.984375,native,FLINT finite contiguous sums with native splitting,batch,16,1,67406,49173,441.7496,3
+195,PI-HYP-116,"Ramanujan-type level 3, nu=11, alternating",HYP,43473,43473,43473,1,1.984375,native,FLINT finite contiguous sums with native splitting,batch,16,1,81349,43490,468.3124,3
+196,PI-HYP-143,"Ramanujan-type level 4, nu=3, alternating",HYP,40057,40057,40057,1,2.0,native,FLINT finite contiguous sums with native splitting,batch,16,1,78276,40074,435.5665,3
+197,PI-HYP-078,"Ramanujan-type level 2, nu=4, alternating",HYP,35842,35842,35842,1,1.875,native,FLINT finite contiguous sums with native splitting,stream,32,1,165282,35814,909.5534,14
+198,PI-SAT-001,Sato-type binomial convolution at level 7,SAT,29988,29988,29988,1,1.015625,native,GMP coefficient recurrence,stream,1,1,11552,31787,980.5171,39
+199,PI-ARC-010,Half-angle reduced arctangent,ARC,29630,29630,29630,1,1.0,native,stable MPFR radical chain plus native finite sums,batch,1,1,30,29601,795.8192,3
+200,PI-CMP-001,"Nested binomial–arctangent, fixed depth",CMP,29594,29594,29594,1,1.015625,native,stable MPFR radical chain plus native finite sums,batch,1,1,30,29565,786.0437,3
+201,PI-CMP-002,"Nested binomial–arctangent, growing depth",CMP,29205,29205,29205,1,1.0,native,stable MPFR radical chain plus native finite sums,batch,1,1,29,29178,783.9499,3
+202,PI-HYP-134,"Ramanujan-type level 4, nu=2, positive",HYP,28423,28423,28423,1,2.015625,native,FLINT finite contiguous sums with native splitting,batch,16,1,115895,28441,418.6071,3
+203,PI-CLS-006,Viete radical product,CLS,9110,9088,9069,1,1.0,native,MPFR roots and fused native arithmetic,stream,1,1,15133,10318,980.863,40
+204,PI-ITR-001,Archimedes polygon iteration,ITR,7517,7517,7517,1,1.0,native,MPFR roots and fused native arithmetic,stream,1,1,12492,7490,932.0791,39
+205,PI-SAT-003,Sun W-polynomial series,SAT,1527,1527,1527,1,1.0,native,GMP combinatorics and adjacent inner-term recurrence,staged,1,1,638,1562,829.3727,6
+206,PI-SAT-002,Sun central-trinomial convolution,SAT,534,534,534,1,1.15625,native,FLINT exact polynomial convolution,staged,32,1,1708,507,514.3624,4
+207,PI-ACC-005,Continued-fraction correction 5,ACC,76,75,75,1,1.0,native,native binary splitting with rational tail correction,stream,1,2,10635168,134,979.7594,33
+208,PI-ACC-004,Continued-fraction correction 4,ACC,62,62,62,1,1.015625,native,native binary splitting with rational tail correction,stream,1,1,11536574,135,976.4582,35
+209,PI-ACC-003,Madhava correction 3,ACC,49,49,49,1,1.015625,native,native binary splitting with rational tail correction,stream,1,1,11536676,135,982.2659,35
+210,PI-INT-001,"Arctangent integral, Simpson evaluation",INT,37,37,37,1,1.015625,native,MPFR quadrature with native elementary functions,batch,1,1,540257,109,841.1938,3
+211,PI-ACC-002,Madhava correction 2,ACC,35,35,35,1,1.0,native,native binary splitting with rational tail correction,stream,1,1,11407714,135,974.7012,35
+212,PI-INT-004,Dalzell rational integral,INT,34,34,34,1,1.0,native,MPFR quadrature with native elementary functions,batch,1,1,281602,106,833.3008,3
+213,PI-INT-005,Logarithmic integral,INT,23,23,23,1,1.0,native,MPFR quadrature with native elementary functions,batch,1,1,87152,100,814.0933,3
+214,PI-ACC-001,Madhava correction 1,ACC,21,21,21,1,1.0,native,native binary splitting with rational tail correction,stream,1,1,11554322,135,983.615,35
+215,PI-CLS-002,Nilakantha alternating series,CLS,19,19,19,1,4.9375,native,FLINT integer-polynomial binary splitting,batch,16,1,4041972,120,664.7746,3
+216,PI-PAR-001,Saha–Sinha parametric expansion,PAR,17,17,17,1,1.0,native,native finite rising factorials,batch,1,1,4957,85,731.9153,3
+217,PI-CLS-004,Alternating zeta square-root series,CLS,15,15,15,1,1.046875,cuda,CUDA parallel compensated binary64,stream,1,1,32531644981,16,989.6589,24
+217,PI-INT-002,"Quarter-circle area, midpoint evaluation",INT,15,15,15,1,1.046875,cuda,CUDA parallel compensated binary64,batch,1,1,15765343072,163,850.2576,3
+217,PI-INT-003,"Gaussian integral, transformed midpoint evaluation",INT,15,15,15,1,1.0625,cuda,CUDA parallel compensated binary64,batch,1,1,8269758961,160,861.2556,3
+220,PI-BIN-002,"Binomial series, Bailey formula 20",BIN,10,10,10,1,4.828125,native,FLINT integer-polynomial binary splitting,batch,16,1,4136028,120,725.7753,3
+220,PI-CLS-001,Madhava–Gregory–Leibniz,CLS,10,10,10,1,1.046875,cuda,CUDA parallel compensated binary64,stream,1,1,30930314536,16,976.1016,23
+220,PI-CLS-003,Basel square-root series,CLS,10,10,10,1,1.0625,cuda,CUDA parallel compensated binary64,stream,1,1,38605900564,16,996.3131,23
+220,PI-CLS-005,Wallis product,CLS,10,10,10,1,1.046875,cuda,CUDA parallel compensated binary64,stream,1,1,13033868715,16,972.4785,22
+224,PI-ARC-015,Integrated quarter-circle binomial series,ARC,9,9,9,1,5.21875,native,FLINT integer-polynomial binary splitting,batch,16,1,3548028,119,706.0006,3
+225,PI-CLS-007,Brouncker continued fraction,CLS,8,8,8,1,1.0,compiled,compiled parallel compensated binary64,staged,1,1,211631770,140,814.2773,3
+226,PI-HYP-141,Bauer alternating binomial series (1859),HYP,2,2,2,1,4.734375,native,FLINT integer-polynomial binary splitting,batch,32,1,1918630,116,669.626,3

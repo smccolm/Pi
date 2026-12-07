@@ -1,0 +1,91 @@
+{
+  "id": "PI-ITR-005",
+  "backend": "native",
+  "implementation": "MPFR recurrence with completed-update checkpoints",
+  "workers": 1,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 99605322983500,
+  "deadline_qpc_ns": 99615322983500,
+  "pid": 32760,
+  "kill_requested_ns": 10000000000,
+  "joined_ns": 10007483300,
+  "observed_exit_code": -15,
+  "cpu_seconds": 10.0,
+  "average_cpu_cores": 1.0,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 8,
+  "checkpoints": [
+    {
+      "received_ns": 417800,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 46
+    },
+    {
+      "received_ns": 2468804800,
+      "steps": 2,
+      "working_dps": 3900619,
+      "work": 3900619,
+      "bytes": 1619712
+    },
+    {
+      "received_ns": 3487055100,
+      "steps": 3,
+      "working_dps": 3900619,
+      "work": 3900619,
+      "bytes": 1619712
+    },
+    {
+      "received_ns": 4490431200,
+      "steps": 4,
+      "working_dps": 3900619,
+      "work": 3900619,
+      "bytes": 1619712
+    },
+    {
+      "received_ns": 5497168900,
+      "steps": 5,
+      "working_dps": 3900619,
+      "work": 3900619,
+      "bytes": 1619712
+    },
+    {
+      "received_ns": 6504536500,
+      "steps": 6,
+      "working_dps": 3900619,
+      "work": 3900619,
+      "bytes": 1619712
+    },
+    {
+      "received_ns": 7355789400,
+      "steps": 7,
+      "working_dps": 3900619,
+      "work": 3900619,
+      "bytes": 1619712
+    },
+    {
+      "received_ns": 7814606400,
+      "steps": 8,
+      "working_dps": 3900619,
+      "work": 3900619,
+      "bytes": 1619712
+    }
+  ],
+  "status": "published",
+  "steps": 8,
+  "working_dps": 3900619,
+  "work": 3900619,
+  "last_report_ns": 7814606400,
+  "matching_digits": 3900647,
+  "verification_places": 3932160,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 5,
+  "pi_mismatch_digit": 4,
+  "certificate_sha256": "4668eda1c63115d23e0dd3a3c4b695b8767a373a52297edda43c7ecb0597fd64",
+  "certificate_bytes": 1619720,
+  "verification_seconds": 0.0035368000098969787,
+  "started_utc": "2026-12-06T00:08:50.909409+00:00",
+  "finished_utc": "2026-12-06T00:09:01.314705+00:00"
+}

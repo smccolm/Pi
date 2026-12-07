@@ -1,0 +1,668 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "mpmath": "1.3.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "processor": "",
+    "logical_cpus": 9,
+    "arithmetic_backend": "python",
+    "timing": "perf_counter wall seconds; fresh compute includes setup; verification and target search reported separately; no claim of optimal implementation"
+  },
+  "recorded_utc": "2026-12-05T05:29:31.393529+00:00",
+  "rows": [
+    {
+      "id": "PI-HYP-018",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 128,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 0.0027605810000750353,
+      "repeat_seconds": [
+        0.002697557999908895,
+        0.0029216200000519166,
+        0.0027605810000750353
+      ],
+      "verification_seconds": 0.002757363999990048,
+      "search_and_verify_seconds": 0.04565230300022449,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.00048543499997322215
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.0005981980002616183
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.00040929900023911614
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.0004980220001016278
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.0006393509997906222
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.001023765000354615
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.0015945860000101675
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1025,
+          "compute_seconds": 0.002697557999908895
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    },
+    {
+      "id": "PI-HYP-018",
+      "backend": "binary",
+      "workers": 1,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 128,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 0.0005760220001320704,
+      "repeat_seconds": [
+        0.0006519049998132687,
+        0.0005760220001320704,
+        0.0005407640001067193
+      ],
+      "verification_seconds": 0.002737090999744396,
+      "search_and_verify_seconds": 0.03138084399961372,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.0004582860001391964
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.00039027000002533896
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.0003519649999361718
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.00028621000001294306
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.0004034720000163361
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.0003264330002821225
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.0004845120001846226
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1025,
+          "compute_seconds": 0.0006519049998132687
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    },
+    {
+      "id": "PI-HYP-018",
+      "backend": "parallel",
+      "workers": 2,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 128,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 0.09944932200005496,
+      "repeat_seconds": [
+        0.09733244400013064,
+        0.12247431500009043,
+        0.09944932200005496
+      ],
+      "verification_seconds": 0.0027727149999918765,
+      "search_and_verify_seconds": 1.0489210440000534,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.0004039329996885499
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.1335881300001347
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.1627243380003165
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.10650454100004936
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.09547318399972937
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.10039412800006176
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.10191613199958738
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1025,
+          "compute_seconds": 0.09733244400013064
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    },
+    {
+      "id": "PI-HYP-018",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 10000,
+      "status": "target reached",
+      "steps": 1024,
+      "matching_digits": 10025,
+      "working_dps": 10040,
+      "median_compute_seconds": 0.4274415599998065,
+      "repeat_seconds": [
+        0.4091875100002653,
+        0.4274415599998065,
+        0.5715852840003208
+      ],
+      "verification_seconds": 0.10399252700017314,
+      "search_and_verify_seconds": 5.381929370000307,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.0014593849996344943
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.002678693999769166
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.0035296289997859276
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.005092026000056649
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.008352355999704741
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.015079193000019586
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.027975875999800337
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1815,
+          "compute_seconds": 0.05346259599991754
+        },
+        {
+          "steps": 256,
+          "matching_digits": 3630,
+          "compute_seconds": 0.1042813069998374
+        },
+        {
+          "steps": 512,
+          "matching_digits": 7260,
+          "compute_seconds": 0.2033799630003159
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 10025,
+          "compute_seconds": 0.4091875100002653
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    },
+    {
+      "id": "PI-HYP-018",
+      "backend": "binary",
+      "workers": 1,
+      "target_digits": 10000,
+      "status": "target reached",
+      "steps": 1024,
+      "matching_digits": 10025,
+      "working_dps": 10040,
+      "median_compute_seconds": 0.012046603999806393,
+      "repeat_seconds": [
+        0.012506314999882306,
+        0.012046603999806393,
+        0.011984996000137471
+      ],
+      "verification_seconds": 0.11776356300015323,
+      "search_and_verify_seconds": 1.5437877210001716,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.004634223000266502
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.0026310879998163728
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.0015929599999253696
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.0019009399998139997
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.0016985299998850678
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.004394766000132222
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.001999125000111235
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1815,
+          "compute_seconds": 0.0026340750000599655
+        },
+        {
+          "steps": 256,
+          "matching_digits": 3630,
+          "compute_seconds": 0.003360751999935019
+        },
+        {
+          "steps": 512,
+          "matching_digits": 7260,
+          "compute_seconds": 0.0055652419996476965
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 10025,
+          "compute_seconds": 0.012506314999882306
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    },
+    {
+      "id": "PI-HYP-018",
+      "backend": "parallel",
+      "workers": 2,
+      "target_digits": 10000,
+      "status": "target reached",
+      "steps": 1024,
+      "matching_digits": 10025,
+      "working_dps": 10040,
+      "median_compute_seconds": 0.12495106200003647,
+      "repeat_seconds": [
+        0.12495106200003647,
+        0.12497390599992286,
+        0.11923755999987407
+      ],
+      "verification_seconds": 0.1153126340000199,
+      "search_and_verify_seconds": 3.0243054969996592,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.001818547999846487
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.1172302690001743
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.120562795999831
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.14541088999976637
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.12375245300017923
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.11383659600005558
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.1147749050001039
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1815,
+          "compute_seconds": 0.1138999849999891
+        },
+        {
+          "steps": 256,
+          "matching_digits": 3630,
+          "compute_seconds": 0.10901833299976715
+        },
+        {
+          "steps": 512,
+          "matching_digits": 7260,
+          "compute_seconds": 0.13212107400022433
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 10025,
+          "compute_seconds": 0.12495106200003647
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    },
+    {
+      "id": "PI-HYP-018",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 19000,
+      "status": "target reached",
+      "steps": 2048,
+      "matching_digits": 19025,
+      "working_dps": 19040,
+      "median_compute_seconds": 2.204694670999743,
+      "repeat_seconds": [
+        2.204694670999743
+      ],
+      "verification_seconds": 0.32724614400012797,
+      "search_and_verify_seconds": 20.034616723,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.0033206899997821893
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.006190899000102945
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.008156956000220816
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.012071958999968047
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.021511042999918573
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.03782687800003259
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.07389484399982393
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1815,
+          "compute_seconds": 0.1419704449999699
+        },
+        {
+          "steps": 256,
+          "matching_digits": 3630,
+          "compute_seconds": 0.2743608900000254
+        },
+        {
+          "steps": 512,
+          "matching_digits": 7260,
+          "compute_seconds": 0.5487682990001304
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 14521,
+          "compute_seconds": 1.1070394309999756
+        },
+        {
+          "steps": 2048,
+          "matching_digits": 19025,
+          "compute_seconds": 2.204694670999743
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    },
+    {
+      "id": "PI-HYP-018",
+      "backend": "binary",
+      "workers": 1,
+      "target_digits": 19000,
+      "status": "target reached",
+      "steps": 2048,
+      "matching_digits": 19025,
+      "working_dps": 19040,
+      "median_compute_seconds": 0.0361288340000101,
+      "repeat_seconds": [
+        0.0361288340000101,
+        0.03574249699977372,
+        0.03675800300015908
+      ],
+      "verification_seconds": 0.3313607069999307,
+      "search_and_verify_seconds": 4.889414236999983,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.004503222000039386
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.0038120019999041688
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.0031879660000413423
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.0028118279997215723
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.003860908000206109
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.003098648000104731
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.0036832729997513525
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1815,
+          "compute_seconds": 0.00445389799961049
+        },
+        {
+          "steps": 256,
+          "matching_digits": 3630,
+          "compute_seconds": 0.005001965000246855
+        },
+        {
+          "steps": 512,
+          "matching_digits": 7260,
+          "compute_seconds": 0.007298661000277207
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 14521,
+          "compute_seconds": 0.01460319600028015
+        },
+        {
+          "steps": 2048,
+          "matching_digits": 19025,
+          "compute_seconds": 0.0361288340000101
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    },
+    {
+      "id": "PI-HYP-018",
+      "backend": "parallel",
+      "workers": 2,
+      "target_digits": 19000,
+      "status": "target reached",
+      "steps": 2048,
+      "matching_digits": 19025,
+      "working_dps": 19040,
+      "median_compute_seconds": 0.15679923300012888,
+      "repeat_seconds": [
+        0.148475721000068,
+        0.15993788200012204,
+        0.15679923300012888
+      ],
+      "verification_seconds": 0.34937386399997195,
+      "search_and_verify_seconds": 7.120455329999913,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.0034612740000738995
+        },
+        {
+          "steps": 2,
+          "matching_digits": 27,
+          "compute_seconds": 0.15148789600016244
+        },
+        {
+          "steps": 4,
+          "matching_digits": 55,
+          "compute_seconds": 0.1394422680000389
+        },
+        {
+          "steps": 8,
+          "matching_digits": 112,
+          "compute_seconds": 0.13661734999959663
+        },
+        {
+          "steps": 16,
+          "matching_digits": 226,
+          "compute_seconds": 0.10207646300023043
+        },
+        {
+          "steps": 32,
+          "matching_digits": 453,
+          "compute_seconds": 0.21893552200026534
+        },
+        {
+          "steps": 64,
+          "matching_digits": 906,
+          "compute_seconds": 0.14395489300022746
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1815,
+          "compute_seconds": 0.13361409099979937
+        },
+        {
+          "steps": 256,
+          "matching_digits": 3630,
+          "compute_seconds": 0.15712562399994567
+        },
+        {
+          "steps": 512,
+          "matching_digits": 7260,
+          "compute_seconds": 0.13782308500003637
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 14521,
+          "compute_seconds": 0.1173811690000548
+        },
+        {
+          "steps": 2048,
+          "matching_digits": 19025,
+          "compute_seconds": 0.148475721000068
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal"
+    }
+  ],
+  "process_start_method": "spawn"
+}

@@ -1,0 +1,17 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.78in,headheight=15pt]{geometry}
+\usepackage{fix-cm,amsmath,amssymb,graphicx,booktabs,longtable,array,xcolor,hyperref,needspace,fancyhdr}
+\definecolor{ink}{HTML}{173444}\definecolor{teal}{HTML}{087C75}\definecolor{muted}{HTML}{53666F}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Pi Atlas: convergence and computation},pdfauthor={Math project}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\textcolor{muted}{PI ATLAS / WINDOWS EDITION}}\fancyhead[R]{\small\textcolor{muted}{5 December 2026}}\fancyfoot[R]{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.18}\setcounter{tocdepth}{1}
+\newsavebox{\formulaBox}
+\newcommand{\formula}[1]{\par\sbox{\formulaBox}{$\displaystyle #1$}\begin{center}\ifdim\wd\formulaBox>\linewidth\resizebox{\linewidth}{!}{\usebox{\formulaBox}}\else\usebox{\formulaBox}\fi\end{center}}
+\newcommand{\field}[2]{\textbf{#1}\ #2\par}
+\begin{document}\thispagestyle{empty}
+{\color{teal}\large PI ATLAS / WINDOWS PERFORMANCE STUDY}\par\vspace{22pt}
+{\color{ink}\fontsize{34}{39}\selectfont The one-second cutoff}\par\vspace{12pt}
+\input{windows_highlight}\par\vspace{12pt}
+\tableofcontents\input{windows_study}\input{windows_trials}\end{document}

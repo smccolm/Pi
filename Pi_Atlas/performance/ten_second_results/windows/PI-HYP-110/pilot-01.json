@@ -1,0 +1,75 @@
+{
+  "plan": {
+    "backend": "native",
+    "workers": 16,
+    "target": 1845165,
+    "elasticity": 0.76,
+    "first": 0.1,
+    "kernel": "catalogue",
+    "implementation": "FLINT integer-polynomial binary splitting"
+  },
+  "mode": "batch",
+  "run": {
+    "id": "PI-HYP-110",
+    "backend": "native",
+    "implementation": "FLINT integer-polynomial binary splitting",
+    "workers": 16,
+    "strategy": "batch",
+    "budget_ns": 10000000000,
+    "window_start_qpc_ns": 92668113126900,
+    "deadline_qpc_ns": 92678113126900,
+    "pid": 24620,
+    "kill_requested_ns": 10000000000,
+    "joined_ns": 10081683100,
+    "observed_exit_code": -15,
+    "cpu_seconds": 94.125,
+    "average_cpu_cores": 9.4125,
+    "rejected_late_messages": 0,
+    "checkpoint_count": 4,
+    "checkpoints": [
+      {
+        "received_ns": 1034100,
+        "steps": 2,
+        "working_dps": 80,
+        "work": 2,
+        "bytes": 47
+      },
+      {
+        "received_ns": 418999900,
+        "steps": 738469,
+        "working_dps": 184546,
+        "work": 184516,
+        "bytes": 76645
+      },
+      {
+        "received_ns": 4170199700,
+        "steps": 7773369,
+        "working_dps": 1942409,
+        "work": 1942379,
+        "bytes": 806581
+      },
+      {
+        "received_ns": 8578972000,
+        "steps": 8861635,
+        "working_dps": 2214342,
+        "work": 2214312,
+        "bytes": 919499
+      }
+    ],
+    "status": "published",
+    "steps": 8861635,
+    "working_dps": 2214342,
+    "work": 2214312,
+    "last_report_ns": 8578972000,
+    "matching_digits": 2214324,
+    "verification_places": 2228224,
+    "integer_part_matches": true,
+    "candidate_mismatch_digit": 4,
+    "pi_mismatch_digit": 5,
+    "certificate_sha256": "24e48f20988cd2882018fe834b115fbcf1c1489cf12fed8624c74bac820d72d3",
+    "certificate_bytes": 919507,
+    "verification_seconds": 0.16080899999360554,
+    "started_utc": "2026-12-05T22:13:14.792831+00:00",
+    "finished_utc": "2026-12-05T22:13:25.426866+00:00"
+  }
+}

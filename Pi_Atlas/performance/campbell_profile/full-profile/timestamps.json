@@ -1,0 +1,1334 @@
+[
+  [
+    0.275635300000431,
+    "Running from console..."
+  ],
+  [
+    0.2757013999798801,
+    "Checking processor/OS features..."
+  ],
+  [
+    0.2757075999979861,
+    "Required Features:"
+  ],
+  [
+    0.2757082999742124,
+    "x64, ABM, BMI1, BMI2, ADX,"
+  ],
+  [
+    0.2757088999787811,
+    "SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2,"
+  ],
+  [
+    0.27570979998563416,
+    "AVX, FMA3, AVX2,"
+  ],
+  [
+    0.27571059999172576,
+    "AVX512-(F/CD/VL/BW/DQ/IFMA/VBMI/VBMI2/GFNI)"
+  ],
+  [
+    0.3222710999834817,
+    "Reading Hardware Topology..."
+  ],
+  [
+    0.3222850999736693,
+    "Logical Cores:"
+  ],
+  [
+    0.32229899999219924,
+    "0-31"
+  ],
+  [
+    0.3223254999902565,
+    "Physical Cores:"
+  ],
+  [
+    0.32232749997638166,
+    "even{0-30}"
+  ],
+  [
+    0.32241189997876063,
+    "NUMA Node 0:"
+  ],
+  [
+    0.3224177999945823,
+    "0-31"
+  ],
+  [
+    0.32242019998375326,
+    "Scheduling Group 0:"
+  ],
+  [
+    0.3224301000009291,
+    "0-31"
+  ],
+  [
+    0.3245798999851104,
+    "Opening: : E:\\Pi\\Pi_Atlas\\performance\\campbell_profile\\full-profile\\original.cfg"
+  ],
+  [
+    0.334702299995115,
+    "Custom Compute a Constant"
+  ],
+  [
+    0.3347042999812402,
+    "1     Constant:   Pi"
+  ],
+  [
+    0.3347054999903776,
+    "2     Algorithm:  Campbell 13260 elliptic finite sum"
+  ],
+  [
+    0.33471039999858476,
+    "3     Decimal Digits:         289,281,826"
+  ],
+  [
+    0.3347152999776881,
+    "4     Hexadecimal Digits:     240,243,357"
+  ],
+  [
+    0.33475179999368265,
+    "5     Digit Output:           Compressed YCD (.ycd)"
+  ],
+  [
+    0.33475469998666085,
+    "6     Verify Output:          Disabled"
+  ],
+  [
+    0.33476040000095963,
+    "7     Computation Mode:       Ram Only"
+  ],
+  [
+    0.334786699997494,
+    "8     Multi-Threading:        Push Pool  ->  24 / ? / 16  (suppress SMT)"
+  ],
+  [
+    0.33480139999301173,
+    "9     Logical Memory Needed:  8.08 GiB     WinAPI VirtualAlloc()"
+  ],
+  [
+    0.33481159998336807,
+    "Logical Disk Needed:     0 bytes  +   231 MiB for output"
+  ],
+  [
+    0.3348143999755848,
+    "20/21  Load/Save Configuration File"
+  ],
+  [
+    0.3348491999786347,
+    "0     Start Computation!"
+  ],
+  [
+    0.39905670000007376,
+    "Unable to acquire the permission, \"SeLockMemoryPrivilege\"."
+  ],
+  [
+    0.3990588999877218,
+    "Large pages and page locking may not be possible."
+  ],
+  [
+    0.3990600999968592,
+    "Expect larger performance penalties from Meltdown mitigation."
+  ],
+  [
+    0.3990687999757938,
+    "Constant:   Pi"
+  ],
+  [
+    0.39906949998112395,
+    "Algorithm:  Campbell 13260 elliptic finite sum"
+  ],
+  [
+    0.3990701999864541,
+    "Decimal Digits:       289,281,826"
+  ],
+  [
+    0.39907259997562505,
+    "Hexadecimal Digits:   240,243,357"
+  ],
+  [
+    0.39907519999542274,
+    "Computation Mode:     Ram Only"
+  ],
+  [
+    0.39909629998146556,
+    "Multi-Threading:      Push Pool  ->  24 / ? / 16  (suppress SMT)"
+  ],
+  [
+    0.39910219999728724,
+    "Start Time: Sun Dec  6 02:18:51 2026"
+  ],
+  [
+    1.8091533999831881,
+    "Working Memory...  8.07 GiB  (locked, spread: 100%/1)"
+  ],
+  [
+    1.8288262999849394,
+    "Twiddle Tables...  11.2 MiB  (locked, spread: 100%/1)"
+  ],
+  [
+    1.8288349999929778,
+    "Begin Computation:"
+  ],
+  [
+    1.8288571999873966,
+    "InvSqrt(5)..."
+  ],
+  [
+    2.054955699975835,
+    "Time:    0.226 seconds  ( 0.004 minutes )"
+  ],
+  [
+    2.058918199996697,
+    "InvSqrt(13)..."
+  ],
+  [
+    2.262278799986234,
+    "Time:    0.203 seconds  ( 0.003 minutes )"
+  ],
+  [
+    2.26643679998233,
+    "InvSqrt(17)..."
+  ],
+  [
+    2.4529694999800995,
+    "Time:    0.186 seconds  ( 0.003 minutes )"
+  ],
+  [
+    2.4692897999775596,
+    "Large Multiply..."
+  ],
+  [
+    2.58337589999428,
+    "Time:    0.116 seconds  ( 0.002 minutes )"
+  ],
+  [
+    2.592610899999272,
+    "Large Multiply..."
+  ],
+  [
+    2.7094841999933124,
+    "Time:    0.117 seconds  ( 0.002 minutes )"
+  ],
+  [
+    2.719009199994616,
+    "Large Multiply..."
+  ],
+  [
+    2.8380033999856096,
+    "Time:    0.116 seconds  ( 0.002 minutes )"
+  ],
+  [
+    2.8444548999832477,
+    "Large Multiply..."
+  ],
+  [
+    2.96342879999429,
+    "Time:    0.119 seconds  ( 0.002 minutes )"
+  ],
+  [
+    3.2709611999744084,
+    "Shift..."
+  ],
+  [
+    3.2746989999723155,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    3.2891917999950238,
+    "Small Divide..."
+  ],
+  [
+    3.3044285999785643,
+    "Time:    0.015 seconds  ( 0.000 minutes )"
+  ],
+  [
+    3.3044393999734893,
+    "Small Divide..."
+  ],
+  [
+    3.324708100000862,
+    "Time:    0.016 seconds  ( 0.000 minutes )"
+  ],
+  [
+    3.324716699979035,
+    "Small Divide..."
+  ],
+  [
+    3.3358604999957606,
+    "Time:    0.016 seconds  ( 0.000 minutes )"
+  ],
+  [
+    3.646039399987785,
+    "Shift..."
+  ],
+  [
+    3.6499794999836013,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    3.667198599985568,
+    "Small Divide..."
+  ],
+  [
+    3.6808337999973446,
+    "Time:    0.016 seconds  ( 0.000 minutes )"
+  ],
+  [
+    3.680847299983725,
+    "Small Divide..."
+  ],
+  [
+    3.697504099982325,
+    "Time:    0.017 seconds  ( 0.000 minutes )"
+  ],
+  [
+    3.697529699973529,
+    "Small Divide..."
+  ],
+  [
+    3.713588599988725,
+    "Time:    0.016 seconds  ( 0.000 minutes )"
+  ],
+  [
+    3.7185279999976046,
+    "Radical x^(-1/3)..."
+  ],
+  [
+    4.151397099980386,
+    "Time:    0.428 seconds  ( 0.007 minutes )"
+  ],
+  [
+    4.162558799987892,
+    "Large Square..."
+  ],
+  [
+    4.2395656000007875,
+    "Time:    0.077 seconds  ( 0.001 minutes )"
+  ],
+  [
+    4.271963299979689,
+    "Large Division..."
+  ],
+  [
+    4.535490399983246,
+    "Time:    0.263 seconds  ( 0.004 minutes )"
+  ],
+  [
+    4.535503299994161,
+    "Shift..."
+  ],
+  [
+    4.539708199998131,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    4.551664099999471,
+    "Large Invsqrt..."
+  ],
+  [
+    4.89248249999946,
+    "Time:    0.340 seconds  ( 0.006 minutes )"
+  ],
+  [
+    4.892497900000308,
+    "Large Multiply..."
+  ],
+  [
+    5.009726599993883,
+    "Time:    0.118 seconds  ( 0.002 minutes )"
+  ],
+  [
+    5.021467199985636,
+    "Shift..."
+  ],
+  [
+    5.0254429999913555,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    5.025454999995418,
+    "Large Invsqrt..."
+  ],
+  [
+    5.36270619998686,
+    "Time:    0.337 seconds  ( 0.006 minutes )"
+  ],
+  [
+    5.362719099997776,
+    "Large Multiply..."
+  ],
+  [
+    5.475736699998379,
+    "Time:    0.113 seconds  ( 0.002 minutes )"
+  ],
+  [
+    5.501620899973204,
+    "Shift..."
+  ],
+  [
+    5.502532599988626,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    5.521993599977577,
+    "Shift..."
+  ],
+  [
+    5.526015499985078,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    5.536287599999923,
+    "Large Multiply..."
+  ],
+  [
+    5.645151499978965,
+    "Time:    0.109 seconds  ( 0.002 minutes )"
+  ],
+  [
+    5.645163999986835,
+    "Large Invsqrt..."
+  ],
+  [
+    5.989243099989835,
+    "Time:    0.342 seconds  ( 0.006 minutes )"
+  ],
+  [
+    5.989260499976808,
+    "Large Multiply..."
+  ],
+  [
+    6.096989899990149,
+    "Time:    0.110 seconds  ( 0.002 minutes )"
+  ],
+  [
+    6.143628299992997,
+    "Shift..."
+  ],
+  [
+    6.147222799976589,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    6.157365499995649,
+    "Large Multiply..."
+  ],
+  [
+    6.2670993999927305,
+    "Time:    0.110 seconds  ( 0.002 minutes )"
+  ],
+  [
+    6.267110699991463,
+    "Large Invsqrt..."
+  ],
+  [
+    6.611611000000266,
+    "Time:    0.344 seconds  ( 0.006 minutes )"
+  ],
+  [
+    6.611623899982078,
+    "Large Multiply..."
+  ],
+  [
+    6.7249076000007335,
+    "Time:    0.113 seconds  ( 0.002 minutes )"
+  ],
+  [
+    6.7711143999767955,
+    "Shift..."
+  ],
+  [
+    6.7749713999801315,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    6.786461199983023,
+    "Large Multiply..."
+  ],
+  [
+    6.899320899974555,
+    "Time:    0.114 seconds  ( 0.002 minutes )"
+  ],
+  [
+    6.899329599982593,
+    "Large Invsqrt..."
+  ],
+  [
+    7.237461199983954,
+    "Time:    0.336 seconds  ( 0.006 minutes )"
+  ],
+  [
+    7.237481599993771,
+    "Large Multiply..."
+  ],
+  [
+    7.374727399990661,
+    "Time:    0.140 seconds  ( 0.002 minutes )"
+  ],
+  [
+    7.424067999992985,
+    "Shift..."
+  ],
+  [
+    7.4261507999908645,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    7.436040299973683,
+    "Large Multiply..."
+  ],
+  [
+    7.550873899977887,
+    "Time:    0.115 seconds  ( 0.002 minutes )"
+  ],
+  [
+    7.550886699988041,
+    "Large Invsqrt..."
+  ],
+  [
+    7.887383499997668,
+    "Time:    0.336 seconds  ( 0.006 minutes )"
+  ],
+  [
+    7.887397299986333,
+    "Large Multiply..."
+  ],
+  [
+    8.00192669997341,
+    "Time:    0.114 seconds  ( 0.002 minutes )"
+  ],
+  [
+    8.050962799985427,
+    "Shift..."
+  ],
+  [
+    8.052802099991823,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    8.062734799983446,
+    "Large Multiply..."
+  ],
+  [
+    8.175311299972236,
+    "Time:    0.113 seconds  ( 0.002 minutes )"
+  ],
+  [
+    8.17532609999762,
+    "Large Invsqrt..."
+  ],
+  [
+    8.51351709998562,
+    "Time:    0.338 seconds  ( 0.006 minutes )"
+  ],
+  [
+    8.5135318999819,
+    "Large Multiply..."
+  ],
+  [
+    8.627259199973196,
+    "Time:    0.114 seconds  ( 0.002 minutes )"
+  ],
+  [
+    8.674052499991376,
+    "Shift..."
+  ],
+  [
+    8.68745059997309,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    8.687953999993624,
+    "Large Multiply..."
+  ],
+  [
+    8.796347499999683,
+    "Time:    0.108 seconds  ( 0.002 minutes )"
+  ],
+  [
+    8.79635839999537,
+    "Large Invsqrt..."
+  ],
+  [
+    9.147465999994893,
+    "Time:    0.351 seconds  ( 0.006 minutes )"
+  ],
+  [
+    9.147479699982796,
+    "Large Multiply..."
+  ],
+  [
+    9.25839079997968,
+    "Time:    0.111 seconds  ( 0.002 minutes )"
+  ],
+  [
+    9.305179299990414,
+    "Shift..."
+  ],
+  [
+    9.309298199979821,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    9.319433500000741,
+    "Large Multiply..."
+  ],
+  [
+    9.430628099973546,
+    "Time:    0.111 seconds  ( 0.002 minutes )"
+  ],
+  [
+    9.430632999981754,
+    "Large Invsqrt..."
+  ],
+  [
+    9.776769299991429,
+    "Time:    0.347 seconds  ( 0.006 minutes )"
+  ],
+  [
+    9.77678279997781,
+    "Large Multiply..."
+  ],
+  [
+    9.890217299980577,
+    "Time:    0.113 seconds  ( 0.002 minutes )"
+  ],
+  [
+    9.937952399981441,
+    "Shift..."
+  ],
+  [
+    9.941285499982769,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    9.952163899986772,
+    "Large Multiply..."
+  ],
+  [
+    10.067464499996277,
+    "Time:    0.116 seconds  ( 0.002 minutes )"
+  ],
+  [
+    10.067475299991202,
+    "Large Invsqrt..."
+  ],
+  [
+    10.410078999993857,
+    "Time:    0.339 seconds  ( 0.006 minutes )"
+  ],
+  [
+    10.410101699992083,
+    "Large Multiply..."
+  ],
+  [
+    10.527305099996738,
+    "Time:    0.121 seconds  ( 0.002 minutes )"
+  ],
+  [
+    10.57498299999861,
+    "Shift..."
+  ],
+  [
+    10.578986399981659,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    10.58924339999794,
+    "Large Multiply..."
+  ],
+  [
+    10.703702399972826,
+    "Time:    0.114 seconds  ( 0.002 minutes )"
+  ],
+  [
+    10.703714299976127,
+    "Large Invsqrt..."
+  ],
+  [
+    11.053773799998453,
+    "Time:    0.350 seconds  ( 0.006 minutes )"
+  ],
+  [
+    11.053794799983734,
+    "Large Multiply..."
+  ],
+  [
+    11.168705099989893,
+    "Time:    0.115 seconds  ( 0.002 minutes )"
+  ],
+  [
+    11.215129799995339,
+    "Shift..."
+  ],
+  [
+    11.22444209997775,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    11.229299200000241,
+    "Large Multiply..."
+  ],
+  [
+    11.341769099992234,
+    "Time:    0.112 seconds  ( 0.002 minutes )"
+  ],
+  [
+    11.341779599984875,
+    "Large Invsqrt..."
+  ],
+  [
+    11.69069569997373,
+    "Time:    0.349 seconds  ( 0.006 minutes )"
+  ],
+  [
+    11.6907081999816,
+    "Large Multiply..."
+  ],
+  [
+    11.806463499990059,
+    "Time:    0.116 seconds  ( 0.002 minutes )"
+  ],
+  [
+    11.857228899985785,
+    "Shift..."
+  ],
+  [
+    11.85730419997708,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    11.867470499972114,
+    "Large Multiply..."
+  ],
+  [
+    11.983011299977079,
+    "Time:    0.116 seconds  ( 0.002 minutes )"
+  ],
+  [
+    11.983024199987995,
+    "Large Invsqrt..."
+  ],
+  [
+    12.338625099975616,
+    "Time:    0.354 seconds  ( 0.006 minutes )"
+  ],
+  [
+    12.338638199988054,
+    "Large Multiply..."
+  ],
+  [
+    12.455695299984654,
+    "Time:    0.119 seconds  ( 0.002 minutes )"
+  ],
+  [
+    12.502693099988392,
+    "Shift..."
+  ],
+  [
+    12.50671709998278,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    12.516966799972579,
+    "Large Multiply..."
+  ],
+  [
+    12.631954799988307,
+    "Time:    0.115 seconds  ( 0.002 minutes )"
+  ],
+  [
+    12.631966599990847,
+    "Large Invsqrt..."
+  ],
+  [
+    12.975188499985961,
+    "Time:    0.343 seconds  ( 0.006 minutes )"
+  ],
+  [
+    12.975201900000684,
+    "Large Multiply..."
+  ],
+  [
+    13.121504699985962,
+    "Time:    0.146 seconds  ( 0.002 minutes )"
+  ],
+  [
+    13.173676599981263,
+    "Shift..."
+  ],
+  [
+    13.173949899995932,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    13.182617599988589,
+    "Large Multiply..."
+  ],
+  [
+    13.298050399986096,
+    "Time:    0.115 seconds  ( 0.002 minutes )"
+  ],
+  [
+    13.298061999987112,
+    "Large Invsqrt..."
+  ],
+  [
+    13.657753499981482,
+    "Time:    0.358 seconds  ( 0.006 minutes )"
+  ],
+  [
+    13.657767199998489,
+    "Large Multiply..."
+  ],
+  [
+    13.775192599976435,
+    "Time:    0.119 seconds  ( 0.002 minutes )"
+  ],
+  [
+    13.821970899996813,
+    "Shift..."
+  ],
+  [
+    13.826053199998569,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    13.83686419998412,
+    "Large Multiply..."
+  ],
+  [
+    13.956824599998072,
+    "Time:    0.120 seconds  ( 0.002 minutes )"
+  ],
+  [
+    13.956842199986568,
+    "Large Invsqrt..."
+  ],
+  [
+    14.301698499999475,
+    "Time:    0.345 seconds  ( 0.006 minutes )"
+  ],
+  [
+    14.301710399973672,
+    "Large Multiply..."
+  ],
+  [
+    14.415215399989393,
+    "Time:    0.113 seconds  ( 0.002 minutes )"
+  ],
+  [
+    14.471375199995236,
+    "Shift..."
+  ],
+  [
+    14.472254599997541,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    14.476131599978544,
+    "Large Multiply..."
+  ],
+  [
+    14.589575799996965,
+    "Time:    0.113 seconds  ( 0.002 minutes )"
+  ],
+  [
+    14.589586999994935,
+    "Large Invsqrt..."
+  ],
+  [
+    14.93611169999349,
+    "Time:    0.346 seconds  ( 0.006 minutes )"
+  ],
+  [
+    14.936129199981224,
+    "Large Multiply..."
+  ],
+  [
+    15.047854199976427,
+    "Time:    0.112 seconds  ( 0.002 minutes )"
+  ],
+  [
+    15.103584199998295,
+    "Shift..."
+  ],
+  [
+    15.103620699985186,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    15.108571799995843,
+    "Large Multiply..."
+  ],
+  [
+    15.22450359998038,
+    "Time:    0.116 seconds  ( 0.002 minutes )"
+  ],
+  [
+    15.224514799978351,
+    "Large Invsqrt..."
+  ],
+  [
+    15.580212799977744,
+    "Time:    0.354 seconds  ( 0.006 minutes )"
+  ],
+  [
+    15.580232999986038,
+    "Large Multiply..."
+  ],
+  [
+    15.694100299995625,
+    "Time:    0.115 seconds  ( 0.002 minutes )"
+  ],
+  [
+    15.73998399998527,
+    "Shift..."
+  ],
+  [
+    15.743845799996052,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    15.754045899986522,
+    "Large Multiply..."
+  ],
+  [
+    15.865739099972416,
+    "Time:    0.112 seconds  ( 0.002 minutes )"
+  ],
+  [
+    15.865750099997967,
+    "Large Invsqrt..."
+  ],
+  [
+    16.211087299976498,
+    "Time:    0.343 seconds  ( 0.006 minutes )"
+  ],
+  [
+    16.211105399997905,
+    "Large Multiply..."
+  ],
+  [
+    16.32736689999001,
+    "Time:    0.118 seconds  ( 0.002 minutes )"
+  ],
+  [
+    16.375220099987928,
+    "Shift..."
+  ],
+  [
+    16.379203699994832,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    16.389848699996946,
+    "Large Multiply..."
+  ],
+  [
+    16.505845599982422,
+    "Time:    0.117 seconds  ( 0.002 minutes )"
+  ],
+  [
+    16.505857499985723,
+    "Large Invsqrt..."
+  ],
+  [
+    16.846086099976674,
+    "Time:    0.340 seconds  ( 0.006 minutes )"
+  ],
+  [
+    16.846100099995965,
+    "Large Multiply..."
+  ],
+  [
+    16.957534799992573,
+    "Time:    0.111 seconds  ( 0.002 minutes )"
+  ],
+  [
+    17.004421899997396,
+    "Shift..."
+  ],
+  [
+    17.00838029998704,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    17.018700199987506,
+    "Large Multiply..."
+  ],
+  [
+    17.13025899999775,
+    "Time:    0.111 seconds  ( 0.002 minutes )"
+  ],
+  [
+    17.130265999992844,
+    "Large Invsqrt..."
+  ],
+  [
+    17.480358099972364,
+    "Time:    0.351 seconds  ( 0.006 minutes )"
+  ],
+  [
+    17.480371499987086,
+    "Large Multiply..."
+  ],
+  [
+    17.59790319998865,
+    "Time:    0.117 seconds  ( 0.002 minutes )"
+  ],
+  [
+    17.644400399993174,
+    "Shift..."
+  ],
+  [
+    17.648593099991558,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    17.658653499995125,
+    "Large Multiply..."
+  ],
+  [
+    17.772435199993197,
+    "Time:    0.114 seconds  ( 0.002 minutes )"
+  ],
+  [
+    17.77244509998127,
+    "Large Invsqrt..."
+  ],
+  [
+    18.112263999995776,
+    "Time:    0.340 seconds  ( 0.006 minutes )"
+  ],
+  [
+    18.112278099986725,
+    "Large Multiply..."
+  ],
+  [
+    18.224116499972297,
+    "Time:    0.112 seconds  ( 0.002 minutes )"
+  ],
+  [
+    18.279462799982866,
+    "Shift..."
+  ],
+  [
+    18.279558399983216,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    18.31968549999874,
+    "Shift..."
+  ],
+  [
+    18.323745699977735,
+    "Time:    0.004 seconds  ( 0.000 minutes )"
+  ],
+  [
+    18.32375719997799,
+    "Large Multiply..."
+  ],
+  [
+    18.441119899973273,
+    "Time:    0.117 seconds  ( 0.002 minutes )"
+  ],
+  [
+    18.45046939997701,
+    "InvSqrt(3315)..."
+  ],
+  [
+    18.63526839998667,
+    "Time:    0.181 seconds  ( 0.003 minutes )"
+  ],
+  [
+    19.629850099998293,
+    "Large Multiply..."
+  ],
+  [
+    19.747849299979862,
+    "Time:    0.118 seconds  ( 0.002 minutes )"
+  ],
+  [
+    19.76846699998714,
+    "Large Multiply..."
+  ],
+  [
+    19.87950019998243,
+    "Time:    0.111 seconds  ( 0.002 minutes )"
+  ],
+  [
+    19.884408799989615,
+    "Large Multiply..."
+  ],
+  [
+    19.994497199979378,
+    "Time:    0.110 seconds  ( 0.002 minutes )"
+  ],
+  [
+    20.013417999987723,
+    "Large Multiply..."
+  ],
+  [
+    20.126226199994562,
+    "Time:    0.113 seconds  ( 0.002 minutes )"
+  ],
+  [
+    20.131048099981854,
+    "Shift..."
+  ],
+  [
+    20.131065199995646,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.131205399986356,
+    "Shift..."
+  ],
+  [
+    20.131219499977306,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13122049998492,
+    "Shift..."
+  ],
+  [
+    20.13122109998949,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13122189999558,
+    "Shift..."
+  ],
+  [
+    20.13122289997409,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13122359997942,
+    "Shift..."
+  ],
+  [
+    20.131223999982467,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.131224699987797,
+    "Shift..."
+  ],
+  [
+    20.131225199991604,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.131225999997696,
+    "Shift..."
+  ],
+  [
+    20.1312264999724,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13122719997773,
+    "Shift..."
+  ],
+  [
+    20.131227599980775,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.131228299986105,
+    "Shift..."
+  ],
+  [
+    20.131228799989913,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13122939999448,
+    "Shift..."
+  ],
+  [
+    20.131230200000573,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.1312308999768,
+    "Shift..."
+  ],
+  [
+    20.13123169998289,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13123229998746,
+    "Shift..."
+  ],
+  [
+    20.131232699990505,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.131233399995835,
+    "Shift..."
+  ],
+  [
+    20.131236299988814,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13123849997646,
+    "Shift..."
+  ],
+  [
+    20.13125149998814,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.131254799984163,
+    "Shift..."
+  ],
+  [
+    20.131269299978158,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13127220000024,
+    "Shift..."
+  ],
+  [
+    20.13128189998679,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.13128499998129,
+    "Shift..."
+  ],
+  [
+    20.131299199973,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.131300999986706,
+    "Shift..."
+  ],
+  [
+    20.131313499994576,
+    "Time:    0.000 seconds  ( 0.000 minutes )"
+  ],
+  [
+    20.131315699982224,
+    "Large Multiply..."
+  ],
+  [
+    20.183537099976093,
+    "Time:    0.052 seconds  ( 0.001 minutes )"
+  ],
+  [
+    20.19512659998145,
+    "Large Division..."
+  ],
+  [
+    20.459220299992012,
+    "Time:    0.263 seconds  ( 0.004 minutes )"
+  ],
+  [
+    20.459289399994304,
+    "Pi:  18.629 seconds  ( 0.310 minutes )"
+  ],
+  [
+    20.459292399988044,
+    "Writing Hexadecimal Digits:"
+  ],
+  [
+    20.719891999993706,
+    "Time:    0.262 seconds  ( 0.004 minutes )"
+  ],
+  [
+    20.71991449999041,
+    "Base Converting:"
+  ],
+  [
+    21.20015289998264,
+    "Time:    0.378 seconds  ( 0.006 minutes )"
+  ],
+  [
+    21.20016329997452,
+    "Writing Decimal Digits:"
+  ],
+  [
+    21.405509899981553,
+    "Time:    0.267 seconds  ( 0.004 minutes )"
+  ],
+  [
+    21.405538099992555,
+    "Start Time: Sun Dec  6 02:18:51 2026"
+  ],
+  [
+    21.40553920000093,
+    "End Time:   Sun Dec  6 02:19:12 2026"
+  ],
+  [
+    21.40554139998858,
+    "Total Computation Time:     19.007 seconds  ( 0.317 minutes )"
+  ],
+  [
+    21.405544099980034,
+    "Start-to-End Wall Time:     20.970 seconds  ( 0.349 minutes )"
+  ],
+  [
+    21.405545599991456,
+    "CPU Utilization:         1231.38 %  +   26.96 % kernel overhead"
+  ],
+  [
+    21.405547099973774,
+    "Multi-core Efficiency:     38.48 %  +    0.84 % kernel overhead"
+  ],
+  [
+    21.405548499984434,
+    "Last Decimal Digits:  Pi"
+  ],
+  [
+    21.40555029999814,
+    "7518447045 6429068585 5047138619 6795371568 3569071092  :  289,281,800"
+  ],
+  [
+    21.405551099975128,
+    "4489369191 5456975359 695465"
+  ],
+  [
+    21.40555269998731,
+    "Spot Check: Unavailable - Digit file not found."
+  ],
+  [
+    21.97927779998281,
+    "Program:              y-cruncher v0.8.7 Build 9547-icx"
+  ],
+  [
+    21.979288399976213,
+    "Tuning Profile:       Windows/22-ZN4 ~ Kizuna => Kizuna (20241023)"
+  ],
+  [
+    21.97928969998611,
+    "Processor(s):         AMD Ryzen 9 7950X 16-Core Processor"
+  ],
+  [
+    21.97929029999068,
+    "Topology:             32 threads / 16 cores / 1 socket / 1 NUMA node"
+  ],
+  [
+    21.97929269997985,
+    "Usable Memory:        67,756,347,392 (63.1 GiB)"
+  ],
+  [
+    21.97929329998442,
+    "Est. CPU Frequency:   5,343,612,792 Hz"
+  ],
+  [
+    22.155825800000457,
+    "Validation File: Pi - 20261206-021913.txt"
+  ]
+]

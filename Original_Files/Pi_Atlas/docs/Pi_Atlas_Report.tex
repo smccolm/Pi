@@ -1,0 +1,959 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.78in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,longtable,array,xcolor,hyperref,needspace,fancyhdr}
+\definecolor{ink}{HTML}{173444}\definecolor{teal}{HTML}{087C75}\definecolor{muted}{HTML}{53666F}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Pi Atlas: convergence and computation},pdfauthor={Math project}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\textcolor{muted}{PI ATLAS / EDITION 01}}\fancyhead[R]{\small\textcolor{muted}{4 December 2026}}\fancyfoot[R]{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.18}\setcounter{tocdepth}{1}
+\newsavebox{\formulaBox}
+\newcommand{\formula}[1]{\par\sbox{\formulaBox}{$\displaystyle #1$}\begin{center}\ifdim\wd\formulaBox>\linewidth\resizebox{\linewidth}{!}{\usebox{\formulaBox}}\else\usebox{\formulaBox}\fi\end{center}}
+\newcommand{\field}[2]{\textbf{#1}\ #2\par}
+\begin{document}
+\thispagestyle{empty}
+{\Large\textcolor{teal}{MATH / RESEARCH EDITION 01}}\par\vspace{1cm}
+{\fontsize{40}{44}\selectfont\bfseries\textcolor{ink}{Pi Atlas}}\par\vspace{0.3cm}
+{\LARGE Convergence and computation}\par\vspace{0.8cm}
+{\large A sourced inventory, mathematical comparison,\par and executable verification laboratory}\par\vspace{1cm}
+\begin{tabular}{@{}lll@{}}\Huge 58 & \Huge 9 & \Huge 24\\
+Executable entries & Catalogue families & Source records
+\end{tabular}\par\par\vspace{1cm}
+This edition compares the decimal digits gained by a defined approximation step and the measured time needed to deliver a verified digit target. Every catalogue entry has a stable identifier, a LaTeX formula, an explicit step convention, sources, implementation and accuracy checks.
+
+All five formulas in the supplied image have exact algebraic counterparts in Campbell, Cooper and Ye's 2026 tables. The conversation's nested construction is also implemented, with an elementary error bound and its radical setup included in runtime.
+
+The inventory is broad but finite. Related family members are retained and labelled. Fifty-eight entries do not mean fifty-eight unrelated mechanisms or fifty-eight new discoveries.
+\vfill
+\textcolor{muted}{Research date: 4 December 2026, America/Whitehorse.\\Measurements: shared Linux host; Python 3.12.16; mpmath 1.3.0.\\Companion application: local browser interface and command-line tools.}
+\newpage\tableofcontents\newpage
+\section{Findings and scope}
+The mathematical and computational rankings differ. The Borwein quadratic-field series gains about 24.956 decimal digits per term, Chudnovsky about 14.182, and the strongest of the five image rows about 13.850. The growing nested construction starts near one thousand digits per joint step because its first step already includes 1,659 radical updates. Borwein's quartic iteration eventually gains much more precision per iteration, with approximately four times as many digits after each update.
+
+For the implemented code at the measured digit targets, integer binary splitting materially improves Chudnovsky's runtime. At 10,000 matching digits it takes about 12 milliseconds in the recorded run. Two spawned workers take about 125 milliseconds, including startup and result transfer. That result identifies a small-workload overhead, not a limit on parallel algorithms at large scale.
+
+The supplied image is the identification source for PI-IMG-001 through PI-IMG-005. Their exact literature correspondence is Table 7 of Campbell, Cooper and Ye, level 2, with table indices 7, 15, 23, 35 and 71 [\hyperref[src:S24]{S24}]. The table itself cites earlier sources for the entries 7, 15 and 35. Historical first appearance has not been settled by this investigation.
+
+\subsection*{Coverage}
+The catalogue includes elementary sums, products, a continued fraction, six Machin-like angle decompositions, reduced-argument and transformed inverse-trigonometric series, all seventeen explicit series in Ramanujan's 1914 paper, Chudnovsky, a Borwein quadratic-field series, Guillera's inverse-square series, all five image rows, BBP and Bellard series, four iterations, two conversation combinations, a parametric expansion and three integral evaluations.
+
+Sources include original papers, author manuscripts, NIST's DLMF and recent work on nested radicals, Chebyshev-based convergence and algorithmic Ramanujan--Sato construction. A formula family can contain infinitely many members. Exhaustiveness is therefore not claimed. Higher modular levels, large algebraic coefficients, more continued fractions and further quadrature schemes remain expansion areas.
+
+\subsection*{Identifiers}
+\begin{tabular}{@{}lp{4.8in}@{}}\toprule Prefix & Meaning\\\midrule
+PI-CLS & Classical sums, products and continued fractions\\
+PI-ARC & Inverse-trigonometric formulas and transformations\\
+PI-HYP & Hypergeometric and related factorial series\\
+PI-IMG & The five supplied image formulas, in top-to-bottom order\\
+PI-DIG & Series with digit-oriented representations\\
+PI-ITR & Iterative algorithms\\
+PI-CMP & Combinations developed in the conversation\\
+PI-PAR & Parameter-dependent expansion\\
+PI-INT & Integral identities with a specified numerical rule\\\bottomrule
+\end{tabular}\par
+IDs are never rankings. Backends and parameter presets keep the same ID. A future correction should retain the record and its history rather than silently renumbering it.
+
+\section{What a digit count and a step mean}
+Let $p_N$ be a formula's computed approximation at step $N$. Two useful measures are
+\begin{align}
+d_N&=\max\left\{0,\left\lfloor-\log_{10}|p_N-\pi|\right\rfloor\right\},\label{eq:accuracy}\\
+c_N&=\max\left\{d\in\mathbb{Z}_{\geq0}:\left\lfloor10^dp_N\right\rfloor=\left\lfloor10^d\pi\right\rfloor\right\}.\label{eq:prefix}
+\end{align}
+For $c_N$, the integer parts must agree; if they do not, the application reports zero matching fractional digits. The empty-set case is assigned zero. A zero error in exact mathematics would give infinite accuracy, but finite-precision arithmetic is never treated as evidence of that event.
+
+$c_N$ counts the shared decimal prefix after the point. $d_N$ measures the size of the absolute error. A carry or decimal boundary can make them differ. Neither is automatically the count of correctly rounded decimal places. The application reports an exact prefix count within its verification cap and a conservative integer $d_N$ based on an exact rational upper bound for the computed value's error. Its continuous accuracy score and displayed decimal error bound are rounded for readability.
+
+The working-precision cap is 15 digits below the selected decimal precision. A plus sign or hollow chart marker means at least that many digits were verified; it is not a convergence plateau. Each graph point is freshly evaluated, not obtained by reading a stored decimal expansion of pi.
+
+\subsection*{Step conventions}
+For an ordinary series, $N$ is the number of included summands. A Machin step includes one term from each component angle. A factorial series is inverted after the sum. An iteration includes its prescribed roots and products. A nested step uses $N$ terms in each inner and outer sum, together with the declared radical depth. For quadrature, the panel convention is part of the record. These are comparisons of named approximants, not equal-work increments.
+
+For a series with a nonzero limiting term ratio $q$, the asymptotic gain is usually $-\log_{10}|q|$ decimal accuracy digits per term, with logarithmic or constant corrections. Multiplication by a constant or taking a smooth reciprocal changes the error constant but not that limiting gain. Iterative order $p>1$ instead gives approximately $d_{N+1}\sim p\,d_N$. Digit growth proportional to $N^2$ is a different property from an iteration that squares the error.
+
+\section{The five supplied image formulas}
+Write every row in the same form:
+\begin{equation}
+\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n}.\label{eq:image}
+\end{equation}
+The catalogue preserves each image's constants and factorization in executable parameters. The displayed algebra may be simplified without changing the identity. The coefficient ratio has limit $256$, giving the gain $\log_{10}(D/256)$.
+
+\begin{center}\begin{tabular}{@{}lrr@{}}\toprule ID & Table index $\nu$ & Digits / term\\\midrule
+PI-IMG-001 & 7 & 2.697144\\
+PI-IMG-002 & 15 & 5.064759\\
+PI-IMG-003 & 23 & 6.845411\\
+PI-IMG-004 & 35 & 9.006952\\
+PI-IMG-005 & 71 & 13.850181\\
+\bottomrule\end{tabular}\par\end{center}
+\subsection*{Exact source correspondence}
+To avoid overloading the approximation step $N$, denote the paper's table index by $\nu$. Equation (2.13), the coefficient identity following (3.4), and Table 4 of [\hyperref[src:S24]{S24}] give, at level 2,
+\begin{equation}
+\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}(n+\lambda)X^n
+=\frac{1}{\pi\sqrt{2\nu}\sqrt{1-256X}}.
+\end{equation}
+For each row, the supplied symbolic check establishes
+\begin{equation}
+D=X^{-1},\qquad \frac AB=\lambda,\qquad
+\left(\frac BK\right)^2=2\nu\left(1-\frac{256}{D}\right),\qquad B,K>0.
+\end{equation}
+Substitution yields equation \eqref{eq:image}. All fifteen algebraic equalities pass, and the positive signs resolve the square-root choice. This connects the image to a published identity; it is stronger evidence than a long decimal agreement. It does not reconstruct the paper's modular proof or establish who first discovered the formulas.
+
+The independent numerical implementation also checks at least 500 matching digits for each row. The exact expressions and reproduction script are included in the application package.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/image_convergence.pdf}\caption{The image rows and two comparison series. All points use the matching-prefix metric.}\end{figure}
+\clearpage
+\section{Precision gained at successive steps}
+\begin{tabular}{lrrrr}\toprule Formula & $N=1$ & $N=2$ & $N=4$ & $N=8$\\\midrule
+PI-HYP-017 & 6 & 15 & 31 & 63\\
+PI-HYP-018 & 13 & 27 & 55 & 112\\
+PI-HYP-019 & 23 & 48 & 98 & 197\\
+PI-IMG-005 & 12 & 26 & 53 & 109\\
+PI-CMP-002 & 998 & 1,999 & 4,003 & 8,026\\
+PI-ITR-002 & 2 & 7 & 40 & 693\\
+PI-ITR-004 & 7 & 40 & 693 & 19,985+\\
+\bottomrule\end{tabular}\par
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/step_convergence.pdf}\caption{The large separation requires a logarithmic digit axis. Hollow markers are verification caps at 19,985 digits and are not joined as a flat curve.}\end{figure}
+The nested construction's step-one result has 998 matching fractional digits and 999 absolute accuracy digits. This is the distinction in equations \eqref{eq:accuracy} and \eqref{eq:prefix}, not an inconsistency. Its preset spends many radical operations before that first displayed point. The quartic sequence later overtakes it, and the cap prevents this edition's plot from displaying the quartic method's full subsequent gain.
+
+A seemingly arbitrary digits-per-step advantage can be created by moving work into coefficients, initialization or a growing step definition. That can be a useful mathematical construction. A fair experiment must state what is moved, how it is computed, and whether it is included in runtime. The lab exposes the depth parameters and includes coefficient setup in every fresh computation.
+
+\section{Time to a verified digit target}
+A target run uses working precision equal to the target plus 40 decimal digits, with a minimum of 50. It tries step counts $1,2,4,8,\ldots$ until the prefix target is reached or the budget is spent. The sufficient step count is not necessarily the smallest. The reported compute time is the median of up to three fresh evaluations at that count; the number of completed repeats is recorded. Search and independent checking are separate costs.
+
+Timings are wall-clock measurements with Python's \texttt{perf\_counter}. Formula setup, including algebraic constants and deep radical chains, is included. The reference enclosure is excluded from compute time and has its own measurement. A reused reference cache can make later checks cheaper. The shared host reports Intel Xeon Platinum 8573C, x86-64 and nine logical CPUs to this process. These are implementation measurements, not hardware-independent rankings or predictions for the user's machine.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/runtime_targets.pdf}\caption{Selected successful target runs. Times are milliseconds on a logarithmic axis and include setup. Binary splitting has a separate Chudnovsky backend.}\end{figure}
+\begin{center}\begin{tabular}{@{}lrr@{}}\toprule Formula / backend & 1,000 digits (ms) & 10,000 digits (ms)\\\midrule
+PI-HYP-018 / binary & 0.576 & 12.047\\
+PI-ITR-002 & 1.071 & 30.860\\
+PI-ITR-004 & 1.310 & 41.213\\
+PI-HYP-018 & 3.158 & 399.550\\
+PI-HYP-019 & 3.501 & 768.781\\
+PI-IMG-005 & 4.993 & 764.541\\
+PI-DIG-002 & 20.210 & 556.025\\
+PI-CMP-002 & 122.141 & 4430.690\\
+\bottomrule\end{tabular}\par\end{center}
+The 100-digit sweep attempted all 58 entries. 48 reached that target within the recorded budget; the remainder are retained with explicit unsuccessful-target results. Ordinary sums and products can be mathematically valid yet unusable for that target under a short budget. Failure to reach the target is not failure of the identity.
+
+The broad sweep used about 1.5 seconds per entry, with two supplemental entries allowed 2 seconds. Selected large-target runs used 12 seconds. The deep radical presets were rerun with 120 seconds to obtain complete 10,000-digit measurements. These budgets limit the search, including verification. Runtime checks occur at intervals and a single arithmetic operation or reference calculation may overrun the nominal budget. The interface's stop command stops between computations.
+
+The precision-by-step dataset varies working precision to reveal each method's mathematical behavior. Its per-point runtime is therefore not an equal-precision benchmark. Use the target dataset for the runtime comparison. No claim of the fastest possible implementation is attached to these direct recurrences.
+
+\section{Where parallelism helps, and what is implemented}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/parallel_comparison.pdf}\caption{Chudnovsky on the same mathematical identity. Two spawned workers include startup, data transfer, merge and shutdown. At 19,000 digits the recurrence run completed one timed sample before its budget; the other plotted cases have three.}\end{figure}
+Chudnovsky has three implemented backends: a direct term recurrence, an exact-integer binary-splitting tree, and a two-process split of that tree. The latter is real parallel execution, not a simulated speedup. At the measured targets through 19,000 digits, serial splitting wins over the spawned version. A larger workload or a persistent worker pool can change the balance; that crossover was not measured here.
+
+\begin{tabular}{@{}p{1.35in}p{2.2in}p{2.55in}@{}}\toprule Family & Natural parallel work & Limitation or opportunity\\\midrule
+Factorial / hypergeometric & Independent summation intervals; binary-splitting subtrees & Exact coefficient structure and multiplication library matter. Only Chudnovsky has optimized tree backends here.\\
+Machin-like & Separate angles and blocks within each angle & Small terms and process overhead can dominate.\\
+BBP / Bellard & Separate digit blocks or rational components & Remote hexadecimal access is a different output goal from a decimal prefix.\\
+Products / quadrature & Product trees; independent quadrature samples & Reduction, rounding and integrand cost remain.\\
+AGM / Borwein iterations & Parallel arithmetic inside large roots and products & The outer iteration chain depends on prior values.\\
+Nested half-angle & Separate experiments or final polynomial blocks & The radical chain is sequential; caching changes the timing question.\\\bottomrule
+\end{tabular}\par
+
+Record-scale pi software uses large-integer multiplication, binary splitting, memory planning and specialized verification. Bellard's discussion [\hyperref[src:S03]{S03}] describes practical issues beyond a term count. In standard complexity notation with multiplication cost $M(d)$, AGM-type methods admit bounds of order $M(d)\log d$, while common hypergeometric binary-splitting analyses give $M(d)\log^2d$. These are algorithmic comparisons under their stated arithmetic models, not fitted complexity laws for this Python program. Constants, locality, storage and implementation can reverse finite-size rankings.
+
+No GPU backend is included. A GPU is not automatically effective for a serial chain of arbitrary-precision roots; exploiting it would require an arithmetic strategy, not just distributing Python loop iterations.
+
+\section{The conversation constructions, derived}
+\subsection{Euler--Machin combination: PI-ARC-009}
+Euler's expansion, valid for the real arguments used here, is
+\begin{equation}
+\arctan x=\sum_{n=0}^{\infty}\frac{4^n(n!)^2}{(2n+1)!}\frac{x^{2n+1}}{(1+x^2)^{n+1}}.
+\end{equation}
+Insert $x=1/5$ and $x=1/239$ into Machin's identity. Collecting the two series gives the single statement
+\begin{equation}
+\boxed{\pi=\sum_{n=0}^{\infty}\frac{2^{n+1}(n!)^2}{(2n+1)!}
+\left(\frac{20}{13^{n+1}}-\frac{239}{28561^{n+1}}\right).}
+\end{equation}
+The dominant ratio is $1/26$, so the limiting gain is $\log_{10}26\approx1.414973$ digits per paired term. This is a valid transformation and combination, with no established historical novelty claim.
+
+\subsection{Arbitrarily small reduced arguments: PI-ARC-010}
+Define the stable half-angle map
+\begin{equation}
+f(x)=\frac{x}{1+\sqrt{1+x^2}},\qquad a_j=f^{\circ j}(1).
+\end{equation}
+The tangent half-angle identity proves $a_j=\tan(\pi/2^{j+2})$, but the computation uses only $a_0=1$ and radicals. Pi is not an input. Also $0<a_j\leq2^{-j}$, because $f(x)\leq x/2$ for $x\geq0$.
+
+For every fixed integer $m\geq0$,
+\begin{equation}
+\pi=2^{m+2}\sum_{n=0}^{\infty}\frac{(-1)^na_m^{2n+1}}{2n+1},\qquad
+|e_{N,m}|\leq\frac{2^{m+2}a_m^{2N+1}}{2N+1}.
+\end{equation}
+Larger $m$ gives an arbitrarily large asymptotic gain per Taylor term. The preset $m=1660$ gives approximately 999.629406 digits per term, after 1,660 radical updates. A formula that writes $\tan(\pi/2^{1662})$ as its unexplained coefficient would instead be circular as a method for calculating pi. The radical recurrence removes that circularity.
+
+\subsection{An infinite series inside an infinite series: PI-CMP-001}
+The earlier assistant's final displayed expression was not present in the supplied conversation text. The following two entries reconstruct the visible half-angle and nested-series description, with all coefficients and truncation conventions made explicit here.
+The same half-angle map has a binomial expansion
+\begin{equation}
+h(b)=\frac{\sqrt{1+b^2}-1}{b}
+=\sum_{k=1}^{\infty}\frac{(-1)^{k-1}(2k)!b^{2k-1}}{4^k(k!)^2(2k-1)}.
+\end{equation}
+For the positive reduced arguments in the preset, both series converge absolutely. With $b=a_{m-1}$, inserting $h(b)$ into the arctangent expansion gives a literal nested infinite series. For an executable sequence, replace both sums by their first $N$ terms. That joint truncation has limiting gain $-2\log_{10}b$, about 999.027346 digits per step when $m=1660$. It is not legitimate to ignore the inner truncation when reporting convergence.
+
+\subsection{Growing the depth: PI-CMP-002}
+The requested single formula, with the map $f$ defined above, is
+\formula{\boxed{\pi=\lim_{N\to\infty}2^{N+1661}\sum_{n=0}^{N-1}\frac{(-1)^n}{2n+1}
+\left[\sum_{k=1}^{N}\frac{(-1)^{k-1}(2k)!\bigl(f^{\circ(N+1658)}(1)\bigr)^{2k-1}}{4^k(k!)^2(2k-1)}\right]^{2n+1}.}}
+Here $f^{\circ j}$ means applying $f$ exactly $j$ times. Let $L=N+c$, where the default is $c=1658$, and put $b=f^{\circ L}(1)$. Let $h_N(b)$ denote the first $N$ binomial terms. The finite expression $P_N$ obeys
+\begin{equation}\boxed{|\pi-P_N|\leq\left(1+\frac{4^{1-N}}{2N+1}\right)4^{-N(N+c)}.}\label{eq:nestedbound}\end{equation}
+To prove this, use $b\leq2^{-L}$ and the alternating-binomial remainder. Its first omitted coefficient has magnitude at most $1/8$, for every $N\geq1$, so
+\begin{equation}
+0<h_N(b)\leq b/2,\qquad |h_N(b)-h(b)|\leq b^{2N+1}/8.
+\end{equation}
+Since the derivative of arctangent is at most 1 on the real line, the scaled inner error is at most
+\begin{equation}
+2^{L+3}|\arctan h_N(b)-\arctan h(b)|\leq4^{-LN}.
+\end{equation}
+The outer alternating remainder contributes at most
+\begin{equation}
+\frac{2^{L+3}(b/2)^{2N+1}}{2N+1}\leq
+\frac{4^{1-N}}{2N+1}\,4^{-LN}.
+\end{equation}
+Their sum proves \eqref{eq:nestedbound}. The bound concerns exact arithmetic; the lab separately checks the finite-precision output. The digit guarantee grows quadratically in $N$, rather than giving a constant digits-per-step slope.
+
+A telescoping restatement $\pi=P_1+\sum_{N=1}^{\infty}(P_{N+1}-P_N)$ is also valid because $P_N\to\pi$. It is a representation of the same approximants, not an additional independent entry. A faster-growing depth schedule can force a faster nominal step rate, while increasing work inside the step.
+
+\subsection{What the combination establishes}
+The construction and its error bound are concrete mathematical results for this implementation. Its components are standard half-angle, binomial and inverse-trigonometric identities. Related literature includes Abrarov and Quine, Brent, and Cho and coauthors [\hyperref[src:S10]{S10}, \hyperref[src:S16]{S16}, \hyperref[src:S17]{S17}]. The search does not establish historical originality of this exact arrangement. A meaningful novelty investigation would compare equivalent transformations and approximation sequences, not only search for an identical printed expression.
+
+\section{Accuracy verification and mathematical checks}
+The numerical engine does not read a stored pi string, call a pi constant to construct its answers, or use the verification reference as a formula input. Each result is checked against a separate integer interval from Machin's identity.
+
+Take $D=10^w$. For each $q\in\{5,239\}$, form alternating integers
+\begin{equation}
+S_q=\sum_{n=0}^{M_q-1}(-1)^n
+\left\lfloor\frac{D}{(2n+1)q^{2n+1}}\right\rfloor,
+\end{equation}
+stopping when the next floor is zero. The discarded fractional parts contribute less than $M_q$ units, and the alternating tail less than one unit. Therefore
+\begin{equation}
+\left|D\arctan(1/q)-S_q\right|\leq M_q+1.
+\end{equation}
+With $C=16S_5-4S_{239}$ and $R=16(M_5+1)+4(M_{239}+1)$,
+\begin{equation}
+\frac{C-R}{D}\leq\pi\leq\frac{C+R}{D}.
+\end{equation}
+The finite binary floating-point answer is converted to an exact rational. Decimal prefixes are then compared by integer arithmetic against both interval endpoints. The maximum distance to either endpoint bounds its actual error. Integer absolute-digit counts are checked with exact powers of ten, so floating logarithms cannot round a boundary upward.
+
+This checks the computed value, not only its symbolic truncation. For Machin's own catalogue entry the verifier is a separate exact implementation of the same identity. The reference is also checked against an AGM computation through a different identity, to avoid treating same-identity agreement as full independence.
+
+The validation suite covers every entry, all seventeen Ramanujan transcriptions, the five image rows to 500 digits, recurrence versus binary splitting, spawned-worker results, quartic/AGM equivalence, nested error bounds, finite-precision caps, invalid parameters and remote hexadecimal blocks. Small-step prefix counts need not be monotone, so tests compare meaningful distant truncations using error size.
+
+\subsection*{A rejected control from the earlier discussion}
+Multiplying an arctangent series by a huge factor while dividing its argument by that factor does not preserve Machin's identity. For $K\to\infty$,
+\begin{equation}
+16K\arctan\frac1{5K}-4K\arctan\frac1{239K}
+\longrightarrow\frac{16}{5}-\frac4{239}=\frac{3804}{1195}\ne\pi.
+\end{equation}
+The extremely small summands can converge rapidly to the wrong number. This expression is a negative control, excluded from the valid catalogue. The test suite detects its failure.
+
+\section{Using and extending the demonstrator}
+Extract the entire package and open \texttt{Start\_Pi\_Atlas.cmd} on Windows with Python 3.10 or later installed. It opens a local browser interface at \texttt{http://127.0.0.1:8765}. On Linux or macOS run \texttt{python3 app.py serve}. Multiprecision arithmetic and KaTeX are bundled. No internet connection or package download is required to run the application.
+
+The four tabs provide catalogue calculations, precision-versus-step graphs, digit-target benchmarks and remote hexadecimal extraction. Formula records expose their sources, LaTeX and step conventions. Results export to CSV or JSON. The packaged examples can be loaded without rerunning them.
+
+The BBP generator can return a remote hexadecimal block without computing the prior prefix. Its independent checker deliberately computes an enclosure for the prefix and reports that additional time separately. This demonstrates random digit access; it is not a claim of random decimal-digit access or a faster way to obtain an entire decimal expansion.
+
+\subsection*{Reproduction commands}
+\begin{verbatim}
+python app.py run PI-IMG-005 --steps 8 --dps 200
+python app.py run PI-CMP-002 --steps 2 --dps 2100
+python app.py run PI-HYP-018 --steps 80 --dps 1100 --backend binary
+python app.py hex --position 1000 --count 16
+python -m unittest discover -s tests -v
+\end{verbatim}
+\texttt{catalogue.json} is the shared source for the app and documentation. \texttt{build\_catalogue.py} regenerates the catalogue; \texttt{build\_report.py} regenerates charts, the CSV inventory and LaTeX report. The optional symbolic source check uses SymPy. Authoring needs Matplotlib and a LaTeX installation; runtime does not. Exact package versions and licensing are retained with the bundled dependencies.
+
+\subsection*{Next research experiments}
+\begin{enumerate}
+\item Add higher-level Ramanujan--Sato series from source tables with the same explicit coefficient, provenance and verification requirements. Compare algebraic degree and coefficient cost against digits per term.
+\item Add exact quadratic-field binary splitting for the image and Borwein series. This is a fairer computational comparison with optimized Chudnovsky than their present floating recurrences.
+\item Benchmark persistent workers and larger targets to locate actual parallel crossovers. Measure peak memory and distinguish cold startup from amortized repeated work.
+\item Add adaptive precision and bit-burst argument reduction. Measure whether fewer deep roots at full precision can make the nested construction more practical.
+\item Evaluate suggested combinations with an error bound, exact provenance comparison and a defined output goal. Preserve unsuccessful candidates and equivalent forms as evidence rather than counting them as discoveries.
+\end{enumerate}
+
+\clearpage\section{Complete executable catalogue}
+All 58 records follow the same structure. $N$ is the approximation step. A rising factorial is $(a)_n=a(a+1)\cdots(a+n-1)$, with $(a)_0=1$. All square roots and real cube roots use the indicated positive real branch. Numeric gains refer to default parameters. Every row includes the measured matching-prefix counts at steps 1, 2, 4 and 8; a plus sign denotes the verification cap.
+\needspace{18\baselineskip}\subsection*{PI-ARC-001 | Euler two-angle}\label{PI-ARC-001}
+\formula{\begin{gathered}\pi=4\arctan\!\frac{1}{2}+4\arctan\!\frac{1}{3},\\\arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}\end{gathered}}
+\field{Step:}{N Taylor terms in EACH angle}
+\field{Convergence:}{$-2\log_{10}(\max_j|x_j|)\ \mathrm{digits/step}$ Default gain: 0.602060 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 2, 5 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}, \hyperref[src:S06]{S06}. Formula 2}
+\field{Parallelism:}{Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.}
+\field{Relationship:}{Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-002 | Machin}\label{PI-ARC-002}
+\formula{\begin{gathered}\pi=16\arctan\!\frac{1}{5}-4\arctan\!\frac{1}{239},\\\arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}\end{gathered}}
+\field{Step:}{N Taylor terms in EACH angle}
+\field{Convergence:}{$-2\log_{10}(\max_j|x_j|)\ \mathrm{digits/step}$ Default gain: 1.397940 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 1, 2, 5, 11 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}, \hyperref[src:S06]{S06}. Formula 3}
+\field{Parallelism:}{Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.}
+\field{Relationship:}{Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-003 | Dase three-angle}\label{PI-ARC-003}
+\formula{\begin{gathered}\pi=4\arctan\!\frac{1}{2}+4\arctan\!\frac{1}{5}+4\arctan\!\frac{1}{8},\\\arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}\end{gathered}}
+\field{Step:}{N Taylor terms in EACH angle}
+\field{Convergence:}{$-2\log_{10}(\max_j|x_j|)\ \mathrm{digits/step}$ Default gain: 0.602060 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 2, 5 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}, \hyperref[src:S06]{S06}. Formula 4}
+\field{Parallelism:}{Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.}
+\field{Relationship:}{Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-004 | Ferguson three-angle}\label{PI-ARC-004}
+\formula{\begin{gathered}\pi=12\arctan\!\frac{1}{4}+4\arctan\!\frac{1}{20}+4\arctan\!\frac{1}{1985},\\\arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}\end{gathered}}
+\field{Step:}{N Taylor terms in EACH angle}
+\field{Convergence:}{$-2\log_{10}(\max_j|x_j|)\ \mathrm{digits/step}$ Default gain: 1.204120 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 4, 10 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}, \hyperref[src:S06]{S06}. Formula 5}
+\field{Parallelism:}{Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.}
+\field{Relationship:}{Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-005 | Kanada four-angle A}\label{PI-ARC-005}
+\formula{\begin{gathered}\pi=48\arctan\!\frac{1}{49}+128\arctan\!\frac{1}{57}-20\arctan\!\frac{1}{239}+48\arctan\!\frac{1}{110443},\\\arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}\end{gathered}}
+\field{Step:}{N Taylor terms in EACH angle}
+\field{Convergence:}{$-2\log_{10}(\max_j|x_j|)\ \mathrm{digits/step}$ Default gain: 3.380392 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 3, 6, 13, 28 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}, \hyperref[src:S06]{S06}. Formula 6}
+\field{Parallelism:}{Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.}
+\field{Relationship:}{Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-006 | Kanada four-angle B}\label{PI-ARC-006}
+\formula{\begin{gathered}\pi=176\arctan\!\frac{1}{57}+28\arctan\!\frac{1}{239}-48\arctan\!\frac{1}{682}+96\arctan\!\frac{1}{12943},\\\arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}\end{gathered}}
+\field{Step:}{N Taylor terms in EACH angle}
+\field{Convergence:}{$-2\log_{10}(\max_j|x_j|)\ \mathrm{digits/step}$ Default gain: 3.511750 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 3, 6, 14, 28 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}, \hyperref[src:S06]{S06}. Formula 7}
+\field{Parallelism:}{Angles and summation blocks are independent. N is a round over all angles, not one total scalar term.}
+\field{Relationship:}{Machin-like angle-addition family; different rational decompositions, not unrelated mechanisms.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-007 | Madhava geometric arctangent}\label{PI-ARC-007}
+\formula{\pi=\sqrt{12}\sum_{n=0}^{\infty}\frac{(-1)^n}{3^n(2n+1)}}
+\field{Step:}{N summands}
+\field{Convergence:}{$\log_{10}3\ \mathrm{digits/term}$ Default gain: 0.477121 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 1, 4 digits.}
+\field{Identified at:}{\hyperref[src:S06]{S06}. Arctan(1/sqrt(3))=pi/6}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-008 | Euler transformed Leibniz}\label{PI-ARC-008}
+\formula{\pi=\sum_{n=0}^{\infty}\frac{2^{n+1}(n!)^2}{(2n+1)!}}
+\field{Step:}{N summands}
+\field{Convergence:}{$\log_{10}2\ \mathrm{digits/term}$ Default gain: 0.301030 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 0, 1 digits.}
+\field{Identified at:}{\hyperref[src:S08]{S08}. Equation 4}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-009 | Euler--Machin combination}\label{PI-ARC-009}
+\formula{\pi=\sum_{n=0}^{\infty}\frac{2^{n+1}(n!)^2}{(2n+1)!}\left(\frac{20}{13^{n+1}}-\frac{239}{28561^{n+1}}\right)}
+\field{Step:}{N paired summands}
+\field{Convergence:}{$\log_{10}26\ \mathrm{digits/step}$ Default gain: 1.414973 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 4, 11 digits.}
+\field{Identified at:}{\hyperref[src:S18]{S18}, \hyperref[src:S06]{S06}. Earlier conversation; substitution in Euler arctangent expansion}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{Euler arctangent expansion applied to Machin, not an independent identity family.}
+\field{Evidence:}{derived combination; novelty unestablished}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-010 | Half-angle reduced arctangent}\label{PI-ARC-010}
+\formula{\begin{gathered}\pi=2^{m+2}\sum_{n=0}^{\infty}\frac{(-1)^na_m^{2n+1}}{2n+1},\\a_0=1,\qquad a_{j+1}=\frac{a_j}{1+\sqrt{1+a_j^2}}.\end{gathered}}
+\field{Step:}{N Taylor terms AFTER m radical steps}
+\field{Convergence:}{$-2\log_{10}a_m\ \mathrm{digits/term}$ Default gain: 999.629406 digits per step.}
+\field{Default parameters:}{depth = 1660}
+\field{Measured prefixes:}{$N=1,2,4,8$: 998, 1,999, 3,998, 7,996 digits.}
+\field{Identified at:}{\hyperref[src:S10]{S10}, \hyperref[src:S16]{S16}. Standard argument reduction; m=1660 preset from this conversation}
+\field{Parallelism:}{Preprocessing chain is sequential. Taylor summation can be split; setup must be counted.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-011 | Arcsine at one half}\label{PI-ARC-011}
+\formula{\pi=3\sum_{n=0}^{\infty}\frac{\binom{2n}{n}}{16^n(2n+1)}}
+\field{Step:}{N summands}
+\field{Convergence:}{$\log_{10}4\ \mathrm{digits/term}$ Default gain: 0.602060 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 3, 5 digits.}
+\field{Identified at:}{\hyperref[src:S06]{S06}. 4.24.1 at z=1/2}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-012 | Brink accelerated Nilakantha transform}\label{PI-ARC-012}
+\formula{\pi=\sum_{n=0}^{\infty}\frac{(5n+3)n!(2n)!}{2^{n-1}(3n+2)!}}
+\field{Step:}{N summands}
+\field{Convergence:}{$\log_{10}(27/2)\ \mathrm{digits/term}$ Default gain: 1.130334 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 4, 8 digits.}
+\field{Identified at:}{\hyperref[src:S08]{S08}. Equation 3}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ARC-013 | Half-angle reduced arcsine}\label{PI-ARC-013}
+\formula{\begin{gathered}s_0=1/\sqrt2,\quad s_{j+1}=\frac{s_j}{\sqrt{2(1+\sqrt{1-s_j^2})}},\\\pi=2^{m+2}\sum_{n=0}^{\infty}\frac{\binom{2n}{n}s_m^{2n+1}}{4^n(2n+1)}.\end{gathered}}
+\field{Step:}{N arcsine terms AFTER m radical steps}
+\field{Convergence:}{$-2\log_{10}s_m\ \mathrm{digits/term}$ Default gain: 9.842780 digits per step.}
+\field{Default parameters:}{depth = 16}
+\field{Measured prefixes:}{$N=1,2,4,8$: 10, 19, 40, 80 digits.}
+\field{Identified at:}{\hyperref[src:S17]{S17}, \hyperref[src:S06]{S06}. Half-angle arcsine series; stable rationalized recurrence; index shifted so m=0 is pi/4}
+\field{Parallelism:}{Sequential radical setup; series blocks can be summed independently.}
+\field{Relationship:}{Half-angle family related to ARC-010; a sine coefficient and arcsine series replace tangent and arctangent.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CLS-001 | Madhava--Gregory--Leibniz}\label{PI-CLS-001}
+\formula{\pi=4\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}}
+\field{Step:}{N summands}
+\field{Convergence:}{$|e_N|=\Theta(N^{-1})$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 0, 0 digits.}
+\field{Identified at:}{\hyperref[src:S06]{S06}, \hyperref[src:S08]{S08}. DLMF 4.24.3 at z=1}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CLS-002 | Nilakantha alternating series}\label{PI-CLS-002}
+\formula{\pi=3+4\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{(2n)(2n+1)(2n+2)}}
+\field{Step:}{N corrections after 3}
+\field{Convergence:}{$|e_N|=\Theta(N^{-3})$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 1, 1, 1, 3 digits.}
+\field{Identified at:}{\hyperref[src:S08]{S08}. Equation 2}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CLS-003 | Basel square-root series}\label{PI-CLS-003}
+\formula{\pi=\sqrt{6\sum_{n=1}^{\infty}\frac{1}{n^2}}}
+\field{Step:}{N summands}
+\field{Convergence:}{$|e_N|=\Theta(N^{-1})$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 0, 0 digits.}
+\field{Identified at:}{\hyperref[src:S07]{S07}. 25.6.1}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CLS-004 | Alternating zeta square-root series}\label{PI-CLS-004}
+\formula{\pi=\sqrt{12\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}}}
+\field{Step:}{N summands}
+\field{Convergence:}{$|e_N|=\Theta(N^{-2})$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 0, 1 digits.}
+\field{Identified at:}{\hyperref[src:S07]{S07}. 25.6.1; separate even and odd summands}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{Alternating rearrangement derived from the Basel identity.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CLS-005 | Wallis product}\label{PI-CLS-005}
+\formula{\pi=2\prod_{n=1}^{\infty}\frac{4n^2}{4n^2-1}}
+\field{Step:}{N product factors}
+\field{Convergence:}{$|e_N|=\Theta(N^{-1})$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 0, 0 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}. Formula 10}
+\field{Parallelism:}{Product tree can be split across workers.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CLS-006 | Viete radical product}\label{PI-CLS-006}
+\formula{\pi=\frac{2}{\prod_{j=1}^{\infty}(r_j/2)},\qquad r_0=0,\quad r_{j+1}=\sqrt{2+r_j}}
+\field{Step:}{N radicals and factors}
+\field{Convergence:}{$|e_N|=\Theta(4^{-N})$ Default gain: 0.602060 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 1, 4 digits.}
+\field{Identified at:}{\hyperref[src:S06]{S06}. Repeated cosine half-angle and sin(x)/x limit; elementary derivation}
+\field{Parallelism:}{Radical chain is sequential; product can be reduced in parallel.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CLS-007 | Brouncker continued fraction}\label{PI-CLS-007}
+\formula{\pi=\frac{4}{1+\cfrac{1^2}{2+\cfrac{3^2}{2+\cfrac{5^2}{2+\cdots}}}}}
+\field{Step:}{N odd-square numerators}
+\field{Convergence:}{$|e_N|=\Theta(N^{-1})$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 0, 0 digits.}
+\field{Identified at:}{\hyperref[src:S23]{S23}. Classical Brouncker fraction; finite continuants evaluated explicitly}
+\field{Parallelism:}{Sequential backward evaluation; matrix-product tree is an alternative.}
+\field{Relationship:}{These finite continued-fraction approximants equal Leibniz sums with N+1 terms. Different notation and execution, same approximants.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CMP-001 | Nested binomial--arctangent, fixed depth}\label{PI-CMP-001}
+\formula{\begin{gathered}a_0=1,\ a_{j+1}=\frac{a_j}{1+\sqrt{1+a_j^2}},\quad b=a_{m-1},\\h_N(b)=\sum_{k=1}^N\frac{(-1)^{k-1}(2k)!b^{2k-1}}{4^k(k!)^2(2k-1)},\\\pi=\lim_{N\to\infty}2^{m+2}\sum_{n=0}^{N-1}\frac{(-1)^n h_N(b)^{2n+1}}{2n+1}.\end{gathered}}
+\field{Step:}{N terms in BOTH sums, after m-1 radical steps}
+\field{Convergence:}{$-2\log_{10}b\ \mathrm{digits/step}$ Default gain: 999.027346 digits per step.}
+\field{Default parameters:}{depth = 1660}
+\field{Measured prefixes:}{$N=1,2,4,8$: 998, 1,996, 3,995, 7,993 digits.}
+\field{Identified at:}{\hyperref[src:S18]{S18}, \hyperref[src:S10]{S10}. Earlier conversation, fixed m=1660}
+\field{Parallelism:}{Sequential radical preprocessing; both polynomial evaluations can be split, but precision and setup cost dominate.}
+\field{Evidence:}{derived combination; proof in report, novelty unestablished}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-CMP-002 | Nested binomial--arctangent, growing depth}\label{PI-CMP-002}
+\formula{\begin{gathered}f(x)=\frac{x}{1+\sqrt{1+x^2}},\quad L_N=N+c,\quad c=1658\ \text{by default},\\\pi=\lim_{N\to\infty}2^{N+c+3}\sum_{n=0}^{N-1}\frac{(-1)^n}{2n+1}\left[\sum_{k=1}^{N}\frac{(-1)^{k-1}(2k)!\bigl(f^{\circ L_N}(1)\bigr)^{2k-1}}{4^k(k!)^2(2k-1)}\right]^{2n+1}.\end{gathered}}
+\field{Step:}{N terms in each sum AND N+c radical steps; c is the offset parameter}
+\field{Convergence:}{$d_N\geq (\log_{10}4)N(N+c)-O(1)$}
+\field{Default parameters:}{offset = 1658}
+\field{Measured prefixes:}{$N=1,2,4,8$: 998, 1,999, 4,003, 8,026 digits.}
+\field{Identified at:}{\hyperref[src:S18]{S18}, \hyperref[src:S10]{S10}, \hyperref[src:S17]{S17}. Earlier conversation, diagonal truncation}
+\field{Parallelism:}{Radical chain is sequential; separately computing several N values can be parallelized.}
+\field{Relationship:}{Variable-depth schedule of the nested family. Quadratic growth of digits in N is not quadratic iteration order.}
+\field{Evidence:}{derived combination; proof in report, novelty unestablished}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-DIG-001 | Bailey--Borwein--Plouffe}\label{PI-DIG-001}
+\formula{\pi=\sum_{n=0}^{\infty}\frac{1}{16^n}\left(\frac{4}{8n+1}-\frac{2}{8n+4}-\frac{1}{8n+5}-\frac{1}{8n+6}\right)}
+\field{Step:}{N complete four-fraction blocks}
+\field{Convergence:}{$\log_{10}16\ \mathrm{digits/step}$ Default gain: 1.204120 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 1, 3, 6, 11 digits.}
+\field{Identified at:}{\hyperref[src:S04]{S04}. Equation 1}
+\field{Parallelism:}{Blocks and hexadecimal digit requests can be independent. Decimal prefix summation and remote hex extraction are separate modes.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-DIG-002 | Bellard binary-digit series}\label{PI-DIG-002}
+\formula{\begin{aligned}\pi=\frac{1}{64}\sum_{n=0}^{\infty}\frac{(-1)^n}{1024^n}\Bigl(&-\frac{32}{4n+1}-\frac{1}{4n+3}+\frac{256}{10n+1}\\&-\frac{64}{10n+3}-\frac{4}{10n+5}-\frac{4}{10n+7}+\frac{1}{10n+9}\Bigr).\end{aligned}}
+\field{Step:}{N complete seven-fraction blocks}
+\field{Convergence:}{$\log_{10}1024\ \mathrm{digits/step}$ Default gain: 3.010300 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 3, 6, 13, 25 digits.}
+\field{Identified at:}{\hyperref[src:S05]{S05}. Equation 1}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-DIG-003 | Alternating base-four BBP-type series}\label{PI-DIG-003}
+\formula{\pi=\sum_{n=0}^{\infty}\frac{(-1)^n}{4^n}\left(\frac{2}{4n+1}+\frac{2}{4n+2}+\frac{1}{4n+3}\right)}
+\field{Step:}{N complete three-fraction blocks}
+\field{Convergence:}{$\log_{10}4\ \mathrm{digits/step}$ Default gain: 0.602060 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 2, 5 digits.}
+\field{Identified at:}{\hyperref[src:S05]{S05}. Equation 5}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-001 | Ramanujan 1914 equation 28}\label{PI-HYP-001}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\quad (A,B)=(1,6),\\z=\frac{1}{4},\quad K=4.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 0.602060 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 2, 3 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 28; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-002 | Ramanujan 1914 equation 29}\label{PI-HYP-002}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\quad (A,B)=(5,42),\\z=\frac{1}{64},\quad K=16.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 1.806180 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 2, 6, 14 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 29; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-003 | Ramanujan 1914 equation 30}\label{PI-HYP-003}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\quad (A,B)=(-1 + 5 \sqrt{5},30 + 42 \sqrt{5}),\\z=\frac{\left(- \frac{1}{2} + \frac{\sqrt{5}}{2}\right)^{8}}{64},\quad K=32.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 3.478081 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 2, 5, 12, 27 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 30; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-004 | Ramanujan 1914 equation 31}\label{PI-HYP-004}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{3},\frac{2}{3}),\quad (A,B)=(2,15),\\z=\frac{2}{27},\quad K=\frac{27}{4}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 1.130334 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 3, 8 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 31; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-005 | Ramanujan 1914 equation 32}\label{PI-HYP-005}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{3},\frac{2}{3}),\quad (A,B)=(4,33),\\z=\frac{4}{125},\quad K=\frac{15 \sqrt{3}}{2}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 1.494850 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 2, 5, 10 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 32; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-006 | Ramanujan 1914 equation 33}\label{PI-HYP-006}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{6},\frac{5}{6}),\quad (A,B)=(1,11),\\z=\frac{4}{125},\quad K=\frac{5 \sqrt{15}}{6}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 1.494850 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 2, 5, 10 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 33; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-007 | Ramanujan 1914 equation 34}\label{PI-HYP-007}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{6},\frac{5}{6}),\quad (A,B)=(8,133),\\z=\frac{64}{614125},\quad K=\frac{85 \sqrt{255}}{54}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 3.982077 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 3, 7, 15, 31 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 34; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-008 | Ramanujan 1914 equation 35}\label{PI-HYP-008}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(3,20),\\z=- \frac{1}{4},\quad K=8.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 0.602060 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 2, 3 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 35; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-009 | Ramanujan 1914 equation 36}\label{PI-HYP-009}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(3,28),\\z=- \frac{1}{48},\quad K=\frac{16 \sqrt{3}}{3}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 1.681241 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 2, 6, 12 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 36; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-010 | Ramanujan 1914 equation 37}\label{PI-HYP-010}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(23,260),\\z=- \frac{1}{324},\quad K=72.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 2.510545 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 1, 3, 9, 19 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 37; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-011 | Ramanujan 1914 equation 38}\label{PI-HYP-011}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(41,644),\\z=- \frac{1}{25920},\quad K=\frac{288 \sqrt{5}}{5}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 4.413635 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 3, 8, 16, 34 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 38; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-012 | Ramanujan 1914 equation 39}\label{PI-HYP-012}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(1123,21460),\\z=- \frac{1}{777924},\quad K=3528.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 5.890937 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 4, 10, 22, 46 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 39; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-013 | Ramanujan 1914 equation 40}\label{PI-HYP-013}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(1,8),\\z=\frac{1}{9},\quad K=2 \sqrt{3}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 0.954243 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 1, 3, 7 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 40; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-014 | Ramanujan 1914 equation 41}\label{PI-HYP-014}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(1,10),\\z=\frac{1}{81},\quad K=\frac{9 \sqrt{2}}{4}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 1.908485 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 1, 3, 7, 15 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 41; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-015 | Ramanujan 1914 equation 42}\label{PI-HYP-015}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(3,40),\\z=\frac{1}{2401},\quad K=\frac{49 \sqrt{3}}{9}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 3.380392 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 2, 5, 12, 26 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 42; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-016 | Ramanujan 1914 equation 43}\label{PI-HYP-016}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(19,280),\\z=\frac{1}{9801},\quad K=18 \sqrt{11}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 3.991270 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 2, 7, 15, 31 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 43; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-017 | Ramanujan 1914 equation 44 (1103 series)}\label{PI-HYP-017}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(1103,26390),\\z=\frac{1}{96059601},\quad K=\frac{9801 \sqrt{2}}{4}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$-\log_{10}|z|\ \mathrm{digits/term}$ Default gain: 7.982541 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 6, 15, 31, 63 digits.}
+\field{Identified at:}{\hyperref[src:S01]{S01}. Equation 44; normalized Pochhammer form}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{One of seventeen explicit members in Ramanujan’s 1914 paper. Normalization is not counted as another formula.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-018 | Chudnovsky}\label{PI-HYP-018}
+\formula{\frac{1}{\pi}=12\sum_{n=0}^{\infty}\frac{(-1)^n(6n)!(13591409+545140134n)}{(3n)!(n!)^3\,640320^{3n+3/2}}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$\log_{10}(640320^3/1728)\approx14.18164746$ Default gain: 14.181647 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 13, 27, 55, 112 digits.}
+\field{Identified at:}{\hyperref[src:S03]{S03}. Section 2.1}
+\field{Parallelism:}{Implemented serial recurrence, integer binary splitting, and process-parallel binary splitting. Same formula ID for all three backends.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-019 | Borwein class-number-two (sqrt 61)}\label{PI-HYP-019}
+\formula{\begin{gathered}\frac{1}{\pi}=12\sum_{n=0}^{\infty}\frac{(-1)^n(6n)!(A+Bn)}{(3n)!(n!)^3C^{n+1/2}},\\A=1657145277365+212175710912\sqrt{61},\\B=107578229802750+13773980892672\sqrt{61},\\C=\bigl(5280(236674+30303\sqrt{61})\bigr)^3.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$\log_{10}(C/1728)\approx24.95589966$ Default gain: 24.955900 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 23, 48, 98, 197 digits.}
+\field{Identified at:}{\hyperref[src:S11]{S11}, \hyperref[src:S24]{S24}. Class number two, discriminant -427}
+\field{Parallelism:}{Blocks can be split; exact arithmetic lies in a quadratic field, unlike integer-only Chudnovsky splitting.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-HYP-020 | Guillera inverse-square series}\label{PI-HYP-020}
+\formula{\frac{128}{\pi^2}=\sum_{n=0}^{\infty}\frac{(-1)^n\binom{2n}{n}^{5}(820n^2+180n+13)}{2^{20n}}}
+\field{Step:}{N summands, then positive square root of the reciprocal}
+\field{Convergence:}{$\log_{10}1024\ \mathrm{digits/term}$ Default gain: 3.010300 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 1, 5, 10, 23 digits.}
+\field{Identified at:}{\hyperref[src:S22]{S22}. Section 3, last k=0 identity}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{A series for 1/pi squared; the positive square root recovers pi.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-IMG-001 | Kira Kira image, row 1}\label{PI-IMG-001}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=2 \sqrt{1 + 2 \sqrt{2}},\quad A=-3 + 3 \sqrt{2},\\B=-8 + 16 \sqrt{2},\\D=256 \left(1 + \sqrt{2}\right)^{4} \left(1 + 2 \sqrt{2}\right)^{2}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$\log_{10}(D/256)\ \mathrm{digits/term}$ Default gain: 2.697144 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 2, 3, 9, 20 digits.}
+\field{Identified at:}{\hyperref[src:S13]{S13}, \hyperref[src:S24]{S24}. Attached image, top-to-bottom row 1; Campbell--Cooper--Ye Table 7, printed p.45, level 2, N=7}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{Equivalent to level-2 table entry N=7; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.}
+\field{Evidence:}{exact algebraic match to a tabulated literature identity; 500-digit numerical check}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-IMG-002 | Kira Kira image, row 2}\label{PI-IMG-002}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=98 \sqrt{3},\quad A=71 - 12 \sqrt{2},\\B=120 \sqrt{2} + 760,\\D=2304 \left(5 + 4 \sqrt{2}\right)^{4}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$\log_{10}(D/256)\ \mathrm{digits/term}$ Default gain: 5.064759 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 3, 9, 19, 39 digits.}
+\field{Identified at:}{\hyperref[src:S13]{S13}, \hyperref[src:S24]{S24}. Attached image, top-to-bottom row 2; Campbell--Cooper--Ye Table 7, printed p.45, level 2, N=15}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{Equivalent to level-2 table entry N=15; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.}
+\field{Evidence:}{exact algebraic match to a tabulated literature identity; 500-digit numerical check}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-IMG-003 | Kira Kira image, row 3}\label{PI-IMG-003}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=18 \sqrt{3 + 4 \sqrt{2}},\quad A=31 - 10 \sqrt{2},\\B=56 \sqrt{2} + 280,\\D=20736 \left(1 + \sqrt{2}\right)^{8} \left(3 + 4 \sqrt{2}\right)^{2}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$\log_{10}(D/256)\ \mathrm{digits/term}$ Default gain: 6.845411 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 5, 12, 26, 53 digits.}
+\field{Identified at:}{\hyperref[src:S13]{S13}, \hyperref[src:S24]{S24}. Attached image, top-to-bottom row 3; Campbell--Cooper--Ye Table 7, printed p.45, level 2, N=23}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{Equivalent to level-2 table entry N=23; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.}
+\field{Evidence:}{exact algebraic match to a tabulated literature identity; 500-digit numerical check}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-IMG-004 | Kira Kira image, row 4}\label{PI-IMG-004}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=162 \sqrt{7},\quad A=- 25 \sqrt{5} + 136 \sqrt{2},\\B=440 \sqrt{5} + 1840 \sqrt{2},\\D=1016064 \left(5 \sqrt{5} + 8 \sqrt{2}\right)^{4}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$\log_{10}(D/256)\ \mathrm{digits/term}$ Default gain: 9.006952 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 7, 16, 35, 71 digits.}
+\field{Identified at:}{\hyperref[src:S13]{S13}, \hyperref[src:S24]{S24}. Attached image, top-to-bottom row 4; Campbell--Cooper--Ye Table 7, printed p.45, level 2, N=35}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{Equivalent to level-2 table entry N=35; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.}
+\field{Evidence:}{exact algebraic match to a tabulated literature identity; 500-digit numerical check}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-IMG-005 | Kira Kira image, row 5}\label{PI-IMG-005}
+\formula{\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=882 \sqrt{1 + 6 \sqrt{2}},\quad A=106983 - 75037 \sqrt{2},\\B=445320 - 292000 \sqrt{2},\\D=20736 \left(1 + \sqrt{2}\right)^{20} \left(1 + 2 \sqrt{2}\right)^{4} \left(1 + 6 \sqrt{2}\right)^{2}.\end{gathered}}
+\field{Step:}{N summands before reciprocal}
+\field{Convergence:}{$\log_{10}(D/256)\ \mathrm{digits/term}$ Default gain: 13.850181 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 12, 26, 53, 109 digits.}
+\field{Identified at:}{\hyperref[src:S13]{S13}, \hyperref[src:S24]{S24}. Attached image, top-to-bottom row 5; Campbell--Cooper--Ye Table 7, printed p.45, level 2, N=71}
+\field{Parallelism:}{Independent blocks can be summed in parallel; recurrence dependencies remain inside each block.}
+\field{Relationship:}{Equivalent to level-2 table entry N=71; Denominator, coefficient ratio and positive normalization matched symbolically. The image is the identification source, not evidence of historical novelty.}
+\field{Evidence:}{exact algebraic match to a tabulated literature identity; 500-digit numerical check}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-INT-001 | Arctangent integral, Simpson evaluation}\label{PI-INT-001}
+\formula{\pi=4\int_0^1\frac{dx}{1+x^2}}
+\field{Step:}{N Simpson panels (2N subintervals)}
+\field{Convergence:}{$|e_N|=O(N^{-4})\ \text{(bound, not necessarily sharp)}$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 1, 4, 6, 8 digits.}
+\field{Identified at:}{\hyperref[src:S06]{S06}. Fundamental theorem of calculus}
+\field{Parallelism:}{Quadrature samples are independent; parallel reduction is straightforward.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-INT-002 | Quarter-circle area, midpoint evaluation}\label{PI-INT-002}
+\formula{\pi=4\int_0^1\sqrt{1-x^2}\,dx}
+\field{Step:}{N midpoint subintervals}
+\field{Convergence:}{$|e_N|=\Theta(N^{-3/2})$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 1, 1 digits.}
+\field{Identified at:}{\hyperref[src:S06]{S06}. Circle area; direct substitution x=sin(t)}
+\field{Parallelism:}{Quadrature samples are independent.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-INT-003 | Gaussian integral, transformed midpoint evaluation}\label{PI-INT-003}
+\formula{\pi=4\left[\int_0^1\frac{\exp\!\left(-\left(\frac{t}{1-t}\right)^2\right)}{(1-t)^2}\,dt\right]^2}
+\field{Step:}{N midpoint subintervals}
+\field{Convergence:}{$|e_N|=O(N^{-2})$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 0, 0, 2 digits.}
+\field{Identified at:}{\hyperref[src:S20]{S20}. Gaussian integral with x=t/(1-t)}
+\field{Parallelism:}{Quadrature samples are independent; transcendental function costs are included.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ITR-001 | Archimedes polygon iteration}\label{PI-ITR-001}
+\formula{\begin{gathered}u_0=2\sqrt3,\quad l_0=3,\quad u_{k+1}=\frac{2u_kl_k}{u_k+l_k},\quad l_{k+1}=\sqrt{u_{k+1}l_k},\\\pi=\lim_{N\to\infty}\frac{u_N+l_N}{2},\qquad l_N<\pi<u_N.\end{gathered}}
+\field{Step:}{N polygon doublings}
+\field{Convergence:}{$|e_N|=\Theta(4^{-N})$ Default gain: 0.602060 digits per step.}
+\field{Measured prefixes:}{$N=1,2,4,8$: 1, 2, 3, 5 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}. Algorithm 68; midpoint chosen as reported approximation}
+\field{Parallelism:}{Iterations depend on preceding values.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ITR-002 | Gauss--Legendre / Brent--Salamin}\label{PI-ITR-002}
+\formula{\begin{gathered}a_0=1,\ b_0=1/\sqrt2,\ t_0=1/4,\ p_0=1,\\a_{k+1}=(a_k+b_k)/2,\quad b_{k+1}=\sqrt{a_kb_k},\\t_{k+1}=t_k-p_k(a_k-a_{k+1})^2,\quad p_{k+1}=2p_k,\\\pi=\lim_{N\to\infty}\frac{(a_N+b_N)^2}{4t_N}.\end{gathered}}
+\field{Step:}{N AGM updates}
+\field{Convergence:}{$d_{N+1}\sim 2d_N$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 2, 7, 40, 693 digits.}
+\field{Identified at:}{\hyperref[src:S09]{S09}. Gauss--Legendre quadratic algorithm}
+\field{Parallelism:}{Iteration chain is sequential; high precision multiplications and roots can use a parallel arithmetic library.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ITR-003 | Borwein cubic}\label{PI-ITR-003}
+\formula{\begin{gathered}a_0=1/3,\quad s_0=(\sqrt3-1)/2,\\r_{k+1}=\frac{3}{1+2(1-s_k^3)^{1/3}},\quad s_{k+1}=(r_{k+1}-1)/2,\\a_{k+1}=r_{k+1}^2a_k-3^k(r_{k+1}^2-1),\quad\pi=\lim_{N\to\infty}a_N^{-1}.\end{gathered}}
+\field{Step:}{N cubic updates}
+\field{Convergence:}{$d_{N+1}\sim 3d_N$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 5, 21, 216, 17,896 digits.}
+\field{Identified at:}{\hyperref[src:S02]{S02}. Algorithm 70}
+\field{Parallelism:}{Sequential updates; arithmetic-level parallelism is possible.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-ITR-004 | Borwein quartic}\label{PI-ITR-004}
+\formula{\begin{gathered}a_0=6-4\sqrt2,\quad y_0=\sqrt2-1,\\y_{k+1}=\frac{1-(1-y_k^4)^{1/4}}{1+(1-y_k^4)^{1/4}},\\a_{k+1}=a_k(1+y_{k+1})^4-2^{2k+3}y_{k+1}(1+y_{k+1}+y_{k+1}^2),\\\pi=\lim_{N\to\infty}a_N^{-1}.\end{gathered}}
+\field{Step:}{N quartic updates}
+\field{Convergence:}{$d_{N+1}\sim4d_N$}
+\field{Measured prefixes:}{$N=1,2,4,8$: 7, 40, 693, 19,985+ digits.}
+\field{Identified at:}{\hyperref[src:S09]{S09}, \hyperref[src:S02]{S02}. Algorithm 71; equivalence proved by Brent}
+\field{Parallelism:}{Sequential updates; arithmetic-level parallelism is possible.}
+\field{Relationship:}{One quartic update is equivalent to two Gauss--Legendre updates in exact arithmetic.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\needspace{18\baselineskip}\subsection*{PI-PAR-001 | Saha--Sinha parametric expansion}\label{PI-PAR-001}
+\formula{\begin{gathered}\pi=4+\sum_{n=1}^{\infty}\frac{1}{n!}\left(\frac{1}{n+\lambda}-\frac{4}{2n+1}\right)\left(\frac{(2n+1)^2}{4(n+\lambda)}-n\right)_{n-1},\\\lambda>0,\qquad (a)_j=\prod_{r=0}^{j-1}(a+r).\end{gathered}}
+\field{Step:}{N corrections after 4}
+\field{Convergence:}{$\text{Parameter-dependent; measured rather than assigned a universal slope}$}
+\field{Default parameters:}{lambda = 3}
+\field{Measured prefixes:}{$N=1,2,4,8$: 0, 3, 2, 3 digits.}
+\field{Identified at:}{\hyperref[src:S14]{S14}, \hyperref[src:S15]{S15}. Supplement section IV; corrected transcription of earlier image}
+\field{Parallelism:}{Summands are independent, but naive rising products require quadratic total work.}
+\field{Evidence:}{published identity; numerical implementation checked}
+\vspace{6pt}\hrule\vspace{6pt}
+\clearpage\section{Source register}\label{sources}\setlength{\parskip}{4pt}
+Sources are linked from each catalogue record. Locators identify the actual formula or derivation used. Supplemental sources and research leads are retained explicitly; their presence does not add executable entries. Accessed during this research edition on 4 December 2026.
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S01}\textbf{S01}
+
+Ramanujan, Modular equations and approximations to pi (1914). Original paper, re-typeset transcription; equations 28--44.
+
+\url{https://ramanujan.sirinudi.org/Volumes/published/ram06.html}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S02}\textbf{S02}
+
+Bailey, A catalogue of mathematical formulas involving pi (2021/2022). Author manuscript; discovery index and algorithm definitions.
+
+\url{https://www.davidhbailey.com/dhbpapers/pi-formulas.pdf}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S03}\textbf{S03}
+
+Bellard, Computation of 2700 billion decimal digits of Pi (2010). Sections 2--3: Chudnovsky, binary splitting, parallel execution and verification.
+
+\url{https://bellard.org/pi/pi2700e9/pipcrecord.pdf}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S04}\textbf{S04}
+
+Bailey, The BBP Algorithm for Pi (2006). Formula 1 and digit extraction.
+
+\url{https://www.davidhbailey.com/dhbpapers/bbp-alg.pdf}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S05}\textbf{S05}
+
+Bellard, A new formula to compute the nth binary digit of pi (1997). Equations 1 and 5.
+
+\url{https://bellard.org/pi/pi_bin/pi_bin.html}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S06}\textbf{S06}
+
+NIST DLMF, Inverse trigonometric functions. Equations 4.24.1 and 4.24.3, plus angle addition.
+
+\url{https://dlmf.nist.gov/4.24}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S07}\textbf{S07}
+
+NIST DLMF, Zeta function at integer arguments. Equation 25.6.1.
+
+\url{https://dlmf.nist.gov/25.6}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S08}\textbf{S08}
+
+Brink, Nilakantha’s accelerated series for pi (2015). Equations 1--4, including the accelerated factorial series.
+
+\url{https://www.impan.pl/shop/publication/transaction/download/product/91166}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S09}\textbf{S09}
+
+Brent, The Borwein brothers, Pi and the AGM (2018, revised 2021). Error bounds and equivalence of one quartic step and two AGM steps.
+
+\url{https://arxiv.org/abs/1802.07558}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S10}\textbf{S10}
+
+Brent, Fast algorithms for high-precision computation of elementary functions. Argument reduction and arctangent power series.
+
+\url{https://maths-people.anu.edu.au/~brent/pd/RNC7-Brent.pdf}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S11}\textbf{S11}
+
+Borwein project, Ramanujan type series. Class-number-two context; explicit constants cross-checked in S24.
+
+\url{https://www.cecm.sfu.ca/organics/papers/borwein/paper/html/local/omlink9/html/node1.html}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S12}\textbf{S12}
+
+Bailey and Borwein authors, expanded Ramanujan paper. Supplemental archival scan; the executable constants were checked against S24.
+
+\url{https://www.cecm.sfu.ca/~pborwein/PAPERS/P40_ORGANICS.pdf}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S13}\textbf{S13}
+
+Kira Kira, I Discovered a New Pi Formula. User-supplied image credited to @kirakira91625; five displayed identities. Exact literature correspondence is established through S24; historical priority is not determined.
+
+\url{https://www.youtube.com/watch?v=_epnm_xn3kc}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S14}\textbf{S14}
+
+Saha and Sinha, Field theory expansions of string theory amplitudes (2024). Supplement, section IV; parametric pi representation.
+
+\url{https://arxiv.org/html/2401.05733v4}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S15}\textbf{S15}
+
+Rosengren, String theory amplitudes and partial fractions (2025). Mathematical treatment of the parametric identities.
+
+\url{https://link.springer.com/article/10.1007/s11139-025-01080-z}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S16}\textbf{S16}
+
+Abrarov and Quine, A formula for pi involving nested radicals (2016/2018). Related half-angle and nested-radical constructions.
+
+\url{https://arxiv.org/abs/1610.07713}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S17}\textbf{S17}
+
+Cho et al., Chebyshev polynomials boost the pi-series convergence (2025). Related variable-depth constructions; not a priority claim for our particular nesting.
+
+\url{https://link.springer.com/article/10.1007/s40042-025-01356-z}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S18}\textbf{S18}
+
+This conversation, combined Euler--Machin and nested half-angle constructions. Derived from standard identities. The nested entries make the visible half-angle/nesting description precise; the earlier assistant display was not supplied. Historical novelty is not established.
+
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S19}\textbf{S19}
+
+NIST DLMF, Continued fractions. Inverse tangent continued fraction; standard elementary identities.
+
+\url{https://dlmf.nist.gov/4.25}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S20}\textbf{S20}
+
+NIST DLMF, Integral representations of the error function. Gaussian integral context. Integral identities in the catalogue are also derived directly.
+
+\url{https://dlmf.nist.gov/7.7}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S21}\textbf{S21}
+
+Hemmecke, Paule and Radu, Computer-assisted construction of Ramanujan--Sato series (2026). Research frontier and algebraic construction, not an additional counted runnable formula.
+
+\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12946297/}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S22}\textbf{S22}
+
+Guillera, Some binomial series obtained by the WZ-method (2002; arXiv 2005). Section 3, final k=0 identities for 1/pi squared.
+
+\url{https://arxiv.org/pdf/math/0503345}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S23}\textbf{S23}
+
+Khrushchev, A recovery of Brouncker’s proof (2006). Brouncker continued fraction and its relation to Euler’s transformation.
+
+\url{https://ddd.uab.cat/record/5124?ln=en}
+\needspace{4\baselineskip}\par\vspace{6pt}\phantomsection\label{src:S24}\textbf{S24}
+
+Campbell, Cooper and Ye, Quadratic irrational analogues of Ramanujan’s series for 1/pi (2026). Table 7, printed page 45: level 2, N=7,15,23,35,71. Abstract verifies the Borwein sqrt(61) constants. Exact algebraic checks are supplied.
+
+\url{https://arxiv.org/pdf/2602.09352}
+\end{document}

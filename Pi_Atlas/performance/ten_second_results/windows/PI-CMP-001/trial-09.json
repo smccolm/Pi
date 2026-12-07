@@ -1,0 +1,49 @@
+{
+  "id": "PI-CMP-001",
+  "backend": "native",
+  "implementation": "stable MPFR radical chain plus native finite sums",
+  "workers": 1,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 77509355459200,
+  "deadline_qpc_ns": 77519355459200,
+  "pid": 12688,
+  "kill_requested_ns": 10000000000,
+  "joined_ns": 10005648700,
+  "observed_exit_code": -15,
+  "cpu_seconds": 9.9375,
+  "average_cpu_cores": 0.99375,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 1712400,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 46
+    },
+    {
+      "received_ns": 1388454000,
+      "steps": 44,
+      "working_dps": 43885,
+      "work": 43845,
+      "bytes": 18236
+    }
+  ],
+  "status": "published",
+  "steps": 44,
+  "working_dps": 43885,
+  "work": 43845,
+  "last_report_ns": 1388454000,
+  "matching_digits": 43914,
+  "verification_places": 44032,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 1,
+  "pi_mismatch_digit": 9,
+  "certificate_sha256": "0bde0490b1708bd6383ae10cb72933acf995cc6b7fb780eb838f1229d9d10aed",
+  "certificate_bytes": 18244,
+  "verification_seconds": 0.0001564999984111637,
+  "started_utc": "2026-12-05T18:00:36.046046+00:00",
+  "finished_utc": "2026-12-05T18:00:46.430611+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "certificate_sha256": "1e24eb5ac7eb20987a1b5b2d6c1a0b4797f80c43e12537ff4945625f0e4a3dfd",
+  "terms": 1880000,
+  "matching_digits": 289281658,
+  "integer_part_matches": true,
+  "verification_places": 289281754,
+  "first_mismatch_place": 289281659,
+  "candidate_mismatch_digit": 9,
+  "pi_mismatch_digit": 7,
+  "finite_tail_relative_error_upper": 2.678064322906936e-154
+}

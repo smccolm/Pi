@@ -1,0 +1,47 @@
+{
+  "id": "Campbell",
+  "backend": "native",
+  "implementation": "y-cruncher Zen 4 finite expression",
+  "workers": 32,
+  "strategy": "fresh-targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 130287734779000,
+  "deadline_qpc_ns": 130297734779000,
+  "pid": 36424,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10008155900,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 629716700,
+      "steps": 312,
+      "working_dps": 48029,
+      "work": 39887,
+      "bytes": 19944,
+      "formula_file_sha256": "d70fc729e0f5b84eed08240ac557e2207a573d2d130ba2620058489cdb9a2826"
+    },
+    {
+      "received_ns": 9883441200,
+      "steps": 5000,
+      "working_dps": 769391,
+      "work": 638965,
+      "bytes": 319483,
+      "formula_file_sha256": "196f644b8a0423bb28bf369c7a6430390930c0b0316b7d174d128959ba31cf66"
+    }
+  ],
+  "status": "published",
+  "steps": 5000,
+  "working_dps": 769391,
+  "work": 638965,
+  "last_report_ns": 9883441200,
+  "certificate_sha256": "352a88cf5f18c69355d8160f183ef82279ea51f556aad9c2b833a3e23f25daa2",
+  "trial": 9,
+  "started_utc": "2026-12-06T08:40:13.005982+00:00",
+  "matching_digits": 769365,
+  "verification_places": 786432,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 2,
+  "pi_mismatch_digit": 0
+}

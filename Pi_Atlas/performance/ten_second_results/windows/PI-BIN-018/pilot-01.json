@@ -1,0 +1,75 @@
+{
+  "plan": {
+    "backend": "native",
+    "workers": 16,
+    "target": 5580697,
+    "elasticity": 0.76,
+    "first": 0.1,
+    "kernel": "catalogue",
+    "implementation": "FLINT integer-polynomial binary splitting"
+  },
+  "mode": "batch",
+  "run": {
+    "id": "PI-BIN-018",
+    "backend": "native",
+    "implementation": "FLINT integer-polynomial binary splitting",
+    "workers": 16,
+    "strategy": "batch",
+    "budget_ns": 10000000000,
+    "window_start_qpc_ns": 75328976614900,
+    "deadline_qpc_ns": 75338976614900,
+    "pid": 38436,
+    "kill_requested_ns": 10000133900,
+    "joined_ns": 10017146800,
+    "observed_exit_code": -15,
+    "cpu_seconds": 90.4375,
+    "average_cpu_cores": 9.04375,
+    "rejected_late_messages": 0,
+    "checkpoint_count": 4,
+    "checkpoints": [
+      {
+        "received_ns": 1077400,
+        "steps": 2,
+        "working_dps": 80,
+        "work": 2,
+        "bytes": 1
+      },
+      {
+        "received_ns": 534387100,
+        "steps": 1853902,
+        "working_dps": 558099,
+        "work": 558069,
+        "bytes": 231759
+      },
+      {
+        "received_ns": 4074875300,
+        "steps": 16056918,
+        "working_dps": 4833633,
+        "work": 4833603,
+        "bytes": 2007136
+      },
+      {
+        "received_ns": 8229219900,
+        "steps": 18304880,
+        "working_dps": 5510337,
+        "work": 5510307,
+        "bytes": 2288131
+      }
+    ],
+    "status": "published",
+    "steps": 18304880,
+    "working_dps": 5510337,
+    "work": 5510307,
+    "last_report_ns": 8229219900,
+    "matching_digits": 5510313,
+    "verification_places": 5570560,
+    "integer_part_matches": true,
+    "candidate_mismatch_digit": 1,
+    "pi_mismatch_digit": 4,
+    "certificate_sha256": "593d08ac88e6f24f666fc0be290b35b42fd669710de955f3080ca428edf1bd5f",
+    "certificate_bytes": 2288139,
+    "verification_seconds": 0.6095693999959622,
+    "started_utc": "2026-12-05T17:24:15.663776+00:00",
+    "finished_utc": "2026-12-05T17:24:26.679329+00:00"
+  }
+}

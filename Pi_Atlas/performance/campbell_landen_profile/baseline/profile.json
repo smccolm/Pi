@@ -1,0 +1,69 @@
+{
+  "profile": "baseline",
+  "hex_places": 240243357,
+  "working_dps": 289281706,
+  "stages_seconds": {
+    "formula_generation": 0.006743100006133318,
+    "launch_and_allocation": 1.2920270999893546,
+    "algebraic_seed": 3.417818799993256,
+    "quartic_recurrence": 10.491160900011891,
+    "terminal_and_final": 2.152227100013988,
+    "write_hex": 0.26001989998621866,
+    "convert_decimal": 0.37583509998512454,
+    "decimal_write_and_exit": 0.9231545000220649
+  },
+  "time_to_hex_seconds": 17.619996900000842,
+  "time_to_exit_seconds": 18.91898650000803,
+  "operations": {
+    "InvSqrt(5)...": {
+      "count": 1,
+      "seconds": 0.186
+    },
+    "InvSqrt(13)...": {
+      "count": 1,
+      "seconds": 0.183
+    },
+    "InvSqrt(17)...": {
+      "count": 1,
+      "seconds": 0.188
+    },
+    "Large Multiply...": {
+      "count": 24,
+      "seconds": 2.709000000000001
+    },
+    "Shift...": {
+      "count": 24,
+      "seconds": 0.016
+    },
+    "Small Divide...": {
+      "count": 8,
+      "seconds": 0.11699999999999999
+    },
+    "Radical x^(-1/3)...": {
+      "count": 1,
+      "seconds": 0.419
+    },
+    "Inverting...": {
+      "count": 12,
+      "seconds": 2.477
+    },
+    "Large Square...": {
+      "count": 30,
+      "seconds": 2.1069999999999998
+    },
+    "Large Invsqrt...": {
+      "count": 1,
+      "seconds": 0.354
+    },
+    "Radical x^(-1/4)...": {
+      "count": 9,
+      "seconds": 4.599
+    },
+    "InvSqrt(3315)...": {
+      "count": 1,
+      "seconds": 0.181
+    }
+  },
+  "checkpoint_sha256": "ef34923a82c26a7c0ab0ea4464dc305a42d8b8d231e9ad3f3e0a5132b2b7cde5",
+  "engine_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51"
+}

@@ -1,0 +1,75 @@
+{
+  "plan": {
+    "backend": "native",
+    "workers": 16,
+    "target": 12492755,
+    "elasticity": 0.76,
+    "first": 0.1,
+    "kernel": "catalogue",
+    "implementation": "FLINT integer-polynomial binary splitting"
+  },
+  "mode": "batch",
+  "run": {
+    "id": "PI-HYP-113",
+    "backend": "native",
+    "implementation": "FLINT integer-polynomial binary splitting",
+    "workers": 16,
+    "strategy": "batch",
+    "budget_ns": 10000000000,
+    "window_start_qpc_ns": 93068129902000,
+    "deadline_qpc_ns": 93078129902000,
+    "pid": 21112,
+    "kill_requested_ns": 10000174600,
+    "joined_ns": 10010572700,
+    "observed_exit_code": -15,
+    "cpu_seconds": 72.1875,
+    "average_cpu_cores": 7.21875,
+    "rejected_late_messages": 0,
+    "checkpoint_count": 4,
+    "checkpoints": [
+      {
+        "received_ns": 1028200,
+        "steps": 2,
+        "working_dps": 80,
+        "work": 2,
+        "bytes": 46
+      },
+      {
+        "received_ns": 461073000,
+        "steps": 415007,
+        "working_dps": 1249305,
+        "work": 1249275,
+        "bytes": 518776
+      },
+      {
+        "received_ns": 4784971300,
+        "steps": 4045893,
+        "working_dps": 12179362,
+        "work": 12179332,
+        "bytes": 5057384
+      },
+      {
+        "received_ns": 9383705500,
+        "steps": 4612317,
+        "working_dps": 13884468,
+        "work": 13884438,
+        "bytes": 5765414
+      }
+    ],
+    "status": "published",
+    "steps": 4612317,
+    "working_dps": 13884468,
+    "work": 13884438,
+    "last_report_ns": 9383705500,
+    "matching_digits": 13884459,
+    "verification_places": 13893632,
+    "integer_part_matches": true,
+    "candidate_mismatch_digit": 5,
+    "pi_mismatch_digit": 6,
+    "certificate_sha256": "7cc3ca03183818ac04e6a6d5a81426d90e61cd928f0f53755227a690fa0af10c",
+    "certificate_bytes": 5765422,
+    "verification_seconds": 1.1154024999996182,
+    "started_utc": "2026-12-05T22:19:54.810335+00:00",
+    "finished_utc": "2026-12-05T22:20:06.337180+00:00"
+  }
+}

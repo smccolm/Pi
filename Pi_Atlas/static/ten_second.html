@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ten-second rankings · Pi Atlas</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="one_second.css"><script src="ten_second.js" defer></script></head>
+<body><header><div class="brand"><span class="pi">π</span><strong>PI ATLAS</strong></div><div class="header-meta"><a href="/">Formula laboratory</a></div></header>
+<main><h1>Ten-second rankings</h1><p class="lead" id="host"></p><p id="status" role="status">Loading saved trials…</p>
+<p>Each score counts consecutive correct decimal digits in the last complete value received by 10,000 ms. Rank uses the highest score across ten trials. Digits per second uses the full ten-second window.</p>
+<nav id="downloads" hidden><a href="/ranked-formulas.pdf">Benchmark report</a> · <a href="/report.pdf">Full atlas</a> · <a href="/Pi_Atlas_Ranked_LaTeX.txt">Raw LaTeX by rank</a> · <a href="/ten-second.csv" download>Rankings CSV</a> · <a href="/ten-second-trials.csv" download>Trials CSV</a> · <a href="/ten-second.json" download>Raw records</a></nav>
+<div class="controls"><label>Find a formula<input id="query" type="search"></label><label>Order by<select id="sort"><option value="best_digits">Best score</option><option value="median_digits">Median score</option><option value="measured_steps">Measured steps</option></select></label></div>
+<div class="results-layout"><div class="table-wrap ranking-scroll"><table><thead><tr><th>Formula</th><th>Best</th><th>Median</th><th>Digits/s</th><th>Trials</th></tr></thead><tbody id="ranking"></tbody></table></div>
+<article id="detail-pane" hidden><h2 id="name"></h2><p id="method"></p><h3>Formula steps</h3><p id="steps"></p><p id="inner"></p><h3>Scored trials</h3><div class="table-wrap"><table><thead><tr><th>Trial</th><th>Digits</th><th>Measured steps</th><th>Last ms</th><th>Exact value</th></tr></thead><tbody id="trials"></tbody></table></div><p><a id="source" href="/">Open formula and sources</a></p></article></div></main></body></html>
+

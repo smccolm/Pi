@@ -1,0 +1,94 @@
+Running from console...
+
+Checking processor/OS features...
+
+Required Features:
+    x64, ABM, BMI1, BMI2, ADX,
+    SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2,
+    AVX, FMA3, AVX2,
+    AVX512-(F/CD/VL/BW/DQ/IFMA/VBMI/VBMI2/GFNI)
+
+
+
+Reading Hardware Topology...
+
+Logical Cores:
+    0-31
+
+Physical Cores:
+    even{0-30}
+
+NUMA Node 0:
+    0-31
+
+Scheduling Group 0:
+    0-31
+
+
+
+Opening: : E:\Pi\.work\y-cruncher v0.8.7.9547b\Custom Formulas\Pi - Ramanujan.cfg
+
+
+
+
+
+Custom Compute a Constant
+
+  1     Constant:   Pi
+  2     Algorithm:  Ramanujan (1910)
+
+  3     Decimal Digits:         361,235
+  4     Hexadecimal Digits:     300,000
+
+  5     Digit Output:           Compressed YCD (.ycd)
+  6     Verify Output:          Disabled
+
+  7     Computation Mode:       Ram Only
+  8     Multi-Threading:        Push Pool  ->  32 / ? / 32  (all cores)
+
+  9     Logical Memory Needed:  23.7 MiB     WinAPI VirtualAlloc()
+        Logical Disk Needed:     0 bytes  +   295 KiB for output
+
+ 20/21  Load/Save Configuration File
+
+  0     Start Computation!
+
+
+Unable to acquire the permission, "SeLockMemoryPrivilege".
+Large pages and page locking may not be possible.
+
+Expect larger performance penalties from Meltdown mitigation.
+
+
+Constant:   Pi
+Algorithm:  Ramanujan (1910)
+
+Decimal Digits:       361,235
+Hexadecimal Digits:   300,000
+
+Computation Mode:     Ram Only
+Multi-Threading:      Push Pool  ->  32 / ? / 32  (all cores)
+
+Start Time: Sun Dec  6 04:09:37 2026
+
+Working Memory...  13.5 MiB  (locked, spread: 100%/1)
+Twiddle Tables...  11.2 MiB  (locked, spread: 100%/1)
+
+Begin Computation:
+
+Series CommonP2B3...  45,282 terms  (Expansion Factor = 2.776)
+Time:    0.005 seconds  ( 0.000 minutes )
+Large Division...
+Time:    0.001 seconds  ( 0.000 minutes )
+InvSqrt(8)...
+Time:    0.001 seconds  ( 0.000 minutes )
+Large Multiply...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Pi:  0.007 seconds  ( 0.000 minutes )
+
+Writing Hexadecimal Digits:
+Time:    0.012 seconds  ( 0.000 minutes )
+Base Converting:
+Time:    0.001 seconds  ( 0.000 minutes )
+Writing Decimal Digits:

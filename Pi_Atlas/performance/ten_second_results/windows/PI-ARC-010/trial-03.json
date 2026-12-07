@@ -1,0 +1,56 @@
+{
+  "id": "PI-ARC-010",
+  "backend": "native",
+  "implementation": "stable MPFR radical chain plus native finite sums",
+  "workers": 1,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 72162269513500,
+  "deadline_qpc_ns": 72172269513500,
+  "pid": 34508,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10007037600,
+  "observed_exit_code": -15,
+  "cpu_seconds": 10.0,
+  "average_cpu_cores": 1.0,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 3,
+  "checkpoints": [
+    {
+      "received_ns": 1096800,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 47
+    },
+    {
+      "received_ns": 1417722100,
+      "steps": 44,
+      "working_dps": 43939,
+      "work": 43899,
+      "bytes": 18259
+    },
+    {
+      "received_ns": 9759961200,
+      "steps": 168,
+      "working_dps": 167280,
+      "work": 167240,
+      "bytes": 69475
+    }
+  ],
+  "status": "published",
+  "steps": 168,
+  "working_dps": 167280,
+  "work": 167240,
+  "last_report_ns": 9759961200,
+  "matching_digits": 167308,
+  "verification_places": 196608,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 5,
+  "pi_mismatch_digit": 4,
+  "certificate_sha256": "de0759a44907c9c13b8e3386df491c0dcfa2ffe6694618b68601d64ce5d9610e",
+  "certificate_bytes": 69483,
+  "verification_seconds": 0.014834900008281693,
+  "started_utc": "2026-12-05T16:31:28.955198+00:00",
+  "finished_utc": "2026-12-05T16:31:39.360790+00:00"
+}

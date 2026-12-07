@@ -1,0 +1,110 @@
+Running from console...
+
+Checking processor/OS features...
+
+Required Features:
+    x64, ABM, BMI1, BMI2, ADX,
+    SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2,
+    AVX, FMA3, AVX2,
+    AVX512-(F/CD/VL/BW/DQ/IFMA/VBMI/VBMI2/GFNI)
+
+
+
+Reading Hardware Topology...
+
+Logical Cores:
+    0-31
+
+Physical Cores:
+    even{0-30}
+
+NUMA Node 0:
+    0-31
+
+Scheduling Group 0:
+    0-31
+
+
+
+
+
+Custom Compute a Constant
+
+  1     Constant:   Pi
+  2     Algorithm:  Chudnovsky (1988) (reduced memory)
+
+  3     Decimal Digits:         289,281,826
+  4     Hexadecimal Digits:     240,243,357
+
+  5     Digit Output:           Compressed YCD (.ycd)
+  6     Verify Output:          Disabled
+
+  7     Computation Mode:       Ram Only
+  8     Multi-Threading:        Task Queue  ->  24 / ? / 16  (suppress SMT)
+
+  9     Logical Memory Needed:  1.26 GiB     C malloc()
+        Logical Disk Needed:     0 bytes  +   231 MiB for output
+
+ 20/21  Load/Save Configuration File
+
+  0     Start Computation!
+
+
+Constant:   Pi
+Algorithm:  Chudnovsky (1988) (reduced memory)
+
+Decimal Digits:       289,281,826
+Hexadecimal Digits:   240,243,357
+
+Computation Mode:     Ram Only
+Multi-Threading:      Task Queue  ->  24 / ? / 16  (suppress SMT)
+
+Start Time: Sun Dec  6 05:22:49 2026
+
+Working Memory...  1.25 GiB  (spread: 100%/1)
+Twiddle Tables...  11.2 MiB  (spread: 100%/1)
+
+Begin Computation:
+
+Series CommonP2B3...  20,398,336 terms  (Expansion Factor = 2.585)
+Time:    3.853 seconds  ( 0.064 minutes )
+Large Division...
+Time:    0.263 seconds  ( 0.004 minutes )
+InvSqrt(10005)...
+Time:    0.182 seconds  ( 0.003 minutes )
+Large Multiply...
+Time:    0.119 seconds  ( 0.002 minutes )
+
+Pi:  4.418 seconds  ( 0.074 minutes )
+
+Writing Hexadecimal Digits:
+Time:    0.261 seconds  ( 0.004 minutes )
+Base Converting:
+Time:    0.362 seconds  ( 0.006 minutes )
+Writing Decimal Digits:
+Time:    0.268 seconds  ( 0.004 minutes )
+
+Start Time: Sun Dec  6 05:22:49 2026
+End Time:   Sun Dec  6 05:22:55 2026
+
+Total Computation Time:     4.779 seconds  ( 0.080 minutes )
+Start-to-End Wall Time:     5.492 seconds  ( 0.092 minutes )
+
+CPU Utilization:         1344.02 %  +   37.92 % kernel overhead
+Multi-core Efficiency:     42.00 %  +    1.19 % kernel overhead
+
+Last Decimal Digits:  Pi
+8215623059 7433754666 4438480508 6659378486 6581424991  :  289,281,800
+3314990921 6429567899 663335
+
+Spot Check: Unavailable - Digit file not found.
+
+Program:              y-cruncher v0.8.7 Build 9547-icx
+Tuning Profile:       Windows/22-ZN4 ~ Kizuna => Kizuna (20241023)
+Processor(s):         AMD Ryzen 9 7950X 16-Core Processor 
+Topology:             32 threads / 16 cores / 1 socket / 1 NUMA node
+Usable Memory:        67,756,347,392 (63.1 GiB)
+Est. CPU Frequency:   5,439,470,380 Hz
+
+Validation File: Pi - 20261206-052255.txt
+

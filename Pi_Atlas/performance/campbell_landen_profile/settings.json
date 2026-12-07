@@ -1,0 +1,37 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "engine": "E:\\Pi\\.work\\y-cruncher v0.8.7.9547b\\Binaries\\22-ZN4 ~ Kizuna.exe",
+  "engine_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+  "budget_ns": 20000000000,
+  "repeats": 10,
+  "plan": {
+    "backend": "native",
+    "implementation": "Campbell finite sum using unscaled-10, terminal block 2",
+    "workers": 16,
+    "seed_terms": 750,
+    "target": 2060000,
+    "stride": 257500,
+    "method": "unscaled-10",
+    "block": 2,
+    "tasks": 28,
+    "framework": "taskqueue",
+    "allocator": "malloc",
+    "smt": true
+  },
+  "sources": {
+    "campbell_twenty\\bench20.py": "da150be52ec023c63926b272dde7e9bb3804261fe81a0be670f298ebd2d3296b",
+    "campbell_twenty\\elliptic.py": "7ad332f810de555dcd255d58fe07a4c4b8c80bf870596868003897c01ca11782",
+    "campbell_profile\\engine.py": "f6e77056d7dde6ef3087c6f3482b642f61ebd64d32685764a32b290e8f84daa6",
+    "campbell_profile\\program.py": "a00ad4b3592bf0ec3a9736c281a7818b45a7994f950c9701abad45a0f14203f6",
+    "campbell_profile\\bench.py": "58aa2d52c7bacf22bd144011126cdb6ef6918e362ae703815a864dd62fc5a3ec",
+    "campbell_zen4\\special.py": "3071937f9360e0a69dab4d314e51e90ff796125d106231e9c743065507d6de91",
+    "campbell_zen4\\coretrace.py": "d59f98debb6cf86cbb0c1296a627e9d2696ac1b0a6e81252debcb666d779c053",
+    "twenty_second_series\\deadline.py": "4bc75717b10c92e666598da32a8b07bad264dba2f2adccbacb50f16ffdb5bdba",
+    "campbell\\formula.py": "27513e7884d311416915eaeb2e739ffff13cb4d0f3324cc26484aba2f24ada8c",
+    "campbell_landen_profile\\campaign.py": "18ccf49ea7fddfdc129f97d3e200775196cdcd23c30a77ac9d2e278cf91c0770",
+    "campbell_landen_profile\\kernels.py": "e4bebcfd62ab99f430d97ee5cc268bd6bcf512c75b68cf725f86daa984c365be",
+    "campbell_twenty\\score20.py": "304447aa2069d68081724bb1435835d30978aab386aafa47b0b16cc7eae1a1c6"
+  },
+  "peers_sha256": "1d9f7ba8c3270d8fc5e645cc37f03b15da4b22191ed01893c133b9be2cdde424",
+  "report_sha256": "34bbc3bae1f80b9b9a5da5f33acd57ea797cc3abfd1725de22ce471ce1a8cab1"
+}

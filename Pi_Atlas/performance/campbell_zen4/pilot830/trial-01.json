@@ -1,0 +1,83 @@
+{
+  "id": "Campbell-13260",
+  "backend": "native",
+  "implementation": "Campbell finite sum via specialized elliptic recurrence",
+  "workers": 16,
+  "strategy": "fresh-targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 131756114857300,
+  "deadline_qpc_ns": 131766114857300,
+  "pid": 37860,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10012270100,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 58180000,
+      "steps": 750,
+      "working_dps": 115450,
+      "work": 12,
+      "bytes": 47985
+    },
+    {
+      "received_ns": 9417331900,
+      "steps": 830000,
+      "working_dps": 127714823,
+      "work": 21,
+      "bytes": 53032483,
+      "cfg_sha256": "7a063d9edfd37d9b4fbeb0987b6921670ab2080e078e71073b9525a8fe34c8ad",
+      "solver_log": "trial-01-0.txt",
+      "core_audit": {
+        "samples": 163,
+        "core_masks": [
+          "0x3",
+          "0xc",
+          "0x30",
+          "0xc0",
+          "0x300",
+          "0xc00",
+          "0x3000",
+          "0xc000",
+          "0x30000",
+          "0xc0000",
+          "0x300000",
+          "0xc00000",
+          "0x3000000",
+          "0xc000000",
+          "0x30000000",
+          "0xc0000000"
+        ],
+        "pinned_thread_cpu_seconds_per_core": [
+          0.09375,
+          0.28125,
+          0.25,
+          0.234375,
+          0.125,
+          0.109375,
+          0.109375,
+          0.078125,
+          0.140625,
+          0.15625,
+          0.125,
+          0.09375,
+          0.140625,
+          0.09375,
+          0.140625,
+          0.140625
+        ],
+        "cores_with_measured_cpu": 16,
+        "affinity_audit_completed": true
+      }
+    }
+  ],
+  "status": "published",
+  "steps": 830000,
+  "working_dps": 127714823,
+  "work": 21,
+  "last_report_ns": 9417331900,
+  "certificate_sha256": "4a6e368b38490ef612909259a19b1a23afc7e052b48331820e2ecfc1fc013104",
+  "trial": 1,
+  "started_utc": "2026-12-06T09:04:41.367475+00:00"
+}

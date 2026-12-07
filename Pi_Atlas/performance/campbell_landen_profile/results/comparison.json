@@ -1,0 +1,151 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "seconds_per_trial": 20,
+  "trials_per_formula": 10,
+  "ranking": "Most matching decimal places after the point in a complete packet received by 20 seconds",
+  "campbell_rank": 4,
+  "campbell": {
+    "id": "Campbell-13260",
+    "name": "Campbell\u2019s 153-digit-per-term series",
+    "best": 316978838,
+    "median": 316978838.0,
+    "minimum": 316978838,
+    "scores": [
+      316978838,
+      316978838,
+      316978838,
+      316978838,
+      316978838,
+      316978838,
+      316978838,
+      316978838,
+      316978838,
+      316978838
+    ],
+    "mean_correct_digits_per_second": 15848941.9,
+    "median_receipt_seconds": 18.315431750000002,
+    "receipt_seconds": [
+      18.4020774,
+      18.3046021,
+      18.4022083,
+      18.2793617,
+      18.4120633,
+      18.276187,
+      18.3262614,
+      18.3420173,
+      18.3014868,
+      18.280562
+    ],
+    "estimated_original_terms_for_best": 2060000,
+    "finite_terms_represented": [
+      2060000,
+      2060000,
+      2060000,
+      2060000,
+      2060000,
+      2060000,
+      2060000,
+      2060000,
+      2060000,
+      2060000
+    ],
+    "elliptic_updates": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "digits_per_original_term": 153.87322225539356,
+    "seed_terms": 750,
+    "target_terms": 2060000,
+    "target_receipts": 10,
+    "physical_cores_observed": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "settings": {
+      "backend": "native",
+      "implementation": "Campbell finite sum using unscaled-10, terminal block 2",
+      "workers": 16,
+      "seed_terms": 750,
+      "target": 2060000,
+      "stride": 257500,
+      "method": "unscaled-10",
+      "block": 2,
+      "tasks": 28,
+      "framework": "taskqueue",
+      "allocator": "malloc",
+      "smt": true
+    },
+    "certificates": {
+      "28e5c7ac63f33b47e019acfdb18cc81043dce0643640d3d20a04332a1ee698c1": {
+        "matching_digits": 316978838,
+        "first_mismatch_position": 316978839,
+        "candidate_digit": 2,
+        "pi_digit": 1,
+        "verification_places": 316978934,
+        "finite_tail_relative_error_upper": 1.7233487146618847e-147
+      }
+    }
+  },
+  "ranks": [
+    {
+      "id": "PI-HYP-018",
+      "name": "Chudnovsky",
+      "best": 823618067,
+      "median": 823618067.0,
+      "minimum": 823618067,
+      "mean_correct_digits_per_second": 41180903.35,
+      "median_receipt_seconds": 18.59264435,
+      "target_receipts": 10
+    },
+    {
+      "id": "PI-HYP-017",
+      "name": "Ramanujan 1914 equation 44 (1103 series)",
+      "best": 605672351,
+      "median": 605672351.0,
+      "minimum": 605672351,
+      "mean_correct_digits_per_second": 30283617.55,
+      "median_receipt_seconds": 18.60629375,
+      "target_receipts": 10
+    },
+    {
+      "id": "PI-HYP-012",
+      "name": "Ramanujan 1914 equation 39",
+      "best": 499709792,
+      "median": 499709792.0,
+      "minimum": 499709792,
+      "mean_correct_digits_per_second": 24985489.6,
+      "median_receipt_seconds": 18.399128150000003,
+      "target_receipts": 10
+    },
+    {
+      "id": "Campbell-13260",
+      "name": "Campbell\u2019s 153-digit-per-term series",
+      "best": 316978838,
+      "median": 316978838.0,
+      "minimum": 316978838,
+      "mean_correct_digits_per_second": 15848941.9,
+      "median_receipt_seconds": 18.315431750000002,
+      "target_receipts": 10
+    }
+  ],
+  "peer_results_file": "E:\\Pi\\Pi_Atlas\\performance\\twenty_second_series\\results\\comparison.json",
+  "peer_results_sha256": "1d9f7ba8c3270d8fc5e645cc37f03b15da4b22191ed01893c133b9be2cdde424",
+  "certified_reference_sha256": "9ec557e58715cfd600fde13c6c7e5d702587a3048eb9c052ba4087c0eb9bfab8",
+  "report_sha256": "34bbc3bae1f80b9b9a5da5f33acd57ea797cc3abfd1725de22ce471ce1a8cab1"
+}

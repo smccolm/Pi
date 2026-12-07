@@ -1,0 +1,24 @@
+test_all_original_ramanujan_transcriptions (test_engine.AtlasTests.test_all_original_ramanujan_transcriptions) ... ok
+test_bad_scaling_is_detected (test_engine.AtlasTests.test_bad_scaling_is_detected) ... ok
+test_binary_and_recurrence_agree (test_engine.AtlasTests.test_binary_and_recurrence_agree) ... ok
+test_brouncker_equals_shifted_leibniz (test_engine.AtlasTests.test_brouncker_equals_shifted_leibniz) ... ok
+test_complete_modular_audit_has_no_pending_rows (test_engine.AtlasTests.test_complete_modular_audit_has_no_pending_rows) ... ok
+test_correction_orders (test_engine.AtlasTests.test_correction_orders) ... ok
+test_every_entry_executes_and_improves (test_engine.AtlasTests.test_every_entry_executes_and_improves)
+Compare distant truncations, rather than requiring monotone prefix counts. ... ok
+test_growing_depth_bound (test_engine.AtlasTests.test_growing_depth_bound) ... ok
+test_hex (test_engine.AtlasTests.test_hex) ... ok
+test_invalid_parameters (test_engine.AtlasTests.test_invalid_parameters) ... ok
+test_level2_rows_500_digits (test_engine.AtlasTests.test_level2_rows_500_digits) ... ok
+test_new_geometric_series_at_high_precision (test_engine.AtlasTests.test_new_geometric_series_at_high_precision) ... ok
+test_original_1660_preset (test_engine.AtlasTests.test_original_1660_preset) ... ok
+test_parallel_agrees (test_engine.AtlasTests.test_parallel_agrees) ... ok
+test_precision_exhaustion_is_flagged (test_engine.AtlasTests.test_precision_exhaustion_is_flagged) ... ok
+test_quartic_is_two_agm_updates (test_engine.AtlasTests.test_quartic_is_two_agm_updates) ... ok
+test_reference_agrees_with_independent_agm (test_engine.AtlasTests.test_reference_agrees_with_independent_agm) ... ok
+test_unique_ids_and_saved_hypergeometric_profiles (test_engine.AtlasTests.test_unique_ids_and_saved_hypergeometric_profiles) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 8.376s
+
+OK

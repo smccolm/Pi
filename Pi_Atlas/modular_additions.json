@@ -1,0 +1,2840 @@
+[
+  {
+    "id": "PI-HYP-026",
+    "name": "Ramanujan-type level 1, nu=2, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "3/28",
+      "B": "1",
+      "z": "27/125",
+      "K": "5*sqrt(5)/28"
+    },
+    "table": 5,
+    "nu": "2",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot 5^{3}}",
+    "source_lambda_latex": "\\frac{3}{2^{2}\\cdot 7}",
+    "asymptotic_digits_per_step": 0.6655462488490691
+  },
+  {
+    "id": "PI-HYP-027",
+    "name": "Ramanujan-type level 1, nu=4, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "5/63",
+      "B": "1",
+      "z": "8/1331",
+      "K": "11*sqrt(33)/252"
+    },
+    "table": 5,
+    "nu": "4",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot 11^{3}}",
+    "source_lambda_latex": "\\frac{5}{3^{2}\\cdot 7}",
+    "asymptotic_digits_per_step": 2.2210880684827314
+  },
+  {
+    "id": "PI-HYP-028",
+    "name": "Ramanujan-type level 1, nu=5, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "93/836 - 15*sqrt(5)/836",
+      "B": "1",
+      "z": "216/(25 + 13*sqrt(5))**3",
+      "K": "sqrt(5)/(10*sqrt(1 - 216/(25 + 13*sqrt(5))**3))"
+    },
+    "table": 5,
+    "nu": "5",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot(25+13\\sqrt{5})^{3}}",
+    "source_lambda_latex": "\\frac{93-15\\sqrt{5}}{2^{2}\\cdot 11\\cdot 19}",
+    "asymptotic_digits_per_step": 2.8643884588514035
+  },
+  {
+    "id": "PI-HYP-029",
+    "name": "Ramanujan-type level 1, nu=6, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "25/276 - 5*sqrt(2)/276",
+      "B": "1",
+      "z": "1728/(1707264*sqrt(2) + 2417472)",
+      "K": "sqrt(6)/(12*sqrt(1 - 1728/(1707264*sqrt(2) + 2417472)))"
+    },
+    "table": 5,
+    "nu": "6",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot 3^{3}\\cdot(1399+988\\sqrt{2})}",
+    "source_lambda_latex": "\\frac{25-5\\sqrt{2}}{2^{2}\\cdot 3\\cdot 23}",
+    "asymptotic_digits_per_step": 3.4465749098527576
+  },
+  {
+    "id": "PI-HYP-030",
+    "name": "Ramanujan-type level 1, nu=8, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "78/713 - 375*sqrt(2)/9982",
+      "B": "1",
+      "z": "216/(125*(13*sqrt(2) + 19)**3)",
+      "K": "sqrt(2)/(8*sqrt(1 - 216/(125*(13*sqrt(2) + 19)**3)))"
+    },
+    "table": 5,
+    "nu": "8",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 5^{3}\\cdot(19+13\\sqrt{2})^{3}}",
+    "source_lambda_latex": "\\frac{1092-375\\sqrt{2}}{2\\cdot 7\\cdot 23\\cdot 31}",
+    "asymptotic_digits_per_step": 4.480540621118124
+  },
+  {
+    "id": "PI-HYP-031",
+    "name": "Ramanujan-type level 1, nu=9, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "25/308 - 5*sqrt(3)/308",
+      "B": "1",
+      "z": "1728/(76771008 + 44330496*sqrt(3))",
+      "K": "1/(6*sqrt(1 - 1728/(76771008 + 44330496*sqrt(3))))"
+    },
+    "table": 5,
+    "nu": "9",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot 3\\cdot(399849+230888\\sqrt{3})}",
+    "source_lambda_latex": "\\frac{25-5\\sqrt{3}}{2^{2}\\cdot 7\\cdot 11}",
+    "asymptotic_digits_per_step": 4.948716489165365
+  },
+  {
+    "id": "PI-HYP-032",
+    "name": "Ramanujan-type level 1, nu=10, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "83/1116 - sqrt(5)/93",
+      "B": "1",
+      "z": "8/(27*sqrt(5) + 65)**3",
+      "K": "sqrt(10)/(20*sqrt(1 - 8/(27*sqrt(5) + 65)**3))"
+    },
+    "table": 5,
+    "nu": "10",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(65+27\\sqrt{5})^{3}}",
+    "source_lambda_latex": "\\frac{83-12\\sqrt{5}}{2^{2}\\cdot 3^{2}\\cdot 31}",
+    "asymptotic_digits_per_step": 5.391530748561976
+  },
+  {
+    "id": "PI-HYP-033",
+    "name": "Ramanujan-type level 1, nu=12, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "2938/35673 - 250*sqrt(3)/11891",
+      "B": "1",
+      "z": "1728/(818626500*sqrt(3) + 1417905000)",
+      "K": "sqrt(3)/(12*sqrt(1 - 1728/(818626500*sqrt(3) + 1417905000)))"
+    },
+    "table": 5,
+    "nu": "12",
+    "source_X_latex": "\\frac{1}{2^{2}\\cdot 3^{4}\\cdot 5^{3}\\cdot(35010+20213\\sqrt{3})}",
+    "source_lambda_latex": "\\frac{2938-750\\sqrt{3}}{3\\cdot 11\\cdot 23\\cdot 47}",
+    "asymptotic_digits_per_step": 6.215133037796834
+  },
+  {
+    "id": "PI-HYP-034",
+    "name": "Ramanujan-type level 1, nu=13, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "103/1548 - 125*sqrt(13)/20124",
+      "B": "1",
+      "z": "8/(125*(31 + 9*sqrt(13))**3)",
+      "K": "sqrt(13)/(26*sqrt(1 - 8/(125*(31 + 9*sqrt(13))**3)))"
+    },
+    "table": 5,
+    "nu": "13",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot 5^{3}\\cdot(31+9\\sqrt{13})^{3}}",
+    "source_lambda_latex": "\\frac{1339-125\\sqrt{13}}{2^{2}\\cdot 3^{2}\\cdot 13\\cdot 43}",
+    "asymptotic_digits_per_step": 6.601114114320746
+  },
+  {
+    "id": "PI-HYP-035",
+    "name": "Ramanujan-type level 1, nu=15, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "1052/13629 - 20*sqrt(5)/1239",
+      "B": "1",
+      "z": "3456/(16554983445*sqrt(5) + 37018076625)",
+      "K": "sqrt(15)/(30*sqrt(1 - 3456/(16554983445*sqrt(5) + 37018076625)))"
+    },
+    "table": 5,
+    "nu": "15",
+    "source_X_latex": "\\frac{2}{3^{3}\\cdot 5\\cdot(274207975+122629507\\sqrt{5})}",
+    "source_lambda_latex": "\\frac{1052-220\\sqrt{5}}{3\\cdot 7\\cdot 11\\cdot 59}",
+    "asymptotic_digits_per_step": 7.330870063363001
+  },
+  {
+    "id": "PI-HYP-036",
+    "name": "Ramanujan-type level 1, nu=16, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "10/99 - 10*sqrt(2)/231",
+      "B": "1",
+      "z": "64/(724 + 513*sqrt(2))**3",
+      "K": "1/(8*sqrt(1 - 64/(724 + 513*sqrt(2))**3))"
+    },
+    "table": 5,
+    "nu": "16",
+    "source_X_latex": "\\frac{1}{3^{3}\\cdot(724+513\\sqrt{2})^{3}}",
+    "source_lambda_latex": "\\frac{70-30\\sqrt{2}}{3^{2}\\cdot 7\\cdot 11}",
+    "asymptotic_digits_per_step": 7.677467096521439
+  },
+  {
+    "id": "PI-HYP-037",
+    "name": "Ramanujan-type level 1, nu=18, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "17259/307004 - 8205*sqrt(6)/1074514",
+      "B": "1",
+      "z": "1728/(77092288000*sqrt(6) + 188837384000)",
+      "K": "sqrt(2)/(12*sqrt(1 - 1728/(77092288000*sqrt(6) + 188837384000)))"
+    },
+    "table": 5,
+    "nu": "18",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot 5^{3}\\cdot(23604673+9636536\\sqrt{6})}",
+    "source_lambda_latex": "\\frac{120813-16410\\sqrt{6}}{2^{2}\\cdot 7\\cdot 23\\cdot 47\\cdot 71}",
+    "asymptotic_digits_per_step": 8.339573525418373
+  },
+  {
+    "id": "PI-HYP-038",
+    "name": "Ramanujan-type level 1, nu=22, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "1013/19908 - 125*sqrt(2)/10428",
+      "B": "1",
+      "z": "1/(125*(108*sqrt(2) + 155)**3)",
+      "K": "sqrt(22)/(44*sqrt(1 - 1/(125*(108*sqrt(2) + 155)**3)))"
+    },
+    "table": 5,
+    "nu": "22",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot 3^{3}\\cdot 5^{3}\\cdot(155+108\\sqrt{2})^{3}}",
+    "source_lambda_latex": "\\frac{11143-2625\\sqrt{2}}{2^{2}\\cdot 3^{2}\\cdot 7\\cdot 11\\cdot 79}",
+    "asymptotic_digits_per_step": 9.561440966688856
+  },
+  {
+    "id": "PI-HYP-039",
+    "name": "Ramanujan-type level 1, nu=25, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "2515/52668 - 125*sqrt(5)/17556",
+      "B": "1",
+      "z": "8/(2927 + 1323*sqrt(5))**3",
+      "K": "1/(10*sqrt(1 - 8/(2927 + 1323*sqrt(5))**3))"
+    },
+    "table": 5,
+    "nu": "25",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(2927+1323\\sqrt{5})^{3}}",
+    "source_lambda_latex": "\\frac{2515-375\\sqrt{5}}{2^{2}\\cdot 3^{2}\\cdot 7\\cdot 11\\cdot 19}",
+    "asymptotic_digits_per_step": 10.406219800282877
+  },
+  {
+    "id": "PI-HYP-040",
+    "name": "Ramanujan-type level 1, nu=28, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "90352/1274007 - 59000*sqrt(7)/3822021",
+      "B": "1",
+      "z": "64/(125*(819*sqrt(7) + 2168)**3)",
+      "K": "sqrt(7)/(28*sqrt(1 - 64/(125*(819*sqrt(7) + 2168)**3)))"
+    },
+    "table": 5,
+    "nu": "28",
+    "source_X_latex": "\\frac{1}{3^{3}\\cdot 5^{3}\\cdot(2168+819\\sqrt{7})^{3}}",
+    "source_lambda_latex": "\\frac{271056-59000\\sqrt{7}}{3^{2}\\cdot 7\\cdot 19\\cdot 31\\cdot 103}",
+    "asymptotic_digits_per_step": 11.20165836970861
+  },
+  {
+    "id": "PI-HYP-041",
+    "name": "Ramanujan-type level 1, nu=37, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "144743/3687948 - 2054375*sqrt(37)/955178532",
+      "B": "1",
+      "z": "1/(125*(2837 + 468*sqrt(37))**3)",
+      "K": "sqrt(37)/(74*sqrt(1 - 1/(125*(2837 + 468*sqrt(37))**3)))"
+    },
+    "table": 5,
+    "nu": "37",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot 3^{3}\\cdot 5^{3}\\cdot(2837+468\\sqrt{37})^{3}}",
+    "source_lambda_latex": "\\frac{37488437-2054375\\sqrt{37}}{2^{2}\\cdot 3^{2}\\cdot 7\\cdot 11\\cdot 37\\cdot 67\\cdot 139}",
+    "asymptotic_digits_per_step": 13.36081098660525
+  },
+  {
+    "id": "PI-HYP-042",
+    "name": "Ramanujan-type level 1, nu=58, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "6117973/195168708 - 4314395*sqrt(29)/2223529209",
+      "B": "1",
+      "z": "8/(125*(26163*sqrt(29) + 140989)**3)",
+      "K": "sqrt(58)/(116*sqrt(1 - 8/(125*(26163*sqrt(29) + 140989)**3)))"
+    },
+    "table": 5,
+    "nu": "58",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot 5^{3}\\cdot(140989+26163\\sqrt{29})^{3}}",
+    "source_lambda_latex": "\\frac{1951633387-120803060\\sqrt{29}}{2^{2}\\cdot 3^{2}\\cdot 7\\cdot 11\\cdot 23\\cdot 29\\cdot 151\\cdot 223}",
+    "asymptotic_digits_per_step": 17.544017745587833
+  },
+  {
+    "id": "PI-HYP-043",
+    "name": "Ramanujan-type level 1, nu=7, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "8/63",
+      "B": "1",
+      "z": "-64/125",
+      "K": "5*sqrt(15)/63"
+    },
+    "table": 6,
+    "nu": "7",
+    "source_X_latex": "\\frac{-1}{3^{3}\\cdot 5^{3}}",
+    "source_lambda_latex": "\\frac{8}{3^{2}\\cdot 7}",
+    "asymptotic_digits_per_step": 0.2907300390241692
+  },
+  {
+    "id": "PI-HYP-044",
+    "name": "Ramanujan-type level 1, nu=11, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "15/154",
+      "B": "1",
+      "z": "-27/512",
+      "K": "16*sqrt(2)/77"
+    },
+    "table": 6,
+    "nu": "11",
+    "source_X_latex": "\\frac{-1}{2^{15}}",
+    "source_lambda_latex": "\\frac{15}{2\\cdot 7\\cdot 11}",
+    "asymptotic_digits_per_step": 1.2779061968168435
+  },
+  {
+    "id": "PI-HYP-045",
+    "name": "Ramanujan-type level 1, nu=19, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "25/342",
+      "B": "1",
+      "z": "-1/512",
+      "K": "16*sqrt(6)/171"
+    },
+    "table": 6,
+    "nu": "19",
+    "source_X_latex": "\\frac{-1}{2^{15}\\cdot 3^{3}}",
+    "source_lambda_latex": "\\frac{25}{2\\cdot 3^{2}\\cdot 19}",
+    "asymptotic_digits_per_step": 2.709269960975831
+  },
+  {
+    "id": "PI-HYP-046",
+    "name": "Ramanujan-type level 1, nu=27, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "31/506",
+      "B": "1",
+      "z": "-9/64000",
+      "K": "80*sqrt(30)/2277"
+    },
+    "table": 6,
+    "nu": "27",
+    "source_X_latex": "\\frac{-1}{2^{15}\\cdot 3\\cdot 5^{3}}",
+    "source_lambda_latex": "\\frac{31}{2\\cdot 11\\cdot 23}",
+    "asymptotic_digits_per_step": 3.8519374645445623
+  },
+  {
+    "id": "PI-HYP-047",
+    "name": "Ramanujan-type level 1, nu=43, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "263/5418",
+      "B": "1",
+      "z": "-1/512000",
+      "K": "320*sqrt(15)/8127"
+    },
+    "table": 6,
+    "nu": "43",
+    "source_X_latex": "\\frac{-1}{2^{18}\\cdot 3^{3}\\cdot 5^{3}}",
+    "source_lambda_latex": "\\frac{263}{2\\cdot 3^{2}\\cdot 7\\cdot 43}",
+    "asymptotic_digits_per_step": 5.70926996097583
+  },
+  {
+    "id": "PI-HYP-048",
+    "name": "Ramanujan-type level 1, nu=67, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "10177/261702",
+      "B": "1",
+      "z": "-1/85184000",
+      "K": "880*sqrt(330)/130851"
+    },
+    "table": 6,
+    "nu": "67",
+    "source_X_latex": "\\frac{-1}{2^{15}\\cdot 3^{3}\\cdot 5^{3}\\cdot 11^{3}}",
+    "source_lambda_latex": "\\frac{10177}{2\\cdot 3^{2}\\cdot 7\\cdot 31\\cdot 67}",
+    "asymptotic_digits_per_step": 7.930358029458563
+  },
+  {
+    "id": "PI-HYP-049",
+    "name": "Ramanujan-type level 1, nu=9, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "5*sqrt(3)/308 + 25/308",
+      "B": "1",
+      "z": "-1728/(-76771008 + 44330496*sqrt(3))",
+      "K": "1/(3*sqrt(1728/(-76771008 + 44330496*sqrt(3)) + 1))"
+    },
+    "table": 6,
+    "nu": "9",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3\\cdot(230888\\sqrt{3}-399849)}",
+    "source_lambda_latex": "\\frac{25+5\\sqrt{3}}{2^{2}\\cdot 7\\cdot 11}",
+    "asymptotic_digits_per_step": 0.8292813102031013
+  },
+  {
+    "id": "PI-HYP-154",
+    "name": "Ramanujan-type level 1, nu=13, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "125*sqrt(13)/20124 + 103/1548",
+      "B": "1",
+      "z": "-8/(125*(-31 + 9*sqrt(13))**3)",
+      "K": "sqrt(13)/(13*sqrt(8/(125*(-31 + 9*sqrt(13))**3) + 1))"
+    },
+    "table": 6,
+    "nu": "13",
+    "source_X_latex": "\\frac{-1}{2^{3}\\cdot 3^{3}\\cdot 5^{3}\\cdot(9\\sqrt{13}-31)^{3}}",
+    "source_lambda_latex": "\\frac{1339+125\\sqrt{1}3}{2^{2}\\cdot 3^{2}\\cdot 13\\cdot 43}",
+    "asymptotic_digits_per_step": 1.6778894197481455
+  },
+  {
+    "id": "PI-HYP-050",
+    "name": "Ramanujan-type level 1, nu=15, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "4/33 - 4*sqrt(5)/231",
+      "B": "1",
+      "z": "-3456/(191025 + 85995*sqrt(5))",
+      "K": "sqrt(15)/(15*sqrt(3456/(191025 + 85995*sqrt(5)) + 1))"
+    },
+    "table": 6,
+    "nu": "15",
+    "source_X_latex": "\\frac{-2}{3^{3}\\cdot 5\\cdot(1415+637\\sqrt{5})}",
+    "source_lambda_latex": "\\frac{28-4\\sqrt{5}}{3\\cdot 7\\cdot 11}",
+    "asymptotic_digits_per_step": 2.044982834988156
+  },
+  {
+    "id": "PI-HYP-051",
+    "name": "Ramanujan-type level 1, nu=25, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "125*sqrt(5)/17556 + 2515/52668",
+      "B": "1",
+      "z": "-8/(-2927 + 1323*sqrt(5))**3",
+      "K": "1/(5*sqrt(8/(-2927 + 1323*sqrt(5))**3 + 1))"
+    },
+    "table": 6,
+    "nu": "25",
+    "source_X_latex": "\\frac{-1}{2^{3}\\cdot 3^{3}\\cdot(1323\\sqrt{5}-2927)^{3}}",
+    "source_lambda_latex": "\\frac{2515+375\\sqrt{5}}{2^{2}\\cdot 3^{2}\\cdot 7\\cdot 11\\cdot 19}",
+    "asymptotic_digits_per_step": 3.5842893362754564
+  },
+  {
+    "id": "PI-HYP-052",
+    "name": "Ramanujan-type level 1, nu=35, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "873/8246 - 96*sqrt(5)/4123",
+      "B": "1",
+      "z": "-27/(64*(15 + 7*sqrt(5))**3)",
+      "K": "sqrt(35)/(35*sqrt(27/(64*(15 + 7*sqrt(5))**3) + 1))"
+    },
+    "table": 6,
+    "nu": "35",
+    "source_X_latex": "\\frac{-1}{2^{12}\\cdot(15+7\\sqrt{5})^{3}}",
+    "source_lambda_latex": "\\frac{873-192\\sqrt{5}}{2\\cdot 7\\cdot 19\\cdot 31}",
+    "asymptotic_digits_per_step": 4.834212886320617
+  },
+  {
+    "id": "PI-HYP-053",
+    "name": "Ramanujan-type level 1, nu=37, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "2054375*sqrt(37)/955178532 + 144743/3687948",
+      "B": "1",
+      "z": "-1/(125*(-2837 + 468*sqrt(37))**3)",
+      "K": "sqrt(37)/(37*sqrt(1/(125*(-2837 + 468*sqrt(37))**3) + 1))"
+    },
+    "table": 6,
+    "nu": "37",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}\\cdot 5^{3}\\cdot(468\\sqrt{37}-2837)^{3}}",
+    "source_lambda_latex": "\\frac{37488437+2054375\\sqrt{37}}{2^{2}\\cdot 3^{2}\\cdot 7\\cdot 11\\cdot 37\\cdot 67\\cdot 139}",
+    "asymptotic_digits_per_step": 5.06163200174832
+  },
+  {
+    "id": "PI-HYP-054",
+    "name": "Ramanujan-type level 1, nu=51, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "185/1974 - 200*sqrt(17)/16779",
+      "B": "1",
+      "z": "-1728/(671956992*sqrt(17) + 2770550784)",
+      "K": "sqrt(51)/(51*sqrt(1728/(671956992*sqrt(17) + 2770550784) + 1))"
+    },
+    "table": 6,
+    "nu": "51",
+    "source_X_latex": "\\frac{-1}{2^{14}\\cdot 3^{3}\\cdot(6263+1519\\sqrt{17})}",
+    "source_lambda_latex": "\\frac{3145-400\\sqrt{17}}{2\\cdot 3\\cdot 7\\cdot 17\\cdot 47}",
+    "asymptotic_digits_per_step": 6.506052284102456
+  },
+  {
+    "id": "PI-HYP-055",
+    "name": "Ramanujan-type level 1, nu=75, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "6965/92158 - 800*sqrt(5)/46079",
+      "B": "1",
+      "z": "-5/(64*(69*sqrt(5) + 155)**3)",
+      "K": "sqrt(3)/(15*sqrt(5/(64*(69*sqrt(5) + 155)**3) + 1))"
+    },
+    "table": 6,
+    "nu": "75",
+    "source_X_latex": "\\frac{-5}{2^{12}\\cdot 3^{3}\\cdot(155+69\\sqrt{5})^{3}}",
+    "source_lambda_latex": "\\frac{6965-1600\\sqrt{5}}{2\\cdot 11\\cdot 59\\cdot 71}",
+    "asymptotic_digits_per_step": 8.578302088861578
+  },
+  {
+    "id": "PI-HYP-056",
+    "name": "Ramanujan-type level 1, nu=91, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "15/154 - 160*sqrt(13)/9009",
+      "B": "1",
+      "z": "-1/(64*(227 + 63*sqrt(13))**3)",
+      "K": "sqrt(91)/(91*sqrt(1/(64*(227 + 63*sqrt(13))**3) + 1))"
+    },
+    "table": 6,
+    "nu": "91",
+    "source_X_latex": "\\frac{-1}{2^{12}\\cdot 3^{3}\\cdot(227+63\\sqrt{13})^{3}}",
+    "source_lambda_latex": "\\frac{1755-320\\sqrt{13}}{2\\cdot 3^{2}\\cdot 7\\cdot 11\\cdot 13}",
+    "asymptotic_digits_per_step": 9.777777155986437
+  },
+  {
+    "id": "PI-HYP-057",
+    "name": "Ramanujan-type level 1, nu=99, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "2085/22078 - 120*sqrt(33)/11039",
+      "B": "1",
+      "z": "-1728/(18808030478336 + 3274057859072*sqrt(33))",
+      "K": "sqrt(11)/(33*sqrt(1728/(18808030478336 + 3274057859072*sqrt(33)) + 1))"
+    },
+    "table": 6,
+    "nu": "99",
+    "source_X_latex": "\\frac{-1}{2^{14}\\cdot 11\\cdot(104359189+18166603\\sqrt{33})}",
+    "source_lambda_latex": "\\frac{2085-240\\sqrt{33}}{2\\cdot 7\\cdot 19\\cdot 83}",
+    "asymptotic_digits_per_step": 10.337829577428222
+  },
+  {
+    "id": "PI-HYP-058",
+    "name": "Ramanujan-type level 1, nu=115, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "33433/359766 - 1696*sqrt(5)/59961",
+      "B": "1",
+      "z": "-1/(64*(351*sqrt(5) + 785)**3)",
+      "K": "sqrt(115)/(115*sqrt(1/(64*(351*sqrt(5) + 785)**3) + 1))"
+    },
+    "table": 6,
+    "nu": "115",
+    "source_X_latex": "\\frac{-1}{2^{12}\\cdot 3^{3}\\cdot(785+351\\sqrt{5})^{3}}",
+    "source_lambda_latex": "\\frac{33433-10176\\sqrt{5}}{2\\cdot 3^{2}\\cdot 11\\cdot 23\\cdot 79}",
+    "asymptotic_digits_per_step": 11.393762629235775
+  },
+  {
+    "id": "PI-HYP-059",
+    "name": "Ramanujan-type level 1, nu=123, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "351593/6098358 - 565280*sqrt(41)/125016339",
+      "B": "1",
+      "z": "-1728/(105741103104000*sqrt(41) + 677073420288000)",
+      "K": "sqrt(123)/(123*sqrt(1728/(105741103104000*sqrt(41) + 677073420288000) + 1))"
+    },
+    "table": 6,
+    "nu": "123",
+    "source_X_latex": "\\frac{-1}{2^{15}\\cdot 3^{3}\\cdot 5^{3}\\cdot(6122264+956137\\sqrt{41})}",
+    "source_lambda_latex": "\\frac{14415313-1130560\\sqrt{41}}{2\\cdot 3\\cdot 7\\cdot 23\\cdot 41\\cdot 59\\cdot 107}",
+    "asymptotic_digits_per_step": 11.8941220226216
+  },
+  {
+    "id": "PI-HYP-060",
+    "name": "Ramanujan-type level 1, nu=147, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "1774141/33728046 - 32320*sqrt(21)/5621341",
+      "B": "1",
+      "z": "-7/(64000*(142*sqrt(21) + 651)**3)",
+      "K": "sqrt(3)/(21*sqrt(7/(64000*(142*sqrt(21) + 651)**3) + 1))"
+    },
+    "table": 6,
+    "nu": "147",
+    "source_X_latex": "\\frac{-7}{2^{15}\\cdot 3^{3}\\cdot 5^{3}\\cdot(651+142\\sqrt{21})^{3}}",
+    "source_lambda_latex": "\\frac{1774141-193920\\sqrt{21}}{2\\cdot 3\\cdot 11\\cdot 47\\cdot 83\\cdot 131}",
+    "asymptotic_digits_per_step": 13.304640420354607
+  },
+  {
+    "id": "PI-HYP-061",
+    "name": "Ramanujan-type level 1, nu=187, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "2226071/24426666 - 67000*sqrt(17)/4071111",
+      "B": "1",
+      "z": "-1/(8000*(3451 + 837*sqrt(17))**3)",
+      "K": "sqrt(187)/(187*sqrt(1/(8000*(3451 + 837*sqrt(17))**3) + 1))"
+    },
+    "table": 6,
+    "nu": "187",
+    "source_X_latex": "\\frac{-1}{2^{12}\\cdot 3^{3}\\cdot 5^{3}\\cdot(3451+837\\sqrt{17})^{3}}",
+    "source_lambda_latex": "\\frac{2226071-402000\\sqrt{17}}{2\\cdot 3^{2}\\cdot 11\\cdot 19\\cdot 43\\cdot 151}",
+    "asymptotic_digits_per_step": 15.420022290965951
+  },
+  {
+    "id": "PI-HYP-062",
+    "name": "Ramanujan-type level 1, nu=235, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "1425191/22391082 - 214720*sqrt(5)/11195541",
+      "B": "1",
+      "z": "-1/(85184*(3969*sqrt(5) + 8875)**3)",
+      "K": "sqrt(235)/(235*sqrt(1/(85184*(3969*sqrt(5) + 8875)**3) + 1))"
+    },
+    "table": 6,
+    "nu": "235",
+    "source_X_latex": "\\frac{-1}{2^{12}\\cdot 3^{3}\\cdot 11^{3}\\cdot(8875+3969\\sqrt{5})^{3}}",
+    "source_lambda_latex": "\\frac{1425191-429440\\sqrt{5}}{2\\cdot 3^{2}\\cdot 7\\cdot 19\\cdot 47\\cdot 199}",
+    "asymptotic_digits_per_step": 17.677949710658375
+  },
+  {
+    "id": "PI-HYP-063",
+    "name": "Ramanujan-type level 1, nu=267, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "2012743871/51659265306 - 33230537000*sqrt(89)/16091861142819",
+      "B": "1",
+      "z": "-1728/(1043201781864732672000*sqrt(89) + 9841545927039744000000)",
+      "K": "sqrt(267)/(267*sqrt(1728/(1043201781864732672000*sqrt(89) + 9841545927039744000000) + 1))"
+    },
+    "table": 6,
+    "nu": "267",
+    "source_X_latex": "\\frac{-1}{2^{14}\\cdot 3^{3}\\cdot 5^{3}\\cdot(177979346192125+18865772964857\\sqrt{89})}",
+    "source_lambda_latex": "\\frac{1253939431633-66461074000\\sqrt{89}}{2\\cdot 3\\cdot 7\\cdot 11\\cdot 71\\cdot 89\\cdot 167\\cdot 251\\cdot 263}",
+    "asymptotic_digits_per_step": 19.056549581038695
+  },
+  {
+    "id": "PI-HYP-064",
+    "name": "Ramanujan-type level 1, nu=403, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/6",
+        "1/2",
+        "5/6"
+      ],
+      "A": "1446799721/16000134966 - 5018744000*sqrt(13)/242668713651",
+      "B": "1",
+      "z": "-1/(8000*(2809615 + 779247*sqrt(13))**3)",
+      "K": "sqrt(403)/(403*sqrt(1/(8000*(2809615 + 779247*sqrt(13))**3) + 1))"
+    },
+    "table": 6,
+    "nu": "403",
+    "source_X_latex": "\\frac{-1}{2^{12}\\cdot 3^{3}\\cdot 5^{3}\\cdot(2809615+779247\\sqrt{13})^{3}}",
+    "source_lambda_latex": "\\frac{131658774611-30112464000\\sqrt{13}}{2\\cdot 3^{2}\\cdot 7\\cdot 13\\cdot 23\\cdot 31\\cdot 43\\cdot 79\\cdot 367}",
+    "asymptotic_digits_per_step": 24.152120415947646
+  },
+  {
+    "id": "PI-HYP-065",
+    "name": "Ramanujan-type level 2, nu=2, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "1/7",
+      "B": "1",
+      "z": "32/81",
+      "K": "9/14"
+    },
+    "table": 7,
+    "nu": "2",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{4}}",
+    "source_lambda_latex": "\\frac{1}{7}",
+    "asymptotic_digits_per_step": 0.4033350405587438
+  },
+  {
+    "id": "PI-HYP-066",
+    "name": "Ramanujan-type level 2, nu=4, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "6/35 - 3*sqrt(2)/70",
+      "B": "1",
+      "z": "256/(3656 + 2600*sqrt(2))",
+      "K": "sqrt(2)/(4*sqrt(1 - 256/(3656 + 2600*sqrt(2))))"
+    },
+    "table": 7,
+    "nu": "4",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot(457+325\\sqrt{2})}",
+    "source_lambda_latex": "\\frac{12-3\\sqrt{2}}{2\\cdot 5\\cdot 7}",
+    "asymptotic_digits_per_step": 1.4570390700926046
+  },
+  {
+    "id": "PI-HYP-067",
+    "name": "Ramanujan-type level 2, nu=6, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "14/115 - 2*sqrt(3)/115",
+      "B": "1",
+      "z": "128/(9*(25 + 17*sqrt(3))**2)",
+      "K": "sqrt(3)/(6*sqrt(1 - 128/(9*(25 + 17*sqrt(3))**2)))"
+    },
+    "table": 7,
+    "nu": "6",
+    "source_X_latex": "\\frac{1}{2\\cdot 3^{2}\\cdot(25+17\\sqrt{3})^{2}}",
+    "source_lambda_latex": "\\frac{14-2\\sqrt{3}}{5\\cdot 23}",
+    "asymptotic_digits_per_step": 2.318946370068294
+  },
+  {
+    "id": "PI-HYP-068",
+    "name": "Ramanujan-type level 2, nu=8, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "626/4991 - 162*sqrt(2)/4991",
+      "B": "1",
+      "z": "256/(143208 + 101574*sqrt(2))",
+      "K": "1/(4*sqrt(1 - 256/(143208 + 101574*sqrt(2))))"
+    },
+    "table": 7,
+    "nu": "8",
+    "source_X_latex": "\\frac{1}{2\\cdot 3^{4}\\cdot(884+627\\sqrt{2})}",
+    "source_lambda_latex": "\\frac{626-162\\sqrt{2}}{7\\cdot 23\\cdot 31}",
+    "asymptotic_digits_per_step": 3.04942295607233
+  },
+  {
+    "id": "PI-HYP-069",
+    "name": "Ramanujan-type level 2, nu=14, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "4528/50995 - 552*sqrt(7)/50995",
+      "B": "1",
+      "z": "512/(81*(119*sqrt(7) + 325)**2)",
+      "K": "sqrt(7)/(14*sqrt(1 - 512/(81*(119*sqrt(7) + 325)**2)))"
+    },
+    "table": 7,
+    "nu": "14",
+    "source_X_latex": "\\frac{2}{3^{4}\\cdot(325+119\\sqrt{7})^{2}}",
+    "source_lambda_latex": "\\frac{4528-552\\sqrt{7}}{5\\cdot 7\\cdot 31\\cdot 47}",
+    "asymptotic_digits_per_step": 4.811363812671215
+  },
+  {
+    "id": "PI-HYP-070",
+    "name": "Ramanujan-type level 2, nu=17, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "31/208 - 81*sqrt(17)/3536",
+      "B": "1",
+      "z": "1/(81*(4 + sqrt(17))**4)",
+      "K": "sqrt(34)/(34*sqrt(1 - 1/(81*(4 + sqrt(17))**4)))"
+    },
+    "table": 7,
+    "nu": "17",
+    "source_X_latex": "\\frac{1}{2^{8}\\cdot 3^{4}\\cdot(4+\\sqrt{17})^{4}}",
+    "source_lambda_latex": "\\frac{527-81\\sqrt{17}}{2^{4}\\cdot 13\\cdot 17}",
+    "asymptotic_digits_per_step": 5.547373420674654
+  },
+  {
+    "id": "PI-HYP-071",
+    "name": "Ramanujan-type level 2, nu=21, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "13/140 - sqrt(6)/56",
+      "B": "1",
+      "z": "(8*sqrt(6) + 21)**(-4)",
+      "K": "sqrt(42)/(42*sqrt(1 - 1/(8*sqrt(6) + 21)**4))"
+    },
+    "table": 7,
+    "nu": "21",
+    "source_X_latex": "\\frac{1}{2^{8}\\cdot(21+8\\sqrt{6})^{4}}",
+    "source_lambda_latex": "\\frac{26-5\\sqrt{6}}{2^{3}\\cdot 5\\cdot 7}",
+    "asymptotic_digits_per_step": 6.433929463936634
+  },
+  {
+    "id": "PI-HYP-072",
+    "name": "Ramanujan-type level 2, nu=39, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "5983/83720 - 2097*sqrt(2)/83720",
+      "B": "1",
+      "z": "1/(9*(52*sqrt(2) + 75)**4)",
+      "K": "sqrt(78)/(78*sqrt(1 - 1/(9*(52*sqrt(2) + 75)**4)))"
+    },
+    "table": 7,
+    "nu": "39",
+    "source_X_latex": "\\frac{1}{2^{8}\\cdot 3^{2}\\cdot(75+52\\sqrt{2})^{4}}",
+    "source_lambda_latex": "\\frac{5983-2097\\sqrt{2}}{2^{3}\\cdot 5\\cdot 7\\cdot 13\\cdot 23}",
+    "asymptotic_digits_per_step": 9.64160572353187
+  },
+  {
+    "id": "PI-HYP-073",
+    "name": "Ramanujan-type level 2, nu=41, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "79/592 - 1863*sqrt(41)/121360",
+      "B": "1",
+      "z": "1/(81*(51 + 8*sqrt(41))**4)",
+      "K": "sqrt(82)/(82*sqrt(1 - 1/(81*(51 + 8*sqrt(41))**4)))"
+    },
+    "table": 7,
+    "nu": "41",
+    "source_X_latex": "\\frac{1}{2^{8}\\cdot 3^{4}\\cdot(51+8\\sqrt{41})^{4}}",
+    "source_lambda_latex": "\\frac{16195-1863\\sqrt{41}}{2^{4}\\cdot 5\\cdot 37\\cdot 41}",
+    "asymptotic_digits_per_step": 9.946713392113624
+  },
+  {
+    "id": "PI-HYP-074",
+    "name": "Ramanujan-type level 2, nu=51, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "10753/171080 - 2763*sqrt(17)/363545",
+      "B": "1",
+      "z": "1/(9*(200 + 49*sqrt(17))**4)",
+      "K": "sqrt(102)/(102*sqrt(1 - 1/(9*(200 + 49*sqrt(17))**4)))"
+    },
+    "table": 7,
+    "nu": "51",
+    "source_X_latex": "\\frac{1}{2^{8}\\cdot 3^{2}\\cdot(200+49\\sqrt{17})^{4}}",
+    "source_lambda_latex": "\\frac{182801-22104\\sqrt{17}}{2^{3}\\cdot 5\\cdot 7\\cdot 13\\cdot 17\\cdot 47}",
+    "asymptotic_digits_per_step": 11.371285758099024
+  },
+  {
+    "id": "PI-HYP-075",
+    "name": "Ramanujan-type level 2, nu=65, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "9887/123830 - 5184*sqrt(65)/804895",
+      "B": "1",
+      "z": "1/(81*(40*sqrt(65) + 323)**4)",
+      "K": "sqrt(130)/(130*sqrt(1 - 1/(81*(40*sqrt(65) + 323)**4)))"
+    },
+    "table": 7,
+    "nu": "65",
+    "source_X_latex": "\\frac{1}{2^{8}\\cdot 3^{4}\\cdot(323+40\\sqrt{65})^{4}}",
+    "source_lambda_latex": "\\frac{128531-10368\\sqrt{65}}{2\\cdot 5\\cdot 7\\cdot 13\\cdot 29\\cdot 61}",
+    "asymptotic_digits_per_step": 13.148043927056497
+  },
+  {
+    "id": "PI-HYP-076",
+    "name": "Ramanujan-type level 2, nu=95, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "50572309/741263320 - 23655969*sqrt(2)/741263320",
+      "B": "1",
+      "z": "1/(29241*(340*sqrt(2) + 481)**4)",
+      "K": "sqrt(190)/(190*sqrt(1 - 1/(29241*(340*sqrt(2) + 481)**4)))"
+    },
+    "table": 7,
+    "nu": "95",
+    "source_X_latex": "\\frac{1}{2^{8}\\cdot 3^{4}\\cdot 19^{2}\\cdot(481+340\\sqrt{2})^{4}}",
+    "source_lambda_latex": "\\frac{50572309-23655969\\sqrt{2}}{2^{3}\\cdot 5\\cdot 7\\cdot 23\\cdot 31\\cdot 47\\cdot 79}",
+    "asymptotic_digits_per_step": 16.39839021224319
+  },
+  {
+    "id": "PI-HYP-077",
+    "name": "Ramanujan-type level 2, nu=7, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "8/65",
+      "B": "1",
+      "z": "-256/3969",
+      "K": "9*sqrt(7)/65"
+    },
+    "table": 8,
+    "nu": "7",
+    "source_X_latex": "\\frac{-1}{3^{4}\\cdot 7^{2}}",
+    "source_lambda_latex": "\\frac{8}{65}",
+    "asymptotic_digits_per_step": 1.1904411335953138
+  },
+  {
+    "id": "PI-HYP-078",
+    "name": "Ramanujan-type level 2, nu=4, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "162*sqrt(2)/4991 + 626/4991",
+      "B": "1",
+      "z": "-256/(-143208 + 101574*sqrt(2))",
+      "K": "1/(2*sqrt(256/(-143208 + 101574*sqrt(2)) + 1))"
+    },
+    "table": 8,
+    "nu": "4",
+    "source_X_latex": "\\frac{-1}{2\\cdot 3^{4}\\cdot(627\\sqrt{2}-884)}",
+    "source_lambda_latex": "\\frac{626+162\\sqrt{2}}{7\\cdot 23\\cdot 31}",
+    "asymptotic_digits_per_step": 0.23454929811024103
+  },
+  {
+    "id": "PI-HYP-079",
+    "name": "Ramanujan-type level 2, nu=15, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "164/1015 - 36*sqrt(5)/1015",
+      "B": "1",
+      "z": "-4096/(9*(5*sqrt(5) + 13)**4)",
+      "K": "sqrt(15)/(15*sqrt(4096/(9*(5*sqrt(5) + 13)**4) + 1))"
+    },
+    "table": 8,
+    "nu": "15",
+    "source_X_latex": "\\frac{-2^{4}}{3^{2}\\cdot(13+5\\sqrt{5})^{4}}",
+    "source_lambda_latex": "\\frac{164-36\\sqrt{5}}{5\\cdot 7\\cdot 29}",
+    "asymptotic_digits_per_step": 2.8757321661359585
+  },
+  {
+    "id": "PI-HYP-080",
+    "name": "Ramanujan-type level 2, nu=17, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "3/20 - 3*sqrt(17)/170",
+      "B": "1",
+      "z": "-256/(210944 + 51200*sqrt(17))",
+      "K": "sqrt(17)/(17*sqrt(256/(210944 + 51200*sqrt(17)) + 1))"
+    },
+    "table": 8,
+    "nu": "17",
+    "source_X_latex": "\\frac{-1}{2^{11}\\cdot(103+25\\sqrt{17})}",
+    "source_lambda_latex": "\\frac{51-6\\sqrt{17}}{2^{2}\\cdot 5\\cdot 17}",
+    "asymptotic_digits_per_step": 3.217120860511808
+  },
+  {
+    "id": "PI-HYP-081",
+    "name": "Ramanujan-type level 2, nu=21, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "53/364 - 4*sqrt(3)/91",
+      "B": "1",
+      "z": "-4/(9*(1 + sqrt(3))**8)",
+      "K": "sqrt(21)/(21*sqrt(4/(9*(1 + sqrt(3))**8) + 1))"
+    },
+    "table": 8,
+    "nu": "21",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{2}\\cdot(1+\\sqrt{3})^{8}}",
+    "source_lambda_latex": "\\frac{53-16\\sqrt{3}}{2^{2}\\cdot 7\\cdot 13}",
+    "asymptotic_digits_per_step": 3.844092690900725
+  },
+  {
+    "id": "PI-HYP-082",
+    "name": "Ramanujan-type level 2, nu=33, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "73/620 - 37*sqrt(33)/3410",
+      "B": "1",
+      "z": "-1/(36*(13*sqrt(11) + 25*sqrt(3))**2)",
+      "K": "sqrt(33)/(33*sqrt(1/(36*(13*sqrt(11) + 25*sqrt(3))**2) + 1))"
+    },
+    "table": 8,
+    "nu": "33",
+    "source_X_latex": "\\frac{-1}{2^{10}\\cdot 3^{2}\\cdot(25\\sqrt{3}+13\\sqrt{11})^{2}}",
+    "source_lambda_latex": "\\frac{803-74\\sqrt{33}}{2^{2}\\cdot 5\\cdot 11\\cdot 31}",
+    "asymptotic_digits_per_step": 5.4295048165332735
+  },
+  {
+    "id": "PI-HYP-083",
+    "name": "Ramanujan-type level 2, nu=45, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "1371/9620 - 132*sqrt(3)/2405",
+      "B": "1",
+      "z": "-1/(4*(17 + 10*sqrt(3))**4)",
+      "K": "sqrt(5)/(15*sqrt(1/(4*(17 + 10*sqrt(3))**4) + 1))"
+    },
+    "table": 8,
+    "nu": "45",
+    "source_X_latex": "\\frac{-1}{2^{10}\\cdot(17+10\\sqrt{3})^{4}}",
+    "source_lambda_latex": "\\frac{1371-528\\sqrt{3}}{2^{2}\\cdot 5\\cdot 13\\cdot 37}",
+    "asymptotic_digits_per_step": 6.74427482514824
+  },
+  {
+    "id": "PI-HYP-084",
+    "name": "Ramanujan-type level 2, nu=49, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "773/5828 - 48*sqrt(7)/1457",
+      "B": "1",
+      "z": "-sqrt(7)/(9072*(3*sqrt(7) + 8)**3)",
+      "K": "1/(7*sqrt(sqrt(7)/(9072*(3*sqrt(7) + 8)**3) + 1))"
+    },
+    "table": 8,
+    "nu": "49",
+    "source_X_latex": "\\frac{-1}{2^{12}\\cdot 3^{4}\\cdot 7^{1/2}\\cdot(8+3\\sqrt{7})^{3}}",
+    "source_lambda_latex": "\\frac{773-192\\sqrt{7}}{2^{2}\\cdot 31\\cdot 47}",
+    "asymptotic_digits_per_step": 7.142394498869939
+  },
+  {
+    "id": "PI-HYP-085",
+    "name": "Ramanujan-type level 2, nu=57, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "157/1820 - 101*sqrt(57)/17290",
+      "B": "1",
+      "z": "-1/(36*(425*sqrt(3) + 169*sqrt(19))**2)",
+      "K": "sqrt(57)/(57*sqrt(1/(36*(425*sqrt(3) + 169*sqrt(19))**2) + 1))"
+    },
+    "table": 8,
+    "nu": "57",
+    "source_X_latex": "\\frac{-1}{2^{10}\\cdot 3^{2}\\cdot(169\\sqrt{19}+425\\sqrt{3})^{2}}",
+    "source_lambda_latex": "\\frac{2983-202\\sqrt{57}}{2^{2}\\cdot 5\\cdot 7\\cdot 13\\cdot 19}",
+    "asymptotic_digits_per_step": 7.892575611332987
+  },
+  {
+    "id": "PI-HYP-086",
+    "name": "Ramanujan-type level 2, nu=73, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "4511/32660 - 14073*sqrt(73)/1192090",
+      "B": "1",
+      "z": "-256/(227094534144 + 26579404800*sqrt(73))",
+      "K": "sqrt(73)/(73*sqrt(256/(227094534144 + 26579404800*sqrt(73)) + 1))"
+    },
+    "table": 8,
+    "nu": "73",
+    "source_X_latex": "\\frac{-1}{2^{11}\\cdot 3^{4}\\cdot(1368963+160225\\sqrt{73})}",
+    "source_lambda_latex": "\\frac{329303-28146\\sqrt{73}}{2^{2}\\cdot 5\\cdot 23\\cdot 71\\cdot 73}",
+    "asymptotic_digits_per_step": 9.248996711836076
+  },
+  {
+    "id": "PI-HYP-087",
+    "name": "Ramanujan-type level 2, nu=85, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "1531/13780 - 7614*sqrt(17)/409955",
+      "B": "1",
+      "z": "-1/(324*(41 + 10*sqrt(17))**4)",
+      "K": "sqrt(85)/(85*sqrt(1/(324*(41 + 10*sqrt(17))**4) + 1))"
+    },
+    "table": 8,
+    "nu": "85",
+    "source_X_latex": "\\frac{-1}{2^{10}\\cdot 3^{4}\\cdot(41+10\\sqrt{17})^{4}}",
+    "source_lambda_latex": "\\frac{182189-30456\\sqrt{17}}{2^{2}\\cdot 5\\cdot 7\\cdot 13\\cdot 17\\cdot 53}",
+    "asymptotic_digits_per_step": 10.17068848540027
+  },
+  {
+    "id": "PI-HYP-088",
+    "name": "Ramanujan-type level 2, nu=93, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "17551/264740 - 1272*sqrt(3)/66185",
+      "B": "1",
+      "z": "-1/(36*(57*sqrt(3) + 100)**4)",
+      "K": "sqrt(93)/(93*sqrt(1/(36*(57*sqrt(3) + 100)**4) + 1))"
+    },
+    "table": 8,
+    "nu": "93",
+    "source_X_latex": "\\frac{-1}{2^{10}\\cdot 3^{2}\\cdot(100+57\\sqrt{3})^{4}}",
+    "source_lambda_latex": "\\frac{17551-5088\\sqrt{3}}{2^{2}\\cdot 5\\cdot 7\\cdot 31\\cdot 61}",
+    "asymptotic_digits_per_step": 10.749329097692675
+  },
+  {
+    "id": "PI-HYP-089",
+    "name": "Ramanujan-type level 2, nu=97, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "9331/74260 - 34131*sqrt(97)/3601610",
+      "B": "1",
+      "z": "-256/(13693633542144 + 1390377830400*sqrt(97))",
+      "K": "sqrt(97)/(97*sqrt(256/(13693633542144 + 1390377830400*sqrt(97)) + 1))"
+    },
+    "table": 8,
+    "nu": "97",
+    "source_X_latex": "\\frac{-1}{2^{11}\\cdot 3^{4}\\cdot(82547463+8381425\\sqrt{97})}",
+    "source_lambda_latex": "\\frac{905107-68262\\sqrt{97}}{2^{2}\\cdot 5\\cdot 47\\cdot 79\\cdot 97}",
+    "asymptotic_digits_per_step": 11.029308731807843
+  },
+  {
+    "id": "PI-HYP-090",
+    "name": "Ramanujan-type level 2, nu=133, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "102157/862540 - 17076*sqrt(19)/819413",
+      "B": "1",
+      "z": "-1/(324*(58*sqrt(19) + 253)**4)",
+      "K": "sqrt(133)/(133*sqrt(1/(324*(58*sqrt(19) + 253)**4) + 1))"
+    },
+    "table": 8,
+    "nu": "133",
+    "source_X_latex": "\\frac{-1}{2^{10}\\cdot 3^{4}\\cdot(253+58\\sqrt{19})^{4}}",
+    "source_lambda_latex": "\\frac{1940983-341520\\sqrt{19}}{2^{2}\\cdot 5\\cdot 7\\cdot 19\\cdot 61\\cdot 101}",
+    "asymptotic_digits_per_step": 13.326515738057887
+  },
+  {
+    "id": "PI-HYP-091",
+    "name": "Ramanujan-type level 2, nu=177, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "3562829/74444860 - 3950637*sqrt(177)/2196123370",
+      "B": "1",
+      "z": "-1/(36*(807599*sqrt(59) + 3581475*sqrt(3))**2)",
+      "K": "sqrt(177)/(177*sqrt(1/(36*(807599*sqrt(59) + 3581475*sqrt(3))**2) + 1))"
+    },
+    "table": 8,
+    "nu": "177",
+    "source_X_latex": "\\frac{-1}{2^{10}\\cdot 3^{2}\\cdot(3581475\\sqrt{3}+807599\\sqrt{59})^{2}}",
+    "source_lambda_latex": "\\frac{210206911-7901274\\sqrt{177}}{2^{2}\\cdot 5\\cdot 7\\cdot 53\\cdot 59\\cdot 79\\cdot 127}",
+    "asymptotic_digits_per_step": 15.74360682175993
+  },
+  {
+    "id": "PI-HYP-092",
+    "name": "Ramanujan-type level 2, nu=193, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "1389217/10776220 - 7934721*sqrt(193)/1039905230",
+      "B": "1",
+      "z": "-256/(4502897701517113344 + 324125668956211200*sqrt(193))",
+      "K": "sqrt(193)/(193*sqrt(256/(4502897701517113344 + 324125668956211200*sqrt(193)) + 1))"
+    },
+    "table": 8,
+    "nu": "193",
+    "source_X_latex": "\\frac{-1}{2^{11}\\cdot 3^{4}\\cdot(27144203929863+1953882553025\\sqrt{193})}",
+    "source_lambda_latex": "\\frac{268118881-15869442\\sqrt{193}}{2^{2}\\cdot 5\\cdot 7\\cdot 13\\cdot 31\\cdot 191\\cdot 193}",
+    "asymptotic_digits_per_step": 16.546282110965677
+  },
+  {
+    "id": "PI-HYP-093",
+    "name": "Ramanujan-type level 2, nu=253, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "A": "7152017/57366140 - 995652*sqrt(11)/31551377",
+      "B": "1",
+      "z": "-1/(777924*(1121 + 338*sqrt(11))**4)",
+      "K": "sqrt(253)/(253*sqrt(1/(777924*(1121 + 338*sqrt(11))**4) + 1))"
+    },
+    "table": 8,
+    "nu": "253",
+    "source_X_latex": "\\frac{-1}{2^{10}\\cdot 3^{4}\\cdot 7^{4}\\cdot(1121+338\\sqrt{11})^{4}}",
+    "source_lambda_latex": "\\frac{78672187-19913040\\sqrt{11}}{2^{2}\\cdot 5\\cdot 11\\cdot 13\\cdot 23\\cdot 53\\cdot 181}",
+    "asymptotic_digits_per_step": 19.293494463886606
+  },
+  {
+    "id": "PI-HYP-094",
+    "name": "Ramanujan-type level 3, nu=2, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "1/6",
+      "B": "1",
+      "z": "1/2",
+      "K": "sqrt(3)/2"
+    },
+    "table": 9,
+    "nu": "2",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}}",
+    "source_lambda_latex": "\\frac{1}{6}",
+    "asymptotic_digits_per_step": 0.3010299956639812
+  },
+  {
+    "id": "PI-HYP-095",
+    "name": "Ramanujan-type level 3, nu=3, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "5/22 - sqrt(3)/22",
+      "B": "1",
+      "z": "108/(288 + 168*sqrt(3))",
+      "K": "1/(2*sqrt(1 - 108/(288 + 168*sqrt(3))))"
+    },
+    "table": 9,
+    "nu": "3",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3\\cdot(7\\sqrt{3}+12)}=\\frac{1}{2\\cdot 3^{3/2}\\cdot(1+\\sqrt{3})^{4}}",
+    "source_lambda_latex": "\\frac{5-\\sqrt{3}}{2\\cdot 11}",
+    "asymptotic_digits_per_step": 0.7292432086512064
+  },
+  {
+    "id": "PI-HYP-096",
+    "name": "Ramanujan-type level 3, nu=6, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "33/230 - 3*sqrt(6)/230",
+      "B": "1",
+      "z": "27/(2*(13 + 7*sqrt(6))**2)",
+      "K": "sqrt(2)/(4*sqrt(1 - 27/(2*(13 + 7*sqrt(6))**2)))"
+    },
+    "table": 9,
+    "nu": "6",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot(13+7\\sqrt{6})^{2}}",
+    "source_lambda_latex": "\\frac{33-3\\sqrt{6}}{2\\cdot 5\\cdot 23}",
+    "asymptotic_digits_per_step": 1.8281379586432782
+  },
+  {
+    "id": "PI-HYP-097",
+    "name": "Ramanujan-type level 3, nu=7, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "1/6 - sqrt(7)/42",
+      "B": "1",
+      "z": "108/(7344 + 2808*sqrt(7))",
+      "K": "sqrt(21)/(14*sqrt(1 - 108/(7344 + 2808*sqrt(7))))"
+    },
+    "table": 9,
+    "nu": "7",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(34+13\\sqrt{7})}",
+    "source_lambda_latex": "\\frac{7-\\sqrt{7}}{2\\cdot 3\\cdot 7}",
+    "asymptotic_digits_per_step": 2.136052870323813
+  },
+  {
+    "id": "PI-HYP-098",
+    "name": "Ramanujan-type level 3, nu=8, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "29/138 - 3*sqrt(3)/46",
+      "B": "1",
+      "z": "108/(14310 + 8262*sqrt(3))",
+      "K": "sqrt(6)/(8*sqrt(1 - 108/(14310 + 8262*sqrt(3))))"
+    },
+    "table": 9,
+    "nu": "8",
+    "source_X_latex": "\\frac{1}{2\\cdot 3^{3}\\cdot(265+153\\sqrt{3})}",
+    "source_lambda_latex": "\\frac{29-9\\sqrt{3}}{2\\cdot 3\\cdot 23}",
+    "asymptotic_digits_per_step": 2.423248966068127
+  },
+  {
+    "id": "PI-HYP-099",
+    "name": "Ramanujan-type level 3, nu=10, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "11/90 - sqrt(10)/90",
+      "B": "1",
+      "z": "1/(2*(7*sqrt(2) + 5*sqrt(5))**2)",
+      "K": "sqrt(30)/(20*sqrt(1 - 1/(2*(7*sqrt(2) + 5*sqrt(5))**2)))"
+    },
+    "table": 9,
+    "nu": "10",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(5\\sqrt{5}+7\\sqrt{2})^{2}}",
+    "source_lambda_latex": "\\frac{11-\\sqrt{10}}{2\\cdot 3^{2}\\cdot 5}",
+    "asymptotic_digits_per_step": 2.948764402743258
+  },
+  {
+    "id": "PI-HYP-100",
+    "name": "Ramanujan-type level 3, nu=11, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "43/330 - 3*sqrt(3)/110",
+      "B": "1",
+      "z": "1/(2*(4 + 3*sqrt(3))**3)",
+      "K": "sqrt(33)/(22*sqrt(1 - 1/(2*(4 + 3*sqrt(3))**3)))"
+    },
+    "table": 9,
+    "nu": "11",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(3\\sqrt{3}+4)^{3}}",
+    "source_lambda_latex": "\\frac{43-9\\sqrt{3}}{2\\cdot 3\\cdot 5\\cdot 11}",
+    "asymptotic_digits_per_step": 3.1918484784291117
+  },
+  {
+    "id": "PI-HYP-101",
+    "name": "Ramanujan-type level 3, nu=13, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "10/51 - 22*sqrt(13)/663",
+      "B": "1",
+      "z": "16/(133 + 37*sqrt(13))**2",
+      "K": "sqrt(39)/(26*sqrt(1 - 16/(133 + 37*sqrt(13))**2))"
+    },
+    "table": 9,
+    "nu": "13",
+    "source_X_latex": "\\frac{4}{3^{3}\\cdot(37\\sqrt{13}+133)^{2}}",
+    "source_lambda_latex": "\\frac{130-22\\sqrt{13}}{3\\cdot 13\\cdot 17}",
+    "asymptotic_digits_per_step": 3.646966055540545
+  },
+  {
+    "id": "PI-HYP-102",
+    "name": "Ramanujan-type level 3, nu=14, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "151/1410 - 12*sqrt(21)/1645",
+      "B": "1",
+      "z": "1/(2*(11*sqrt(7) + 18*sqrt(3))**2)",
+      "K": "sqrt(42)/(28*sqrt(1 - 1/(2*(11*sqrt(7) + 18*sqrt(3))**2)))"
+    },
+    "table": 9,
+    "nu": "14",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(18\\sqrt{3}+11\\sqrt{7})^{2}}",
+    "source_lambda_latex": "\\frac{1057-72\\sqrt{21}}{2\\cdot 3\\cdot 5\\cdot 7\\cdot 47}",
+    "asymptotic_digits_per_step": 3.861379061593328
+  },
+  {
+    "id": "PI-HYP-103",
+    "name": "Ramanujan-type level 3, nu=16, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "8/45 - 2*sqrt(6)/45",
+      "B": "1",
+      "z": "108/(1001754 + 408969*sqrt(6))",
+      "K": "sqrt(3)/(8*sqrt(1 - 108/(1001754 + 408969*sqrt(6))))"
+    },
+    "table": 9,
+    "nu": "16",
+    "source_X_latex": "\\frac{1}{3^{3}\\cdot(37102+15147\\sqrt{6})}",
+    "source_lambda_latex": "\\frac{8-2\\sqrt{6}}{3^{2}\\cdot 5}",
+    "asymptotic_digits_per_step": 4.26836979018923
+  },
+  {
+    "id": "PI-HYP-104",
+    "name": "Ramanujan-type level 3, nu=19, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "49/510 - 73*sqrt(19)/9690",
+      "B": "1",
+      "z": "108/(3681504 + 845208*sqrt(19))",
+      "K": "sqrt(57)/(38*sqrt(1 - 108/(3681504 + 845208*sqrt(19))))"
+    },
+    "table": 9,
+    "nu": "19",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(17044+3913\\sqrt{19})}",
+    "source_lambda_latex": "\\frac{931-73\\sqrt{19}}{2\\cdot 3\\cdot 5\\cdot 17\\cdot 19}",
+    "asymptotic_digits_per_step": 4.833789106862248
+  },
+  {
+    "id": "PI-HYP-105",
+    "name": "Ramanujan-type level 3, nu=20, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "128/1065 - 12*sqrt(3)/355",
+      "B": "1",
+      "z": "8/(261*sqrt(3) + 455)**2",
+      "K": "sqrt(15)/(20*sqrt(1 - 8/(261*sqrt(3) + 455)**2))"
+    },
+    "table": 9,
+    "nu": "20",
+    "source_X_latex": "\\frac{2}{3^{3}\\cdot(455+261\\sqrt{3})^{2}}",
+    "source_lambda_latex": "\\frac{128-36\\sqrt{3}}{3\\cdot 5\\cdot 71}",
+    "asymptotic_digits_per_step": 5.012187081891361
+  },
+  {
+    "id": "PI-HYP-106",
+    "name": "Ramanujan-type level 3, nu=26, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "947/11730 - 188*sqrt(13)/25415",
+      "B": "1",
+      "z": "1/(2*(350 + 99*sqrt(13))**2)",
+      "K": "sqrt(78)/(52*sqrt(1 - 1/(2*(350 + 99*sqrt(13))**2)))"
+    },
+    "table": 9,
+    "nu": "26",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(99\\sqrt{13}+350)^{2}}",
+    "source_lambda_latex": "\\frac{12311-1128\\sqrt{13}}{2\\cdot 3\\cdot 5\\cdot 13\\cdot 17\\cdot 23}",
+    "asymptotic_digits_per_step": 5.999806872682832
+  },
+  {
+    "id": "PI-HYP-107",
+    "name": "Ramanujan-type level 3, nu=31, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "1007/13530 - 1877*sqrt(31)/419430",
+      "B": "1",
+      "z": "108/(295573104 + 53090856*sqrt(31))",
+      "K": "sqrt(93)/(62*sqrt(1 - 108/(295573104 + 53090856*sqrt(31))))"
+    },
+    "table": 9,
+    "nu": "31",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(1368394+245791\\sqrt{31})}",
+    "source_lambda_latex": "\\frac{31217-1877\\sqrt{31}}{2\\cdot 3\\cdot 5\\cdot 11\\cdot 31\\cdot 41}",
+    "asymptotic_digits_per_step": 6.738288984039497
+  },
+  {
+    "id": "PI-HYP-108",
+    "name": "Ramanujan-type level 3, nu=34, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "2033/28710 - 197*sqrt(34)/48807",
+      "B": "1",
+      "z": "1/(2*(938*sqrt(2) + 325*sqrt(17))**2)",
+      "K": "sqrt(102)/(68*sqrt(1 - 1/(2*(938*sqrt(2) + 325*sqrt(17))**2)))"
+    },
+    "table": 9,
+    "nu": "34",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot 3^{3}\\cdot(325\\sqrt{17}+938\\sqrt{2})^{2}}",
+    "source_lambda_latex": "\\frac{34561-1970\\sqrt{34}}{2\\cdot 3^{2}\\cdot 5\\cdot 11\\cdot 17\\cdot 29}",
+    "asymptotic_digits_per_step": 7.152926738662819
+  },
+  {
+    "id": "PI-HYP-109",
+    "name": "Ramanujan-type level 3, nu=59, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "5472653/101652870 - 351123*sqrt(3)/33884290",
+      "B": "1",
+      "z": "1/(2*(892 + 525*sqrt(3))**3)",
+      "K": "sqrt(177)/(118*sqrt(1 - 1/(2*(892 + 525*sqrt(3))**3)))"
+    },
+    "table": 9,
+    "nu": "59",
+    "source_X_latex": "\\frac{1}{{2^{3}\\cdot 3^{3}\\cdot(892+525\\sqrt{3})^{3}}}",
+    "source_lambda_latex": "\\frac{5472653-1053369\\sqrt{3}}{2\\cdot 3\\cdot 5\\cdot 11\\cdot 23\\cdot 59\\cdot 227}",
+    "asymptotic_digits_per_step": 10.067807435908684
+  },
+  {
+    "id": "PI-HYP-110",
+    "name": "Ramanujan-type level 3, nu=9, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "1/5",
+      "B": "1",
+      "z": "-9/16",
+      "K": "4*sqrt(3)/15"
+    },
+    "table": 10,
+    "nu": "9",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3}",
+    "source_lambda_latex": "\\frac{1}{5}",
+    "asymptotic_digits_per_step": 0.24987747321659987
+  },
+  {
+    "id": "PI-HYP-111",
+    "name": "Ramanujan-type level 3, nu=17, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "7/51",
+      "B": "1",
+      "z": "-1/16",
+      "K": "4*sqrt(3)/17"
+    },
+    "table": 10,
+    "nu": "17",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}}",
+    "source_lambda_latex": "\\frac{7}{3\\cdot 17}",
+    "asymptotic_digits_per_step": 1.2041199826559248
+  },
+  {
+    "id": "PI-HYP-112",
+    "name": "Ramanujan-type level 3, nu=25, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "1/9",
+      "B": "1",
+      "z": "-1/80",
+      "K": "4*sqrt(15)/45"
+    },
+    "table": 10,
+    "nu": "25",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}\\cdot 5}",
+    "source_lambda_latex": "\\frac{1}{3^{2}}",
+    "asymptotic_digits_per_step": 1.9030899869919435
+  },
+  {
+    "id": "PI-HYP-113",
+    "name": "Ramanujan-type level 3, nu=41, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "53/615",
+      "B": "1",
+      "z": "-1/1024",
+      "K": "32*sqrt(3)/205"
+    },
+    "table": 10,
+    "nu": "41",
+    "source_X_latex": "\\frac{-1}{2^{12}\\cdot 3^{3}}",
+    "source_lambda_latex": "\\frac{53}{3\\cdot 5\\cdot 41}",
+    "asymptotic_digits_per_step": 3.010299956639812
+  },
+  {
+    "id": "PI-HYP-114",
+    "name": "Ramanujan-type level 3, nu=49, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "13/165",
+      "B": "1",
+      "z": "-1/3024",
+      "K": "36*sqrt(7)/385"
+    },
+    "table": 10,
+    "nu": "49",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{6}\\cdot 7}",
+    "source_lambda_latex": "\\frac{13}{3\\cdot 5\\cdot 11}",
+    "asymptotic_digits_per_step": 3.480581786829169
+  },
+  {
+    "id": "PI-HYP-115",
+    "name": "Ramanujan-type level 3, nu=89, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "827/14151",
+      "B": "1",
+      "z": "-1/250000",
+      "K": "500*sqrt(3)/4717"
+    },
+    "table": 10,
+    "nu": "89",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}\\cdot 5^{6}}",
+    "source_lambda_latex": "\\frac{827}{3\\cdot 53\\cdot 89}",
+    "asymptotic_digits_per_step": 5.3979400086720375
+  },
+  {
+    "id": "PI-HYP-116",
+    "name": "Ramanujan-type level 3, nu=11, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "3*sqrt(3)/110 + 43/330",
+      "B": "1",
+      "z": "-1/(2*(-4 + 3*sqrt(3))**3)",
+      "K": "sqrt(33)/(11*sqrt(1/(2*(-4 + 3*sqrt(3))**3) + 1))"
+    },
+    "table": 10,
+    "nu": "11",
+    "source_X_latex": "\\frac{-1}{2^{3}\\cdot 3^{3}\\cdot(3\\sqrt{3}-4)^{3}}",
+    "source_lambda_latex": "\\frac{43+9\\sqrt{3}}{2\\cdot 3\\cdot 5\\cdot 11}",
+    "asymptotic_digits_per_step": 0.5343895683735258
+  },
+  {
+    "id": "PI-HYP-117",
+    "name": "Ramanujan-type level 3, nu=13, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "2/9 - 2*sqrt(13)/117",
+      "B": "1",
+      "z": "-216/(621 + 189*sqrt(13))",
+      "K": "sqrt(39)/(13*sqrt(216/(621 + 189*sqrt(13)) + 1))"
+    },
+    "table": 10,
+    "nu": "13",
+    "source_X_latex": "\\frac{-2}{3^{3}\\cdot(23+7\\sqrt{13})}",
+    "source_lambda_latex": "\\frac{26-2\\sqrt{13}}{3^{2}\\cdot 13}",
+    "asymptotic_digits_per_step": 0.780307039191841
+  },
+  {
+    "id": "PI-HYP-118",
+    "name": "Ramanujan-type level 3, nu=19, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "73*sqrt(19)/9690 + 49/510",
+      "B": "1",
+      "z": "-108/(-3681504 + 845208*sqrt(19))",
+      "K": "sqrt(57)/(19*sqrt(108/(-3681504 + 845208*sqrt(19)) + 1))"
+    },
+    "table": 10,
+    "nu": "19",
+    "source_X_latex": "\\frac{-1}{2^{3}\\cdot 3^{3}\\cdot(3913\\sqrt{19}-17044)}",
+    "source_lambda_latex": "\\frac{931+73\\sqrt{19}}{2\\cdot 3\\cdot 5\\cdot 17\\cdot 19}",
+    "asymptotic_digits_per_step": 1.3934546746408145
+  },
+  {
+    "id": "PI-HYP-119",
+    "name": "Ramanujan-type level 3, nu=31, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "1877*sqrt(31)/419430 + 1007/13530",
+      "B": "1",
+      "z": "-108/(-295573104 + 53090856*sqrt(31))",
+      "K": "sqrt(93)/(31*sqrt(108/(-295573104 + 53090856*sqrt(31)) + 1))"
+    },
+    "table": 10,
+    "nu": "31",
+    "source_X_latex": "\\frac{-1}{2^{3}\\cdot 3^{3}\\cdot(245791\\sqrt{31}-1368394)}",
+    "source_lambda_latex": "\\frac{31217+1877\\sqrt{31}}{2\\cdot 3\\cdot 5\\cdot 11\\cdot 31\\cdot 41}",
+    "asymptotic_digits_per_step": 2.3516823257815402
+  },
+  {
+    "id": "PI-HYP-120",
+    "name": "Ramanujan-type level 3, nu=33, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "96/493 - 93*sqrt(33)/5423",
+      "B": "1",
+      "z": "-108/(2912*sqrt(33) + 16736)",
+      "K": "sqrt(11)/(11*sqrt(108/(2912*sqrt(33) + 16736) + 1))"
+    },
+    "table": 10,
+    "nu": "33",
+    "source_X_latex": "\\frac{-1}{2^{5}\\cdot(523+91\\sqrt{33})}",
+    "source_lambda_latex": "\\frac{1056-93\\sqrt{33}}{11\\cdot 17\\cdot 29}",
+    "asymptotic_digits_per_step": 2.4911562559596936
+  },
+  {
+    "id": "PI-HYP-121",
+    "name": "Ramanujan-type level 3, nu=59, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "351123*sqrt(3)/33884290 + 5472653/101652870",
+      "B": "1",
+      "z": "-1/(2*(-892 + 525*sqrt(3))**3)",
+      "K": "sqrt(177)/(59*sqrt(1/(2*(-892 + 525*sqrt(3))**3) + 1))"
+    },
+    "table": 10,
+    "nu": "59",
+    "source_X_latex": "\\frac{-1}{2^{3}\\cdot 3^{3}\\cdot(525\\sqrt{3}-892)^{3}}",
+    "source_lambda_latex": "\\frac{5472653+1053369\\sqrt{3}}{2\\cdot 3\\cdot 5\\cdot 11\\cdot 23\\cdot 59\\cdot 227}",
+    "asymptotic_digits_per_step": 4.017175606451268
+  },
+  {
+    "id": "PI-HYP-122",
+    "name": "Ramanujan-type level 3, nu=65, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "83/435 - 64*sqrt(13)/1885",
+      "B": "1",
+      "z": "-1/(16*(18 + 5*sqrt(13))**2)",
+      "K": "sqrt(195)/(65*sqrt(1/(16*(18 + 5*sqrt(13))**2) + 1))"
+    },
+    "table": 10,
+    "nu": "65",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}\\cdot(18+5\\sqrt{13})^{2}}",
+    "source_lambda_latex": "\\frac{1079-192\\sqrt{13}}{3\\cdot 5\\cdot 13\\cdot 29}",
+    "asymptotic_digits_per_step": 4.317394417348529
+  },
+  {
+    "id": "PI-HYP-123",
+    "name": "Ramanujan-type level 3, nu=73, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "37/207 - 202*sqrt(73)/15111",
+      "B": "1",
+      "z": "-108/(2687040 + 314496*sqrt(73))",
+      "K": "sqrt(219)/(73*sqrt(108/(2687040 + 314496*sqrt(73)) + 1))"
+    },
+    "table": 10,
+    "nu": "73",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}\\cdot(1555+182\\sqrt{73})}",
+    "source_lambda_latex": "\\frac{2701-202\\sqrt{73}}{3^{2}\\cdot 23\\cdot 73}",
+    "asymptotic_digits_per_step": 4.696881584025678
+  },
+  {
+    "id": "PI-HYP-124",
+    "name": "Ramanujan-type level 3, nu=97, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "16/99 - 103*sqrt(97)/9603",
+      "B": "1",
+      "z": "-108/(28651104 + 2909088*sqrt(97))",
+      "K": "sqrt(291)/(97*sqrt(108/(28651104 + 2909088*sqrt(97)) + 1))"
+    },
+    "table": 10,
+    "nu": "97",
+    "source_X_latex": "\\frac{-1}{2^{5}\\cdot 3^{3}\\cdot(33161+3367\\sqrt{97})}",
+    "source_lambda_latex": "\\frac{1552-103\\sqrt{97}}{3^{2}\\cdot 11\\cdot 97}",
+    "asymptotic_digits_per_step": 5.724748283726715
+  },
+  {
+    "id": "PI-HYP-125",
+    "name": "Ramanujan-type level 3, nu=121, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "8/45 - sqrt(33)/45",
+      "B": "1",
+      "z": "-108/(231165792 + 40240800*sqrt(33))",
+      "K": "sqrt(3)/(11*sqrt(108/(231165792 + 40240800*sqrt(33)) + 1))"
+    },
+    "table": 10,
+    "nu": "121",
+    "source_X_latex": "\\frac{-1}{2^{5}\\cdot 3^{3}\\cdot(267553+46575\\sqrt{33})}",
+    "source_lambda_latex": "\\frac{8-\\sqrt{33}}{3^{2}\\cdot 5}",
+    "asymptotic_digits_per_step": 6.631529811892072
+  },
+  {
+    "id": "PI-HYP-126",
+    "name": "Ramanujan-type level 3, nu=145, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "314/2115 - 523*sqrt(145)/61335",
+      "B": "1",
+      "z": "-1/(4*(247*sqrt(29) + 595*sqrt(5))**2)",
+      "K": "sqrt(435)/(145*sqrt(1/(4*(247*sqrt(29) + 595*sqrt(5))**2) + 1))"
+    },
+    "table": 10,
+    "nu": "145",
+    "source_X_latex": "\\frac{-1}{2^{4}\\cdot 3^{3}\\cdot(595\\sqrt{5}+247\\sqrt{29})^{2}}",
+    "source_lambda_latex": "\\frac{9106-523\\sqrt{145}}{3^{2}\\cdot 5\\cdot 29\\cdot 47}",
+    "asymptotic_digits_per_step": 7.452017909231504
+  },
+  {
+    "id": "PI-HYP-127",
+    "name": "Ramanujan-type level 3, nu=161, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "1009/5865 - 384*sqrt(21)/13685",
+      "B": "1",
+      "z": "-1/(16*(1196 + 261*sqrt(21))**2)",
+      "K": "sqrt(483)/(161*sqrt(1/(16*(1196 + 261*sqrt(21))**2) + 1))"
+    },
+    "table": 10,
+    "nu": "161",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}\\cdot(1196+261\\sqrt{21})^{2}}",
+    "source_lambda_latex": "\\frac{7063-1152\\sqrt{21}}{3\\cdot 5\\cdot 7\\cdot 17\\cdot 23}",
+    "asymptotic_digits_per_step": 7.961661308548782
+  },
+  {
+    "id": "PI-HYP-128",
+    "name": "Ramanujan-type level 3, nu=169, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "941/5865 - 64*sqrt(13)/1955",
+      "B": "1",
+      "z": "-108/(8697004992 + 2412115200*sqrt(13))",
+      "K": "sqrt(3)/(13*sqrt(108/(8697004992 + 2412115200*sqrt(13)) + 1))"
+    },
+    "table": 10,
+    "nu": "169",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{6}\\cdot(186407+51700\\sqrt{13})}",
+    "source_lambda_latex": "\\frac{941-192\\sqrt{13}}{3\\cdot 5\\cdot 17\\cdot 23}",
+    "asymptotic_digits_per_step": 8.206975960629507
+  },
+  {
+    "id": "PI-HYP-129",
+    "name": "Ramanujan-type level 3, nu=185, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "12079/91635 - 3392*sqrt(37)/226033",
+      "B": "1",
+      "z": "-1/(16*(2737 + 450*sqrt(37))**2)",
+      "K": "sqrt(555)/(185*sqrt(1/(16*(2737 + 450*sqrt(37))**2) + 1))"
+    },
+    "table": 10,
+    "nu": "185",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}\\cdot(2737+450\\sqrt{37})^{2}}",
+    "source_lambda_latex": "\\frac{446923-50880\\sqrt{37}}{3\\cdot 5\\cdot 37\\cdot 41\\cdot 149}",
+    "asymptotic_digits_per_step": 8.680768148059583
+  },
+  {
+    "id": "PI-HYP-130",
+    "name": "Ramanujan-type level 3, nu=209, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "5212/28545 - 3459*sqrt(57)/180785",
+      "B": "1",
+      "z": "-1/(25*sqrt(19) + 63*sqrt(3))**4",
+      "K": "sqrt(627)/(209*sqrt((25*sqrt(19) + 63*sqrt(3))**(-4) + 1))"
+    },
+    "table": 10,
+    "nu": "209",
+    "source_X_latex": "\\frac{-1}{2^{2}\\cdot 3^{3}\\cdot(63\\sqrt{3}+25\\sqrt{19})^{4}}",
+    "source_lambda_latex": "\\frac{99028-10377\\sqrt{57}}{3\\cdot 5\\cdot 11\\cdot 19\\cdot 173}",
+    "asymptotic_digits_per_step": 9.354556347729414
+  },
+  {
+    "id": "PI-HYP-131",
+    "name": "Ramanujan-type level 3, nu=241, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "22051/124785 - 273526*sqrt(241)/30073185",
+      "B": "1",
+      "z": "-108/(846681996096 + 54539581824*sqrt(241))",
+      "K": "sqrt(723)/(241*sqrt(108/(846681996096 + 54539581824*sqrt(241)) + 1))"
+    },
+    "table": 10,
+    "nu": "241",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot 3^{3}\\cdot(489978007+31562258\\sqrt{241})}",
+    "source_lambda_latex": "\\frac{5314291-273526\\sqrt{241}}{3^{2}\\cdot 5\\cdot 47\\cdot 59\\cdot 241}",
+    "asymptotic_digits_per_step": 10.19532656517943
+  },
+  {
+    "id": "PI-HYP-132",
+    "name": "Ramanujan-type level 3, nu=265, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "53662/498249 - 119771*sqrt(265)/26407197",
+      "B": "1",
+      "z": "-1/(500*(5551 + 341*sqrt(265))**2)",
+      "K": "sqrt(795)/(265*sqrt(1/(500*(5551 + 341*sqrt(265))**2) + 1))"
+    },
+    "table": 10,
+    "nu": "265",
+    "source_X_latex": "\\frac{-1}{2^{4}\\cdot 3^{3}\\cdot 5^{3}\\cdot(5551+341\\sqrt{265})^{2}}",
+    "source_lambda_latex": "\\frac{2844086-119771\\sqrt{265}}{3^{2}\\cdot 23\\cdot 29\\cdot 53\\cdot 83}",
+    "asymptotic_digits_per_step": 10.789778538978084
+  },
+  {
+    "id": "PI-HYP-133",
+    "name": "Ramanujan-type level 3, nu=409, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "A": "1094279/7115265 - 18207572*sqrt(409)/2910143385",
+      "B": "1",
+      "z": "-108/(4262681593092096 + 210776039405568*sqrt(409))",
+      "K": "sqrt(1227)/(409*sqrt(108/(4262681593092096 + 210776039405568*sqrt(409)) + 1))"
+    },
+    "table": 10,
+    "nu": "409",
+    "source_X_latex": "\\frac{-1}{2^{11}\\cdot 3^{3}\\cdot(77088425801+3811777333\\sqrt{409})}",
+    "source_lambda_latex": "\\frac{447560111-18207572\\sqrt{409}}{3^{2}\\cdot 5\\cdot 17\\cdot 71\\cdot 131\\cdot 409}",
+    "asymptotic_digits_per_step": 13.897289133807611
+  },
+  {
+    "id": "PI-HYP-134",
+    "name": "Ramanujan-type level 4, nu=2, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "2/7 - sqrt(2)/14",
+      "B": "1",
+      "z": "8/(1 + sqrt(2))**3",
+      "K": "sqrt(2)/(2*sqrt(1 - 8/(1 + sqrt(2))**3))"
+    },
+    "table": 11,
+    "nu": "2",
+    "source_X_latex": "\\frac{1}{2^{3}\\cdot(1+\\sqrt{2})^{3}}",
+    "source_lambda_latex": "\\frac{2}{7}-\\frac{\\sqrt{2}}{14}",
+    "asymptotic_digits_per_step": 0.24523706902164566
+  },
+  {
+    "id": "PI-HYP-135",
+    "name": "Ramanujan-type level 4, nu=4, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "2/7 - 2*sqrt(2)/21",
+      "B": "1",
+      "z": "16*sqrt(2)/(1 + sqrt(2))**6",
+      "K": "1/(2*sqrt(-16*sqrt(2)/(1 + sqrt(2))**6 + 1))"
+    },
+    "table": 11,
+    "nu": "4",
+    "source_X_latex": "\\frac{1}{2^{3/2}\\cdot(1+\\sqrt{2})^{6}}",
+    "source_lambda_latex": "\\frac{2}{7}-\\frac{2\\sqrt{2}}{21}",
+    "asymptotic_digits_per_step": 0.9420191315392631
+  },
+  {
+    "id": "PI-HYP-136",
+    "name": "Ramanujan-type level 4, nu=5, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - sqrt(5)/20",
+      "B": "1",
+      "z": "(2 + sqrt(5))**(-2)",
+      "K": "sqrt(5)/(5*sqrt(1 - 1/(2 + sqrt(5))**2))"
+    },
+    "table": 11,
+    "nu": "5",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot(2+\\sqrt{5})^{2}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{\\sqrt{5}}{20}",
+    "asymptotic_digits_per_step": 1.2539258414998724
+  },
+  {
+    "id": "PI-HYP-137",
+    "name": "Ramanujan-type level 4, nu=9, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - sqrt(3)/12",
+      "B": "1",
+      "z": "16/(1 + sqrt(3))**8",
+      "K": "1/(3*sqrt(1 - 16/(1 + sqrt(3))**8))"
+    },
+    "table": 11,
+    "nu": "9",
+    "source_X_latex": "\\frac{1}{2^{2}\\cdot(1+\\sqrt{3})^{8}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{\\sqrt{3}}{12}",
+    "asymptotic_digits_per_step": 2.2877901901334377
+  },
+  {
+    "id": "PI-HYP-138",
+    "name": "Ramanujan-type level 4, nu=13, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - 7*sqrt(13)/156",
+      "B": "1",
+      "z": "64/(3 + sqrt(13))**6",
+      "K": "sqrt(13)/(13*sqrt(1 - 64/(3 + sqrt(13))**6))"
+    },
+    "table": 11,
+    "nu": "13",
+    "source_X_latex": "\\frac{1}{(3+\\sqrt{13})^{6}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{7\\sqrt{13}}{156}",
+    "asymptotic_digits_per_step": 3.1132744346926047
+  },
+  {
+    "id": "PI-HYP-139",
+    "name": "Ramanujan-type level 4, nu=25, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - sqrt(5)/12",
+      "B": "1",
+      "z": "(2 + sqrt(5))**(-8)",
+      "K": "1/(5*sqrt(1 - 1/(2 + sqrt(5))**8))"
+    },
+    "table": 11,
+    "nu": "25",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot(2+\\sqrt{5})^{8}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{\\sqrt{5}}{12}",
+    "asymptotic_digits_per_step": 5.01570336599949
+  },
+  {
+    "id": "PI-HYP-140",
+    "name": "Ramanujan-type level 4, nu=37, positive",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - 101*sqrt(37)/3108",
+      "B": "1",
+      "z": "(6 + sqrt(37))**(-6)",
+      "K": "sqrt(37)/(37*sqrt(1 - 1/(6 + sqrt(37))**6))"
+    },
+    "table": 11,
+    "nu": "37",
+    "source_X_latex": "\\frac{1}{2^{6}\\cdot(6+\\sqrt{37})^{6}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{101\\sqrt{37}}{2^{2}\\cdot 3\\cdot 7\\cdot 37}",
+    "asymptotic_digits_per_step": 6.492997440728299
+  },
+  {
+    "id": "PI-HYP-141",
+    "name": "Ramanujan-type level 4, nu=2, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4",
+      "B": "1",
+      "z": "-1",
+      "K": "1/2"
+    },
+    "table": 11,
+    "nu": "2",
+    "source_X_latex": "\\frac{-1}{2^{6}}",
+    "source_lambda_latex": "\\frac{1}{4}",
+    "asymptotic_digits_per_step": 0
+  },
+  {
+    "id": "PI-HYP-142",
+    "name": "Ramanujan-type level 4, nu=4, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/6",
+      "B": "1",
+      "z": "-1/8",
+      "K": "sqrt(2)/3"
+    },
+    "table": 11,
+    "nu": "4",
+    "source_X_latex": "\\frac{-1}{2^{9}}",
+    "source_lambda_latex": "\\frac{1}{6}",
+    "asymptotic_digits_per_step": 0.9030899869919435
+  },
+  {
+    "id": "PI-HYP-143",
+    "name": "Ramanujan-type level 4, nu=3, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "10/33 - 2*sqrt(3)/33",
+      "B": "1",
+      "z": "-128/(1 + sqrt(3))**6",
+      "K": "sqrt(3)/(3*sqrt(128/(1 + sqrt(3))**6 + 1))"
+    },
+    "table": 11,
+    "nu": "3",
+    "source_X_latex": "\\frac{-2}{(1+\\sqrt{3})^{6}}",
+    "source_lambda_latex": "\\frac{10}{33}-\\frac{2\\sqrt{3}}{33}",
+    "asymptotic_digits_per_step": 0.5117226599441534
+  },
+  {
+    "id": "PI-HYP-144",
+    "name": "Ramanujan-type level 4, nu=6, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - sqrt(2)/12",
+      "B": "1",
+      "z": "-1/(1 + sqrt(2))**4",
+      "K": "sqrt(6)/(6*sqrt((1 + sqrt(2))**(-4) + 1))"
+    },
+    "table": 11,
+    "nu": "6",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot(1+\\sqrt{2})^{4}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{\\sqrt{2}}{12}",
+    "asymptotic_digits_per_step": 1.5311027413514524
+  },
+  {
+    "id": "PI-HYP-145",
+    "name": "Ramanujan-type level 4, nu=7, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "16/57 - 8*sqrt(7)/133",
+      "B": "1",
+      "z": "-128/(17*sqrt(7) + 45)**2",
+      "K": "sqrt(7)/(7*sqrt(128/(17*sqrt(7) + 45)**2 + 1))"
+    },
+    "table": 11,
+    "nu": "7",
+    "source_X_latex": "\\frac{-2}{(45+17\\sqrt{7})^{2}}",
+    "source_lambda_latex": "\\frac{16}{57}-\\frac{8\\sqrt{7}}{133}",
+    "asymptotic_digits_per_step": 1.8010605033443485
+  },
+  {
+    "id": "PI-HYP-146",
+    "name": "Ramanujan-type level 4, nu=8, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "3/14 - sqrt(2)/14",
+      "B": "1",
+      "z": "-1/(8*(1 + sqrt(2))**3)",
+      "K": "sqrt(2)/(4*sqrt(1/(8*(1 + sqrt(2))**3) + 1))"
+    },
+    "table": 11,
+    "nu": "8",
+    "source_X_latex": "\\frac{-1}{2^{9}\\cdot(1+\\sqrt{2})^{3}}",
+    "source_lambda_latex": "\\frac{3}{14}-\\frac{\\sqrt{2}}{14}",
+    "asymptotic_digits_per_step": 2.0514170430055327
+  },
+  {
+    "id": "PI-HYP-147",
+    "name": "Ramanujan-type level 4, nu=10, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - sqrt(5)/15",
+      "B": "1",
+      "z": "-1/(2 + sqrt(5))**4",
+      "K": "sqrt(10)/(10*sqrt((2 + sqrt(5))**(-4) + 1))"
+    },
+    "table": 11,
+    "nu": "10",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot(2+\\sqrt{5})^{4}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{\\sqrt{5}}{15}",
+    "asymptotic_digits_per_step": 2.507851682999745
+  },
+  {
+    "id": "PI-HYP-148",
+    "name": "Ramanujan-type level 4, nu=12, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "13/66 - 2*sqrt(3)/33",
+      "B": "1",
+      "z": "-1/(2*(1 + sqrt(3))**6)",
+      "K": "sqrt(3)/(6*sqrt(1/(2*(1 + sqrt(3))**6) + 1))"
+    },
+    "table": 11,
+    "nu": "12",
+    "source_X_latex": "\\frac{-1}{2^{7}\\cdot(1+\\sqrt{3})^{6}}",
+    "source_lambda_latex": "\\frac{13}{66}-\\frac{2\\sqrt{3}}{33}",
+    "asymptotic_digits_per_step": 2.919962625256003
+  },
+  {
+    "id": "PI-HYP-149",
+    "name": "Ramanujan-type level 4, nu=16, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "3/14 - 2*sqrt(2)/21",
+      "B": "1",
+      "z": "-sqrt(2)/(32*(1 + sqrt(2))**6)",
+      "K": "1/(4*sqrt(sqrt(2)/(32*(1 + sqrt(2))**6) + 1))"
+    },
+    "table": 11,
+    "nu": "16",
+    "source_X_latex": "\\frac{-1}{2^{21/2}\\cdot(1+\\sqrt{2})^{6}}",
+    "source_lambda_latex": "\\frac{3}{14}-\\frac{2\\sqrt{2}}{21}",
+    "asymptotic_digits_per_step": 3.651289092515094
+  },
+  {
+    "id": "PI-HYP-150",
+    "name": "Ramanujan-type level 4, nu=18, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - sqrt(6)/14",
+      "B": "1",
+      "z": "-1/(sqrt(2) + sqrt(3))**8",
+      "K": "sqrt(2)/(6*sqrt((sqrt(2) + sqrt(3))**(-8) + 1))"
+    },
+    "table": 11,
+    "nu": "18",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot(\\sqrt{2}+\\sqrt{3})^{8}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{\\sqrt{6}}{14}",
+    "asymptotic_digits_per_step": 3.982361696922713
+  },
+  {
+    "id": "PI-HYP-151",
+    "name": "Ramanujan-type level 4, nu=22, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - 17*sqrt(2)/132",
+      "B": "1",
+      "z": "-1/(1 + sqrt(2))**12",
+      "K": "sqrt(22)/(22*sqrt((1 + sqrt(2))**(-12) + 1))"
+    },
+    "table": 11,
+    "nu": "22",
+    "source_X_latex": "\\frac{-1}{2^{6}\\cdot(1+\\sqrt{2})^{12}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{17\\sqrt{2}}{132}",
+    "asymptotic_digits_per_step": 4.593308224054357
+  },
+  {
+    "id": "PI-HYP-152",
+    "name": "Ramanujan-type level 4, nu=28, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "25/114 - 8*sqrt(7)/133",
+      "B": "1",
+      "z": "-1/(8*(sqrt(7) + 3)**6)",
+      "K": "sqrt(7)/(14*sqrt(1/(8*(sqrt(7) + 3)**6) + 1))"
+    },
+    "table": 11,
+    "nu": "28",
+    "source_X_latex": "\\frac{-1}{2^{9}\\cdot(3+\\sqrt{7})^{6}}",
+    "source_lambda_latex": "\\frac{25}{114}-\\frac{8\\sqrt{7}}{133}",
+    "asymptotic_digits_per_step": 5.413420451312123
+  },
+  {
+    "id": "PI-HYP-153",
+    "name": "Ramanujan-type level 4, nu=58, alternating",
+    "kind": "hyper",
+    "family": "HYP",
+    "params": {
+      "r": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "A": "1/4 - 37*sqrt(29)/957",
+      "B": "1",
+      "z": "-4096/(5 + sqrt(29))**12",
+      "K": "sqrt(58)/(58*sqrt(4096/(5 + sqrt(29))**12 + 1))"
+    },
+    "table": 11,
+    "nu": "58",
+    "source_X_latex": "\\frac{-64}{(5+\\sqrt{29})^{12}}",
+    "source_lambda_latex": "\\frac{1}{4}-\\frac{37\\sqrt{29}}{957}",
+    "asymptotic_digits_per_step": 8.584600767457616
+  }
+]

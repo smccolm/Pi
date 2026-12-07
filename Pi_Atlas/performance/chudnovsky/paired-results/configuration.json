@@ -1,0 +1,35 @@
+{
+  "candidate": {
+    "backend": "native",
+    "workers": 32,
+    "cancel": 0,
+    "schedule": [
+      2,
+      4900000
+    ],
+    "stride": 300000,
+    "implementation": "C Chudnovsky binary splitting with retained prefix"
+  },
+  "baseline": {
+    "backend": "native",
+    "workers": 32,
+    "target": 30051873,
+    "elasticity": 0.76,
+    "first": 0.1,
+    "kernel": "catalogue",
+    "implementation": "FLINT integer-polynomial binary splitting"
+  },
+  "budget_ns": 10000000000,
+  "repeats": 10,
+  "paired": true,
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "flint": "3.6.0",
+  "sha256": {
+    "chudnovsky.c": "9543a364a7d6495b24ecf8d9b28cbac3e4650f718e3e7c9202e29707cdaf44b3",
+    "chudnovsky.dll": "c3e70868a4686bce29cba5f44f2acccfb072e7332485c52a815b41e067b0c1cf",
+    "kernel.py": "70c3408c990539081419490b026ac3140244331fbded8a2894975118bca4e459",
+    "experiment.py": "1667978d80542b94ac31af49fcab9be120c19dd457e24a033c8c776c5a45cf28",
+    "cutoff.py": "9d32ba4fe194e97163a0d95577a923eee806d6bdbe3490fdd5a934539404cc6a"
+  }
+}

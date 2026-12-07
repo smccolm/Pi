@@ -1,0 +1,12 @@
+{
+  "backend": "native",
+  "implementation": "Zen 4 Kizuna reduced binary splitting, physical scheduler",
+  "workers": 16,
+  "variant": "reduced",
+  "mode": "physical",
+  "schedule": [
+    300000,
+    684000000
+  ],
+  "stride": 85500000
+}

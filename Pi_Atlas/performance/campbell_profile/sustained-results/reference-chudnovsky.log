@@ -1,0 +1,116 @@
+Running from console...
+
+Checking processor/OS features...
+
+Required Features:
+    x64, ABM, BMI1, BMI2, ADX,
+    SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2,
+    AVX, FMA3, AVX2,
+    AVX512-(F/CD/VL/BW/DQ/IFMA/VBMI/VBMI2/GFNI)
+
+
+
+Reading Hardware Topology...
+
+Logical Cores:
+    0-31
+
+Physical Cores:
+    even{0-30}
+
+NUMA Node 0:
+    0-31
+
+Scheduling Group 0:
+    0-31
+
+
+
+
+
+Custom Compute a Constant
+
+  1     Constant:   Pi
+  2     Algorithm:  Chudnovsky (1988)
+
+  3     Decimal Digits:         147,718,502
+  4     Hexadecimal Digits:     122,677,561
+
+  5     Digit Output:           Plain Text File (.txt)
+  6     Verify Output:          Disabled
+
+  7     Computation Mode:       Ram Only
+  8     Multi-Threading:        Push Pool  ->  32 / ? / 32  (all cores)
+
+  9     Logical Memory Needed:   714 MiB     WinAPI VirtualAlloc()
+        Logical Disk Needed:     0 bytes  +   258 MiB for output
+
+ 20/21  Load/Save Configuration File
+
+  0     Start Computation!
+
+
+Unable to acquire the permission, "SeLockMemoryPrivilege".
+Large pages and page locking may not be possible.
+
+Expect larger performance penalties from Meltdown mitigation.
+
+
+Constant:   Pi
+Algorithm:  Chudnovsky (1988)
+
+Decimal Digits:       147,718,502
+Hexadecimal Digits:   122,677,561
+
+Computation Mode:     Ram Only
+Multi-Threading:      Push Pool  ->  32 / ? / 32  (all cores)
+
+Start Time: Sun Dec  6 02:42:37 2026
+
+Working Memory...   704 MiB  (locked, spread: 100%/1)
+Twiddle Tables...  11.2 MiB  (locked, spread: 100%/1)
+
+Begin Computation:
+
+Series CommonP2B3...  10,416,185 terms  (Expansion Factor = 2.524)
+Time:    1.824 seconds  ( 0.030 minutes )
+Large Division...
+Time:    0.131 seconds  ( 0.002 minutes )
+InvSqrt(10005)...
+Time:    0.089 seconds  ( 0.001 minutes )
+Large Multiply...
+Time:    0.053 seconds  ( 0.001 minutes )
+
+Pi:  2.098 seconds  ( 0.035 minutes )
+
+Writing Hexadecimal Digits:
+Time:    0.256 seconds  ( 0.004 minutes )
+Base Converting:
+Time:    0.168 seconds  ( 0.003 minutes )
+Writing Decimal Digits:
+Time:    0.305 seconds  ( 0.005 minutes )
+
+Start Time: Sun Dec  6 02:42:37 2026
+End Time:   Sun Dec  6 02:42:40 2026
+
+Total Computation Time:     2.266 seconds  ( 0.038 minutes )
+Start-to-End Wall Time:     2.947 seconds  ( 0.049 minutes )
+
+CPU Utilization:         2144.92 %  +  132.42 % kernel overhead
+Multi-core Efficiency:     67.03 %  +    4.14 % kernel overhead
+
+Last Decimal Digits:  Pi
+2678569316 7587950722 5462182351 9333931956 2039107035  :  147,718,500
+92
+
+Spot Check: Unavailable - Digit file not found.
+
+Program:              y-cruncher v0.8.7 Build 9547-icx
+Tuning Profile:       Windows/22-ZN4 ~ Kizuna => Kizuna (20241023)
+Processor(s):         AMD Ryzen 9 7950X 16-Core Processor 
+Topology:             32 threads / 16 cores / 1 socket / 1 NUMA node
+Usable Memory:        67,756,347,392 (63.1 GiB)
+Est. CPU Frequency:   5,469,691,882 Hz
+
+Validation File: Pi - 20261206-024240.txt
+

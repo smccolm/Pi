@@ -1,0 +1,88 @@
+\clearpage\section{One second on the Windows desktop}\label{pc-study}
+
+\textbf{Chudnovsky won with 4,856,902 consecutive correct decimal digits.} Its three one-second scores were 4,856,902, 4,856,902, 4,856,902. The controller stopped each of the 678 scored workers at its own one-second cutoff. The value scored was the last complete approximation the controller had received at the cutoff.
+
+\subsection*{Highest observed scores}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}rl>{\raggedright\arraybackslash}p{1.95in}rrr@{}}\toprule Rank & Identifier & Formula & Best digits & Median digits & Last ms\\\midrule
+1 & PI-HYP-018 & Chudnovsky & 4,856,902 & 4,856,902 & 779.732\\
+2 & PI-HYP-012 & Ramanujan 1914 equation 39 & 4,623,174 & 4,623,174 & 970.630\\
+3 & PI-HYP-017 & Ramanujan 1914 equation 44 (1103 series) & 3,570,359 & 3,570,359 & 740.590\\
+4 & PI-BIN-023 & Sun 2020 rational-weight Chudnovsky transform & 3,095,118 & 3,095,118 & 781.614\\
+5 & PI-HYP-011 & Ramanujan 1914 equation 38 & 2,908,874 & 2,908,874 & 780.710\\
+\bottomrule\end{tabular}\endgroup\par\medskip
+Best digits is the largest of three final scores. Equal best scores share a rank. Median digits and the individual trials show how reproducibly each implementation delivered that prefix. Report time locates the last accepted message within the full 1,000 ms window.
+
+\begin{figure}[htbp]\centering\includegraphics[width=.91\linewidth]{figures/one_second_leaders.pdf}\caption{Top twenty implementations by the best of three hard-cutoff scores.}\end{figure}
+
+\clearpage\subsection*{The stopwatch and the last report}
+
+An initialized child process evaluated one catalogue entry and repeatedly sent complete approximations to an independent controller. Each message carried the exact binary mantissa and exponent of the candidate, its step count and its working precision. Numerical setup, arithmetic, serialization and transfer all consumed time in the one-second window.
+
+The worker and controller shared the Windows performance-counter clock. The interval was exactly \(10^9\) nanoseconds. The controller stamped a message after receiving its entire payload. At the deadline a watchdog requested process termination, including when a native kernel was still executing. The last completely received message with a timestamp at or before the deadline won the trial. A missing publication scores zero. No partial message or late result enters the ranking.
+
+Every ranked trial had the same 1,000 ms budget. The final accepted publication arrived at a median 588.438 ms (range 38.905--997.792 ms). The median worker published 3 complete approximations (range 2--40). The remaining time went to the next refinement and communication. 0 trials had no complete publication.
+
+PI-HYP-012 had the widest score range. In one trial its last complete report arrived at 42.277 ms, with 273,441 correct digits. In another it delivered 4,623,174 digits at 970.630 ms. These scores retain the output available when each worker was stopped.
+
+Windows scheduling caused a median 0.002 ms delay between the logical cutoff and the watchdog's termination request (95th percentile 0.226 ms, maximum 0.615 ms). The controller rejected 1 complete late messages across scored trials. The raw files retain the requested stop time and the time the parent finished joining the worker. Process CPU seconds divided by the one-second budget measures worker CPU use, including the small termination overhead. GPU activity is outside Windows process CPU time.
+
+\subsection*{Machine and calibration}
+
+Microsoft Windows 11 Pro, Windows-11-10.0.26300-SP0. AMD Ryzen 9 7950X 16-Core Processor, 16 physical cores, 32 logical processors. Installed RAM was 64 GiB, with 63.10 GiB usable and 43.08 GiB available at preflight. The NVIDIA GeForce RTX 4090 exposed 23.99 GiB of device memory and 128 multiprocessors. NVIDIA driver 617.42, CUDA runtime 12.9, toolkit V12.6.77, CuPy 14.2.0.
+
+Scored runtime was 64-bit CPython 3.13.5 with FLINT 3.6.0, python-flint 0.9.0, GMP 6.3.0, MPFR 4.2.2, gmpy2 2.3.2, NumPy 2.5.5 and Numba 0.68.1. Anaconda Python 3.12.7 was also present. The cutoff study started at 2026-12-05 14:58:01 UTC. The PC remained an ordinary interactive Windows system. Background activity can affect a close ranking.
+
+An earlier local calibration measured throughput for the formula-specific kernels at different workloads and eligible CPU thread counts, including 1, 16 and 32. Its workload sizes and backend choices supplied starting points. The cutoff study then ran independent one-second pilots for the publication schedules and applicable backends. The pilot with the most correct final digits selected the configuration, breaking ties by the number of reports. Three new workers ran the scored trials. Only numerical settings carried forward. Every worker computed its own formula values from scratch.
+
+Initialization included loading native libraries, testing the FLINT bridge, and warming applicable Numba or CUDA kernels before the start signal. The hard-cutoff experiment recorded 472 complete pilot windows. 0 pilot configurations failed or produced no report. Every scored and retained pilot interval was checked for overlap.
+
+\subsection*{How formulas publish refinements}
+
+Hypergeometric streams sum consecutive finite blocks and retain the accumulated prefix. The starting coefficient of a new block comes from its exact binomial factors. Two contiguous sums recover the constant and index-weighted terms. Rational-parameter polynomial plans can shift the polynomial variable by the completed step count. Rational-block and arctangent streams retain their prefix and shift the lower summation index. Corrected Leibniz streams apply the prescribed tail correction after each block. Iterative streams carry their recurrence state, and eligible GPU summations accumulate disjoint ranges.
+
+Alternative schedules use increasingly large native finite evaluations, each of which publishes a complete approximation. These schedules suit kernels whose internal binary-splitting tree or quadrature does not expose a partial output. The implementation immediately starts its next evaluation after publishing. The earlier local batch times remain calibration data. The Windows ranking exclusively uses messages from hard-stopped workers.
+
+22 of 226 entries selected incremental computation. 195 selected more than one requested CPU worker. The largest observed median CPU use was 8.81 cores. The chosen schedule and implementation for every entry appear in the configuration table. Different checkpoint sizes, kernels or CPU allocations could change the rankings.
+
+All radical preparation and inner sums belong to the measured work. For example, PI-CMP-002 performs \(N+1658\) radical updates and \(N\) terms in each of two sums at its default offset. Its step profile shows matched digits by \(N\), while its final publication age reflects the cost of completing the entire nested calculation.
+
+For the level-7 convolution, PI-SAT-001 obtains exact coefficients from \(s_0=1,s_1=4\) and \((n+1)^3s_{n+1}=(2n+1)(13n^2+13n+4)s_n+3n(9n^2-1)s_{n-1}\). The recurrence and its binomial sum appear in Michael D. Hirschhorn, \href{https://web.maths.unsw.edu.au/~mikeh/webpapers/paper182.pdf}{\emph{A Sequence Considered by Shaun Cooper}}, p.~1.
+
+\subsection*{GPU and CPU results}
+
+The RTX 4090 entered one-second pilots for 10 entries and won configuration selection for 6. Its CUDA kernels used compensated binary64 arithmetic, 512 blocks of 256 threads, and host reduction. Device synchronization and transfer preceded publication. CPU multiprecision kernels could continue beyond binary64 accuracy.
+
+\begin{tabular}{@{}lrrl@{}}\toprule Identifier & GPU pilot digits & Best CPU pilot digits & Selected backend\\\midrule
+PI-CLS-001 & 10 & 9 & cuda\\
+PI-CLS-002 & 15 & 19 & native\\
+PI-CLS-003 & 10 & 9 & cuda\\
+PI-CLS-004 & 15 & 15 & cuda\\
+PI-CLS-005 & 10 & 9 & cuda\\
+PI-INT-001 & 15 & 37 & native\\
+PI-INT-002 & 15 & 14 & cuda\\
+PI-INT-003 & 15 & 14 & cuda\\
+PI-INT-004 & 15 & 34 & native\\
+PI-INT-005 & 15 & 23 & native\\
+\bottomrule\end{tabular}\par\medskip
+\begin{figure}[htbp]\centering\includegraphics[width=.86\linewidth]{figures/one_second_cpu.pdf}\caption{Observed worker CPU time per one-second window and best cutoff score.}\end{figure}
+
+\begin{figure}[htbp]\centering\includegraphics[width=.86\linewidth]{figures/one_second_families.pdf}\caption{Range of best cutoff scores within each mathematical family. Points show family medians.}\end{figure}
+
+\subsection*{Accuracy and reproduction}
+
+All 226 original optimized implementations passed finite checks on Windows. An additional 183 formula/backend streaming pairs were checked against direct finite evaluations. CUDA passed ten CPU agreement checks and a disjoint-range kernel check. After each clock stopped, Arb enclosed pi and an independent MPFR value cross-checked the decimal scale. The verifier extended precision until it found the first mismatch against the exact reported dyadic number. A separate audit replayed each deadline ledger and checked the decimal floors at the claimed prefix and the following digit.
+
+PI-HYP-026 delivered 718,689 correct digits in its best cutoff trial (median 718,689). At 8, 32, 128, 512 terms the direct and optimized versions agreed, giving 5, 21, 85, 341 correct digits. The supplied files contain no raw one-second certificate for the old cloud zero, so its cause remains unresolved.
+
+The catalogue gives the mathematical source and step convention for each ID. A finite-output check certifies the measured prefix. The batch kernels guard allocations at ten million nominal decimal digits. The teaching profiles use a separate precision limit. Study scope is the catalogue and implementations supplied for this PC. The historical Xeon digit-target experiments retain their own provenance elsewhere in the main report.
+
+From the project directory, the following commands reproduce the cutoff sweep using the supplied local workload calibration. They validate the implementations, run timed workers and audit their outputs. A fresh output directory preserves the published run. Per-entry JSON files include exact output numbers and every accepted publication timestamp. The two CSV files contain the rankings and the three individual runs.
+
+\begin{verbatim}
+python -X utf8 performance/check_implementations.py
+python -X utf8 performance/validate_streams.py
+python -X utf8 performance/cutoff.py --output performance/repeat_cutoff
+python -X utf8 performance/audit_results.py performance/repeat_cutoff
+\end{verbatim}
+For this edition \path{performance/build_report.py} publishes from \path{performance/cutoff_results/}. Compile the main and companion LaTeX sources in \path{docs/} with Tectonic.

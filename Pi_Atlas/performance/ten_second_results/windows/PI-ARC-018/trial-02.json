@@ -1,0 +1,84 @@
+{
+  "id": "PI-ARC-018",
+  "backend": "native",
+  "implementation": "Integer-polynomial binary splitting per rational component",
+  "workers": 16,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 73226752633100,
+  "deadline_qpc_ns": 73236752633100,
+  "pid": 32348,
+  "kill_requested_ns": 10000103700,
+  "joined_ns": 10007460900,
+  "observed_exit_code": -15,
+  "cpu_seconds": 24.40625,
+  "average_cpu_cores": 2.440625,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 7,
+  "checkpoints": [
+    {
+      "received_ns": 1148900,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 47
+    },
+    {
+      "received_ns": 77637400,
+      "steps": 106135,
+      "working_dps": 191712,
+      "work": 191682,
+      "bytes": 79620
+    },
+    {
+      "received_ns": 901907800,
+      "steps": 707514,
+      "working_dps": 1277911,
+      "work": 1277881,
+      "bytes": 530654
+    },
+    {
+      "received_ns": 1866720200,
+      "steps": 806564,
+      "working_dps": 1456814,
+      "work": 1456784,
+      "bytes": 604942
+    },
+    {
+      "received_ns": 3037911600,
+      "steps": 919482,
+      "working_dps": 1660763,
+      "work": 1660733,
+      "bytes": 689630
+    },
+    {
+      "received_ns": 4839503200,
+      "steps": 1048207,
+      "working_dps": 1893265,
+      "work": 1893235,
+      "bytes": 786174
+    },
+    {
+      "received_ns": 7162559300,
+      "steps": 1194955,
+      "working_dps": 2158317,
+      "work": 2158287,
+      "bytes": 896235
+    }
+  ],
+  "status": "published",
+  "steps": 1194955,
+  "working_dps": 2158317,
+  "work": 2158287,
+  "last_report_ns": 7162559300,
+  "matching_digits": 2158309,
+  "verification_places": 2162688,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 6,
+  "pi_mismatch_digit": 4,
+  "certificate_sha256": "7ddb1e79b5eafbe5a10cdfd6c3c9b99858b4003dab13bf08fd45ee05b230ce1c",
+  "certificate_bytes": 896243,
+  "verification_seconds": 0.001763099993695505,
+  "started_utc": "2026-12-05T16:49:13.444536+00:00",
+  "finished_utc": "2026-12-05T16:49:23.833620+00:00"
+}

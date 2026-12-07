@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One-second rankings · Pi Atlas</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="one_second.css">
+<script defer src="one_second.js"></script>
+</head>
+<body>
+<header><div class="brand"><span class="pi">π</span><strong>PI ATLAS</strong></div>
+<div class="header-meta"><a href="/">Formula laboratory</a><a href="/one-second-report.pdf">Benchmark report</a></div></header>
+<main><h1>One-second rankings</h1>
+<p id="host" class="lead" aria-live="polite">Loading Windows measurements…</p>
+<p>Each worker computed and published approximations for one full second. Its last complete report at the cutoff determines its score. The largest verified decimal prefix across three trials determines rank.</p>
+<nav class="downloads" aria-label="Download measurements"><a href="/one-second.csv" download>Rankings CSV</a><a href="/one-second-trials.csv" download>All trials CSV</a><a href="/one-second.json" download>Calibration and trials JSON</a></nav>
+<div class="controls"><label>Find a formula<input id="query" type="search"></label><label>Family<select id="families"><option value="">All families</option></select></label>
+<label>Sort by<select id="sort"><option value="digits">Best digits, highest first</option><option value="median">Median digits, highest first</option><option value="cores">Observed CPU cores, highest first</option><option value="reports">Publications in best trial, most first</option><option value="id">Catalogue ID</option></select></label><span id="count" aria-live="polite"></span></div>
+<div class="results-layout"><div class="table-wrap ranking-scroll"><table><thead><tr><th>Formula</th><th>Best digits</th><th>Median digits</th><th>Minimum</th></tr></thead><tbody id="ranking"></tbody></table></div>
+<article id="detail-pane" aria-live="polite"><h2 id="name">Formula details</h2><p id="config"></p><p id="step"></p><p id="parameters"></p><h3>Digits by finite step</h3><p class="muted">Saved catalogue evaluations at the default formula parameters.</p><div id="profile"></div>
+<h3>One-second trials</h3><div class="table-wrap"><table><thead><tr><th>Run</th><th>Last report (ms)</th><th>Correct digits</th><th>Reports</th><th>CPU cores</th></tr></thead><tbody id="trials"></tbody></table></div>
+<p id="range"></p><div class="downloads"><a id="formula-link" href="/">Open formula and sources</a><a id="certificate-link" download>Exact trial outputs and checkpoint times</a></div></article></div>
+</main></body></html>

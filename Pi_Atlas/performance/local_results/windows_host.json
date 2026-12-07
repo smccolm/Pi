@@ -1,0 +1,13 @@
+{
+  "os_edition": "Microsoft Windows 11 Pro",
+  "nvidia_driver": "617.42",
+  "cuda_compiler": "Cuda compilation tools, release 12.6, V12.6.77",
+  "python_runtime": "CPython 3.13.5, 64-bit",
+  "other_python": "Anaconda Python 3.12.7",
+  "recorded_utc": "2026-12-05T13:47:34.9072766Z",
+  "available_bytes_at_preflight": 46258053120,
+  "memory_module_bytes": [
+    34359738368,
+    34359738368
+  ]
+}

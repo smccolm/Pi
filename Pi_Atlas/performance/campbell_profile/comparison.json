@@ -1,0 +1,65 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "reference_digits": 288988796,
+  "previous_campbell_digits": 132330972,
+  "basis": "Matching decimal places after the point in the last complete checkpoint received by 10 seconds",
+  "full_profile": {
+    "terms": 1880000,
+    "correct_digits": 289281658,
+    "received_seconds": 21.68626599997515,
+    "natural_exit_observed_seconds": 22.158958999993047,
+    "stages_seconds": {
+      "fallback": 0.057940399972721934,
+      "formula generation before tail": 0.006318200001260266,
+      "finite tail": 0.18724710002425127,
+      "finish program and write config": 0.0019720999989658594,
+      "solver startup and allocation": 1.5753571999957785,
+      "algebraic seed": 3.19662000000244,
+      "AGM recurrence": 13.294230500003323,
+      "weighted final combination and division": 2.139606899989303,
+      "hexadecimal output": 0.2606221000023652,
+      "detect ready output": 3.060000017285347e-05,
+      "decode and form dyadic": 0.6586655999999493,
+      "serialize": 0.22852370000327937,
+      "IPC delivery": 0.07913159998133779
+    }
+  },
+  "blocks": [
+    {
+      "directory": "results",
+      "target_terms": 1030000,
+      "target_receipts": 1,
+      "trial_count": 10,
+      "target_receipt_range_seconds": [
+        9.9707348,
+        9.9707348
+      ],
+      "score_frequencies": {
+        "115404": 9,
+        "158489419": 1
+      },
+      "best": 158489419,
+      "median": 115404.0,
+      "mean_correct_digits_per_second": 1595280.55,
+      "reference_to_best_ratio": 1.8233948854339608
+    },
+    {
+      "directory": "sustained-results",
+      "target_terms": 960000,
+      "target_receipts": 10,
+      "trial_count": 10,
+      "target_receipt_range_seconds": [
+        8.9381842,
+        9.1995666
+      ],
+      "score_frequencies": {
+        "147718293": 10
+      },
+      "best": 147718293,
+      "median": 147718293.0,
+      "mean_correct_digits_per_second": 14771829.3,
+      "reference_to_best_ratio": 1.9563507682829777
+    }
+  ],
+  "main_report_sha256": "34bbc3bae1f80b9b9a5da5f33acd57ea797cc3abfd1725de22ce471ce1a8cab1"
+}

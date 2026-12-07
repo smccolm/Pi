@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.work/
+*.bin
+*.ycd
+/Pi_Atlas/performance/local_results/PI-*.json
+/Pi_Atlas/performance/cutoff_results/PI-*.json
+/Pi-Atlas-evidence-*.zip

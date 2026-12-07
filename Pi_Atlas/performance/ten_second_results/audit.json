@@ -1,0 +1,14 @@
+{
+  "entries": 229,
+  "scored_trials": 2290,
+  "pilot_windows": 458,
+  "failed_pilots": [],
+  "unique_certificates": 1209,
+  "rejected_late_messages": 3,
+  "zero_publication_trials": 0,
+  "kill_jitter_ms_median": 0.0001,
+  "kill_jitter_ms_max": 2.1387,
+  "all_windows_nonoverlapping": true,
+  "experiment_finished_utc": "2026-12-06T00:17:52.753796+00:00",
+  "audited_utc": "2026-12-06T00:30:12.948463+00:00"
+}

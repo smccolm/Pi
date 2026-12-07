@@ -1,0 +1,48 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "budget_ns": 20000000000,
+  "repeats": 10,
+  "plans": {
+    "PI-HYP-017": {
+      "backend": "native",
+      "implementation": "Zen 4 Kizuna reduced binary splitting, physical scheduler",
+      "workers": 16,
+      "variant": "reduced",
+      "mode": "physical",
+      "schedule": [
+        300000,
+        503000000
+      ],
+      "stride": 62875000
+    },
+    "PI-HYP-018": {
+      "backend": "native",
+      "implementation": "Zen 4 Kizuna reduced binary splitting, physical scheduler",
+      "workers": 16,
+      "variant": "reduced",
+      "mode": "physical",
+      "schedule": [
+        300000,
+        684000000
+      ],
+      "stride": 85500000
+    },
+    "PI-HYP-012": {
+      "backend": "native",
+      "implementation": "Zen 4 Kizuna single binary splitting, physical scheduler",
+      "workers": 16,
+      "variant": "single",
+      "mode": "physical",
+      "schedule": [
+        300000,
+        415000000
+      ],
+      "stride": 51875000
+    }
+  },
+  "engine": "E:\\Pi\\.work\\y-cruncher v0.8.7.9547b\\Binaries\\22-ZN4 ~ Kizuna.exe",
+  "engine_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+  "source_sha256": "c589e4fe3a6c87a836c42874bbfc34bade99ccc92968fd9f8cbbbdbabb9378f7",
+  "controller_sha256": "4bc75717b10c92e666598da32a8b07bad264dba2f2adccbacb50f16ffdb5bdba",
+  "report_sha256": "34bbc3bae1f80b9b9a5da5f33acd57ea797cc3abfd1725de22ce471ce1a8cab1"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "PI-HYP-012",
+  "backend": "native",
+  "implementation": "Zen 4 Kizuna single binary splitting, physical scheduler",
+  "workers": 16,
+  "strategy": "fresh targets",
+  "budget_ns": 20000000000,
+  "window_start_qpc_ns": 140693196041000,
+  "deadline_qpc_ns": 140713196041000,
+  "pid": 41696,
+  "kill_requested_ns": 20000264700,
+  "joined_ns": 20009066300,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 186701000,
+      "steps": 61359,
+      "working_dps": 361236,
+      "work": 300000,
+      "bytes": 150001
+    },
+    {
+      "received_ns": 18258848200,
+      "steps": 84826916,
+      "working_dps": 499709793,
+      "work": 415000000,
+      "bytes": 207500001
+    }
+  ],
+  "status": "published",
+  "steps": 84826916,
+  "working_dps": 499709793,
+  "work": 415000000,
+  "last_report_ns": 18258848200,
+  "certificate_sha256": "924f67ed81a67346bff83aa78d71750527063335be377d13230e52f1d800fb71",
+  "trial": 1,
+  "started_utc": "2026-12-06T11:33:38.277917+00:00",
+  "matching_digits": 499709792,
+  "first_mismatch_position": 499709793,
+  "candidate_digit": 4,
+  "pi_digit": 5,
+  "verification_places": 499709841
+}

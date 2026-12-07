@@ -1,0 +1,776 @@
+{
+  "rows": [
+    {
+      "id": "PI-ITR-005",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 4,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 0.0022229690000585833,
+      "repeat_seconds": [
+        0.0022229690000585833,
+        0.0025161369999295857,
+        0.0019834489999084326
+      ],
+      "verification_seconds": 0.0033411360000172863,
+      "search_and_verify_seconds": 0.03267344200003208,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 0,
+          "compute_seconds": 0.0014736699999957636
+        },
+        {
+          "steps": 2,
+          "matching_digits": 21,
+          "compute_seconds": 0.001521932000059678
+        },
+        {
+          "steps": 4,
+          "matching_digits": 1025,
+          "compute_seconds": 0.0022229690000585833
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-HYP-064",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 64,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 0.004879477000031329,
+      "repeat_seconds": [
+        0.004879477000031329,
+        0.004562694000014744,
+        0.005425400000149239
+      ],
+      "verification_seconds": 0.005000006000045687,
+      "search_and_verify_seconds": 0.05859171200017954,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 22,
+          "compute_seconds": 0.0010847169999124162
+        },
+        {
+          "steps": 2,
+          "matching_digits": 46,
+          "compute_seconds": 0.0009886780001124862
+        },
+        {
+          "steps": 4,
+          "matching_digits": 95,
+          "compute_seconds": 0.0013483479999649717
+        },
+        {
+          "steps": 8,
+          "matching_digits": 191,
+          "compute_seconds": 0.001485916000092402
+        },
+        {
+          "steps": 16,
+          "matching_digits": 385,
+          "compute_seconds": 0.0020629990001452825
+        },
+        {
+          "steps": 32,
+          "matching_digits": 770,
+          "compute_seconds": 0.0027718829999230366
+        },
+        {
+          "steps": 64,
+          "matching_digits": 1025,
+          "compute_seconds": 0.004879477000031329
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-BIN-023",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 128,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 0.011668057999941084,
+      "repeat_seconds": [
+        0.011668057999941084,
+        0.010982023999986268,
+        0.012373402000093847
+      ],
+      "verification_seconds": 0.0038252889999057516,
+      "search_and_verify_seconds": 0.08897369800001798,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.001253489000191621
+        },
+        {
+          "steps": 2,
+          "matching_digits": 28,
+          "compute_seconds": 0.0007121000001006905
+        },
+        {
+          "steps": 4,
+          "matching_digits": 58,
+          "compute_seconds": 0.0009933140001976426
+        },
+        {
+          "steps": 8,
+          "matching_digits": 115,
+          "compute_seconds": 0.0016538920001494262
+        },
+        {
+          "steps": 16,
+          "matching_digits": 229,
+          "compute_seconds": 0.003448638000008941
+        },
+        {
+          "steps": 32,
+          "matching_digits": 456,
+          "compute_seconds": 0.003923696999891035
+        },
+        {
+          "steps": 64,
+          "matching_digits": 911,
+          "compute_seconds": 0.006376608999971722
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1025,
+          "compute_seconds": 0.011668057999941084
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-SAT-001",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 512,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 1.9714197539999532,
+      "repeat_seconds": [
+        2.000268014000085,
+        1.9088007769998967,
+        1.9714197539999532
+      ],
+      "verification_seconds": 0.003443036999897231,
+      "search_and_verify_seconds": 6.086304260999896,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 1,
+          "compute_seconds": 0.0009820560001116974
+        },
+        {
+          "steps": 2,
+          "matching_digits": 3,
+          "compute_seconds": 0.0014094600001044455
+        },
+        {
+          "steps": 4,
+          "matching_digits": 9,
+          "compute_seconds": 0.00040526499992665777
+        },
+        {
+          "steps": 8,
+          "matching_digits": 20,
+          "compute_seconds": 0.0004836390000946267
+        },
+        {
+          "steps": 16,
+          "matching_digits": 40,
+          "compute_seconds": 0.0006002659999921889
+        },
+        {
+          "steps": 32,
+          "matching_digits": 82,
+          "compute_seconds": 0.0010032370000772062
+        },
+        {
+          "steps": 64,
+          "matching_digits": 166,
+          "compute_seconds": 0.0021061009999812086
+        },
+        {
+          "steps": 128,
+          "matching_digits": 332,
+          "compute_seconds": 0.01158168899996781
+        },
+        {
+          "steps": 256,
+          "matching_digits": 664,
+          "compute_seconds": 0.14587663800011796
+        },
+        {
+          "steps": 512,
+          "matching_digits": 1025,
+          "compute_seconds": 2.000268014000085
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-SAT-003",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 512,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 6.473440553000046,
+      "repeat_seconds": [
+        6.473440553000046
+      ],
+      "verification_seconds": 0.005001850999860835,
+      "search_and_verify_seconds": 12.005997766000064,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 1,
+          "compute_seconds": 0.000547487999938312
+        },
+        {
+          "steps": 2,
+          "matching_digits": 3,
+          "compute_seconds": 0.0005068179998488631
+        },
+        {
+          "steps": 4,
+          "matching_digits": 8,
+          "compute_seconds": 0.0006250960000215855
+        },
+        {
+          "steps": 8,
+          "matching_digits": 18,
+          "compute_seconds": 0.0012506439998105634
+        },
+        {
+          "steps": 16,
+          "matching_digits": 36,
+          "compute_seconds": 0.0042293960000279185
+        },
+        {
+          "steps": 32,
+          "matching_digits": 76,
+          "compute_seconds": 0.010617986999932327
+        },
+        {
+          "steps": 64,
+          "matching_digits": 153,
+          "compute_seconds": 0.0412055510000755
+        },
+        {
+          "steps": 128,
+          "matching_digits": 306,
+          "compute_seconds": 0.19415387399999418
+        },
+        {
+          "steps": 256,
+          "matching_digits": 612,
+          "compute_seconds": 0.9720728610000151
+        },
+        {
+          "steps": 512,
+          "matching_digits": 1025,
+          "compute_seconds": 6.473440553000046
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-CLS-008",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 1000,
+      "status": "target reached",
+      "steps": 2048,
+      "matching_digits": 1025,
+      "working_dps": 1040,
+      "median_compute_seconds": 0.05884287499998209,
+      "repeat_seconds": [
+        0.056777624000005744,
+        0.05886670499990032,
+        0.05884287499998209
+      ],
+      "verification_seconds": 0.0033457960000760067,
+      "search_and_verify_seconds": 0.2857758139998623,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 0,
+          "compute_seconds": 0.0009528440000394767
+        },
+        {
+          "steps": 2,
+          "matching_digits": 1,
+          "compute_seconds": 0.00046235500008151575
+        },
+        {
+          "steps": 4,
+          "matching_digits": 2,
+          "compute_seconds": 0.0005177089999506279
+        },
+        {
+          "steps": 8,
+          "matching_digits": 5,
+          "compute_seconds": 0.0006471570000030624
+        },
+        {
+          "steps": 16,
+          "matching_digits": 10,
+          "compute_seconds": 0.001102970999909303
+        },
+        {
+          "steps": 32,
+          "matching_digits": 24,
+          "compute_seconds": 0.0014976289999140135
+        },
+        {
+          "steps": 64,
+          "matching_digits": 49,
+          "compute_seconds": 0.0027758519997860276
+        },
+        {
+          "steps": 128,
+          "matching_digits": 97,
+          "compute_seconds": 0.0038332430001446482
+        },
+        {
+          "steps": 256,
+          "matching_digits": 195,
+          "compute_seconds": 0.008078477999788447
+        },
+        {
+          "steps": 512,
+          "matching_digits": 391,
+          "compute_seconds": 0.013986975999841889
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 783,
+          "compute_seconds": 0.029115126000078817
+        },
+        {
+          "steps": 2048,
+          "matching_digits": 1025,
+          "compute_seconds": 0.056777624000005744
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-ITR-005",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 10000,
+      "status": "target reached",
+      "steps": 8,
+      "matching_digits": 10025,
+      "working_dps": 10040,
+      "median_compute_seconds": 0.06949899999995068,
+      "repeat_seconds": [
+        0.06949899999995068,
+        0.07022438599983616,
+        0.06862558900002114
+      ],
+      "verification_seconds": 0.1133310130001064,
+      "search_and_verify_seconds": 3.275533512000038,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 0,
+          "compute_seconds": 0.021018259999891598
+        },
+        {
+          "steps": 2,
+          "matching_digits": 21,
+          "compute_seconds": 0.029649239000036687
+        },
+        {
+          "steps": 4,
+          "matching_digits": 1983,
+          "compute_seconds": 0.047929561000046306
+        },
+        {
+          "steps": 8,
+          "matching_digits": 10025,
+          "compute_seconds": 0.06949899999995068
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-HYP-064",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 10000,
+      "status": "target reached",
+      "steps": 512,
+      "matching_digits": 10025,
+      "working_dps": 10040,
+      "median_compute_seconds": 0.8410937379999268,
+      "repeat_seconds": [
+        0.8320413159999589,
+        0.8410937379999268,
+        0.8475270769999952
+      ],
+      "verification_seconds": 0.11508701499997187,
+      "search_and_verify_seconds": 4.847920277999947,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 22,
+          "compute_seconds": 0.014294070999994801
+        },
+        {
+          "steps": 2,
+          "matching_digits": 46,
+          "compute_seconds": 0.015003004000163855
+        },
+        {
+          "steps": 4,
+          "matching_digits": 95,
+          "compute_seconds": 0.02744045300005382
+        },
+        {
+          "steps": 8,
+          "matching_digits": 191,
+          "compute_seconds": 0.024269085000014456
+        },
+        {
+          "steps": 16,
+          "matching_digits": 385,
+          "compute_seconds": 0.037730997000153366
+        },
+        {
+          "steps": 32,
+          "matching_digits": 770,
+          "compute_seconds": 0.06671246799987784
+        },
+        {
+          "steps": 64,
+          "matching_digits": 1544,
+          "compute_seconds": 0.11269133100017825
+        },
+        {
+          "steps": 128,
+          "matching_digits": 3090,
+          "compute_seconds": 0.21937197900001593
+        },
+        {
+          "steps": 256,
+          "matching_digits": 6181,
+          "compute_seconds": 0.4244617020001442
+        },
+        {
+          "steps": 512,
+          "matching_digits": 10025,
+          "compute_seconds": 0.8320413159999589
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-BIN-023",
+      "backend": "recurrence",
+      "workers": 1,
+      "target_digits": 10000,
+      "status": "target reached",
+      "steps": 1024,
+      "matching_digits": 10025,
+      "working_dps": 10040,
+      "median_compute_seconds": 1.8301576880000994,
+      "repeat_seconds": [
+        1.9075896790000115,
+        1.8301576880000994,
+        1.8069150889998582
+      ],
+      "verification_seconds": 0.12149100099986754,
+      "search_and_verify_seconds": 9.069212277000133,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 13,
+          "compute_seconds": 0.005269700000098965
+        },
+        {
+          "steps": 2,
+          "matching_digits": 28,
+          "compute_seconds": 0.0076864790000854555
+        },
+        {
+          "steps": 4,
+          "matching_digits": 58,
+          "compute_seconds": 0.015149722999922233
+        },
+        {
+          "steps": 8,
+          "matching_digits": 115,
+          "compute_seconds": 0.02578506700001526
+        },
+        {
+          "steps": 16,
+          "matching_digits": 229,
+          "compute_seconds": 0.04719507499999054
+        },
+        {
+          "steps": 32,
+          "matching_digits": 456,
+          "compute_seconds": 0.07749321799997233
+        },
+        {
+          "steps": 64,
+          "matching_digits": 911,
+          "compute_seconds": 0.13767535300007694
+        },
+        {
+          "steps": 128,
+          "matching_digits": 1820,
+          "compute_seconds": 0.24780424499999754
+        },
+        {
+          "steps": 256,
+          "matching_digits": 3636,
+          "compute_seconds": 0.4753515240001889
+        },
+        {
+          "steps": 512,
+          "matching_digits": 7267,
+          "compute_seconds": 0.9574809920000007
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 10025,
+          "compute_seconds": 1.9075896790000115
+        }
+      ],
+      "step_selection": "doubling search; sufficient step count, not necessarily minimal",
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-SAT-001",
+      "backend": "recurrence",
+      "target_digits": 10000,
+      "status": "budget reached; target not reached",
+      "steps": 512,
+      "matching_digits": 1328,
+      "search_and_verify_seconds": 12.008201448999898,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 1,
+          "compute_seconds": 0.0027674569998907828
+        },
+        {
+          "steps": 2,
+          "matching_digits": 3,
+          "compute_seconds": 0.003837095000108093
+        },
+        {
+          "steps": 4,
+          "matching_digits": 9,
+          "compute_seconds": 0.0031139309999161924
+        },
+        {
+          "steps": 8,
+          "matching_digits": 20,
+          "compute_seconds": 0.003377133999947546
+        },
+        {
+          "steps": 16,
+          "matching_digits": 40,
+          "compute_seconds": 0.0038069490001362283
+        },
+        {
+          "steps": 32,
+          "matching_digits": 82,
+          "compute_seconds": 0.004418493000002854
+        },
+        {
+          "steps": 64,
+          "matching_digits": 166,
+          "compute_seconds": 0.00661725000009028
+        },
+        {
+          "steps": 128,
+          "matching_digits": 332,
+          "compute_seconds": 0.018425238999952853
+        },
+        {
+          "steps": 256,
+          "matching_digits": 664,
+          "compute_seconds": 0.16288130999987516
+        },
+        {
+          "steps": 512,
+          "matching_digits": 1328,
+          "compute_seconds": 1.9491519639998387
+        }
+      ],
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-SAT-003",
+      "backend": "recurrence",
+      "target_digits": 10000,
+      "status": "budget reached; target not reached",
+      "steps": 128,
+      "matching_digits": 306,
+      "search_and_verify_seconds": 12.061252416000116,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 1,
+          "compute_seconds": 0.003993365000042104
+        },
+        {
+          "steps": 2,
+          "matching_digits": 3,
+          "compute_seconds": 0.006905444000040006
+        },
+        {
+          "steps": 4,
+          "matching_digits": 8,
+          "compute_seconds": 0.0068388930001219705
+        },
+        {
+          "steps": 8,
+          "matching_digits": 18,
+          "compute_seconds": 0.020485724999844024
+        },
+        {
+          "steps": 16,
+          "matching_digits": 36,
+          "compute_seconds": 0.05940812299991194
+        },
+        {
+          "steps": 32,
+          "matching_digits": 76,
+          "compute_seconds": 0.2571430949999467
+        },
+        {
+          "steps": 64,
+          "matching_digits": 153,
+          "compute_seconds": 0.985336757000141
+        },
+        {
+          "steps": 128,
+          "matching_digits": 306,
+          "compute_seconds": 3.8842098449999867
+        }
+      ],
+      "research_date": "2026-12-05"
+    },
+    {
+      "id": "PI-CLS-008",
+      "backend": "recurrence",
+      "target_digits": 10000,
+      "status": "budget reached; target not reached",
+      "steps": 4096,
+      "matching_digits": 3135,
+      "search_and_verify_seconds": 12.04325849299994,
+      "attempts": [
+        {
+          "steps": 1,
+          "matching_digits": 0,
+          "compute_seconds": 0.0031454679999569635
+        },
+        {
+          "steps": 2,
+          "matching_digits": 1,
+          "compute_seconds": 0.0023847340000884287
+        },
+        {
+          "steps": 4,
+          "matching_digits": 2,
+          "compute_seconds": 0.004304343000057997
+        },
+        {
+          "steps": 8,
+          "matching_digits": 5,
+          "compute_seconds": 0.008174080999879152
+        },
+        {
+          "steps": 16,
+          "matching_digits": 10,
+          "compute_seconds": 0.015008934999968915
+        },
+        {
+          "steps": 32,
+          "matching_digits": 24,
+          "compute_seconds": 0.02905914500001927
+        },
+        {
+          "steps": 64,
+          "matching_digits": 49,
+          "compute_seconds": 0.05821481000020867
+        },
+        {
+          "steps": 128,
+          "matching_digits": 97,
+          "compute_seconds": 0.11909274899994671
+        },
+        {
+          "steps": 256,
+          "matching_digits": 195,
+          "compute_seconds": 0.23703769400003694
+        },
+        {
+          "steps": 512,
+          "matching_digits": 391,
+          "compute_seconds": 0.4752316209999208
+        },
+        {
+          "steps": 1024,
+          "matching_digits": 783,
+          "compute_seconds": 0.9363906540002063
+        },
+        {
+          "steps": 2048,
+          "matching_digits": 1567,
+          "compute_seconds": 1.886382014999981
+        },
+        {
+          "steps": 4096,
+          "matching_digits": 3135,
+          "compute_seconds": 3.803997576999791
+        }
+      ],
+      "research_date": "2026-12-05"
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "mpmath": "1.3.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "processor": "",
+    "logical_cpus": 9,
+    "arithmetic_backend": "python",
+    "timing": "perf_counter wall seconds; fresh compute includes setup; verification and target search reported separately; no claim of optimal implementation"
+  }
+}

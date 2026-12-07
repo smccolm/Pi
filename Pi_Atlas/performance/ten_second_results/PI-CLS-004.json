@@ -1,0 +1,3105 @@
+{
+  "id": "PI-CLS-004",
+  "name": "Alternating zeta square-root series",
+  "family": "CLS",
+  "selected": {
+    "backend": "cuda",
+    "workers": 1,
+    "target": 252120514154,
+    "elasticity": 0.95,
+    "first": 0.24,
+    "kernel": "catalogue",
+    "implementation": "CUDA parallel compensated binary64"
+  },
+  "strategy": "stream",
+  "best": 15,
+  "median": 15.0,
+  "minimum": 15,
+  "runs": [
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76665728881100,
+      "deadline_qpc_ns": 76675728881100,
+      "pid": 33008,
+      "kill_requested_ns": 10000000000,
+      "joined_ns": 10057045100,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.046875,
+      "average_cpu_cores": 1.0046875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3188100,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 305256200,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 606401000,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 907764400,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1208568500,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1509607100,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1810629600,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2111574400,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2412747200,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2713639900,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3014523900,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3315807000,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3616827100,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3917525600,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4218424200,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4519388800,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4820219800,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5121500300,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5422871600,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5723746600,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6024965400,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6327865300,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6628988800,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6930048500,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7230942800,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7531858100,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7832813900,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8133807500,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8435139500,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8736137700,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9036931300,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9337783600,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9638777000,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9939569900,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9939569900,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 5.879999662283808e-05,
+      "started_utc": "2026-12-05T17:46:32.040881+00:00",
+      "finished_utc": "2026-12-05T17:46:42.855236+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76676549685900,
+      "deadline_qpc_ns": 76686549685900,
+      "pid": 17156,
+      "kill_requested_ns": 10000000100,
+      "joined_ns": 10056881700,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.015625,
+      "average_cpu_cores": 1.0015625,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3510500,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 305444800,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 606815200,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 907904800,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1208663900,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1510029900,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1811127500,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2112147700,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2413586700,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2714403000,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3015273500,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3316773700,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3617817100,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3919115600,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4220466900,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4521459100,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4822162700,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5123355100,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5424309200,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5725396800,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6026719200,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6328076400,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6629124000,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6930578000,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7231509500,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7532560500,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7834256800,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8136188400,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8438018500,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8740440100,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9042404900,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9344116100,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9646333300,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9947971300,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9947971300,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 0.00010809999366756529,
+      "started_utc": "2026-12-05T17:46:42.859815+00:00",
+      "finished_utc": "2026-12-05T17:46:53.675990+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76687370440700,
+      "deadline_qpc_ns": 76697370440700,
+      "pid": 37540,
+      "kill_requested_ns": 10000000100,
+      "joined_ns": 10056497300,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.046875,
+      "average_cpu_cores": 1.0046875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3080900,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 305428600,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 607690100,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 909753000,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1211651600,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1513733500,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1815645100,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2117981700,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2420149100,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2721924200,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3023890600,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3325931400,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3630022900,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3931664000,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4233885800,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4535653600,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4839523700,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5141691300,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5443522800,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5745234500,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6047633800,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6349719000,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6651515300,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6954161500,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7255771400,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7557405900,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7859915400,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8161514800,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8462971800,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8765044500,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9066755200,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9368656100,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9670894900,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9972477600,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9972477600,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 7.950000872369856e-05,
+      "started_utc": "2026-12-05T17:46:53.680676+00:00",
+      "finished_utc": "2026-12-05T17:47:04.496299+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76698194460400,
+      "deadline_qpc_ns": 76708194460400,
+      "pid": 4880,
+      "kill_requested_ns": 10000104100,
+      "joined_ns": 10059042100,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.046875,
+      "average_cpu_cores": 1.0046875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3201800,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 305721500,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 607830100,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 909566600,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1211347200,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1513325600,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1814948000,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2116907600,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2418834800,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2720704000,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3022746600,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3324792300,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3626434300,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3928472400,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4230559800,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4532316200,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4834192400,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5136022600,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5437939900,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5739546000,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6041377400,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6343235700,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6645273900,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6947134400,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7249133100,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7550699200,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7852689800,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8154482000,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8456369500,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8758407700,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9060349800,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9362065500,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9664063900,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9965970200,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9965970200,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 0.0001264000020455569,
+      "started_utc": "2026-12-05T17:47:04.501048+00:00",
+      "finished_utc": "2026-12-05T17:47:15.322957+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76709023095900,
+      "deadline_qpc_ns": 76719023095900,
+      "pid": 34420,
+      "kill_requested_ns": 10000199400,
+      "joined_ns": 10058644600,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.0625,
+      "average_cpu_cores": 1.00625,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3022500,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 305091300,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 607576100,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 909183400,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1210878700,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1512927600,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1814824500,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2116780800,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2418741400,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2720519000,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3022333800,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3324475500,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3626386500,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3928154700,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4229984700,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4532042500,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4833682000,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5135674200,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5437359300,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5738859700,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6040957500,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6342522300,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6644425400,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6946417700,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7248046900,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7549607300,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7851306600,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8153145600,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8455029400,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8757062400,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9058773000,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9360652800,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9662563300,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9964390900,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9964390900,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 0.00012840000272262841,
+      "started_utc": "2026-12-05T17:47:15.323949+00:00",
+      "finished_utc": "2026-12-05T17:47:26.151196+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76719838089000,
+      "deadline_qpc_ns": 76729838089000,
+      "pid": 32060,
+      "kill_requested_ns": 10000000000,
+      "joined_ns": 10058805900,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.046875,
+      "average_cpu_cores": 1.0046875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 2851100,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 305664100,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 607829000,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 909696900,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1211407500,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1513496100,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1815483600,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2117000000,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2419053200,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2720898200,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3022612600,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3324800900,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3626788900,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3928625000,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4231042500,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4532695800,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4834445400,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5137504800,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5439244100,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5740913800,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6043185900,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6345220100,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6647056900,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6949381200,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7251015200,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7555093000,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7859378700,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8163329900,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8465225000,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8767725900,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9069548300,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9371739100,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9673880600,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9975747300,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9975747300,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 0.00010779999138321728,
+      "started_utc": "2026-12-05T17:47:26.156490+00:00",
+      "finished_utc": "2026-12-05T17:47:36.966299+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76730666093400,
+      "deadline_qpc_ns": 76740666093400,
+      "pid": 11880,
+      "kill_requested_ns": 10000037000,
+      "joined_ns": 10056337500,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.0625,
+      "average_cpu_cores": 1.00625,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3613900,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 306174300,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 609034400,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 911413800,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1213830400,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1516051700,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1818526600,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2121214300,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2423607900,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2726075500,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3028782300,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3331181700,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3633533900,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3935939700,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4238205000,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4540568900,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4843144700,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5145502800,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5447839600,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5750269200,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6052523500,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6354939500,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6657350800,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6959650800,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7261970300,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7564341700,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7866805400,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8169386000,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8471560400,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8774097400,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9076544000,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9378774400,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9681297200,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9983763200,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9983763200,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 0.0001078000059351325,
+      "started_utc": "2026-12-05T17:47:36.971076+00:00",
+      "finished_utc": "2026-12-05T17:47:47.791833+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76741486045600,
+      "deadline_qpc_ns": 76751486045600,
+      "pid": 34716,
+      "kill_requested_ns": 10000000100,
+      "joined_ns": 10057607800,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.03125,
+      "average_cpu_cores": 1.003125,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3506200,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 306101000,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 608005800,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 910039700,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1212625800,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1514574400,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1816462800,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2118528200,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2420457300,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2722399000,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3024651200,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3326285300,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3627929700,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3930208900,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4231811900,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4533640300,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4835842500,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5137779400,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5439593600,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5742445300,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6045571400,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6347394500,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6649323400,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6951141700,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7252766900,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7554930200,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7857069800,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8158960900,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8460965200,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8762711700,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9064395400,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9366409900,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9668560900,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9970480600,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9970480600,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 0.00010809999366756529,
+      "started_utc": "2026-12-05T17:47:47.796417+00:00",
+      "finished_utc": "2026-12-05T17:47:58.613069+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76752306085900,
+      "deadline_qpc_ns": 76762306085900,
+      "pid": 25580,
+      "kill_requested_ns": 10000000100,
+      "joined_ns": 10057795500,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.046875,
+      "average_cpu_cores": 1.0046875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3329500,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 305871000,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 608080000,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 909765400,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1211757400,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1514718800,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1817548400,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2120723300,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2423057900,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2724822100,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3026966300,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3328954100,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3630711600,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3932491400,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4234744300,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4536505600,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4838392000,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5140704000,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5442496700,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5744133400,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6045966800,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6347579400,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6649246700,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6951677900,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7253635800,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7555230500,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7857303900,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8159238200,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8461019800,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8763360300,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9065027200,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9366686700,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9668907800,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9971844700,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9971844700,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 9.479999425821006e-05,
+      "started_utc": "2026-12-05T17:47:58.617668+00:00",
+      "finished_utc": "2026-12-05T17:48:09.433258+00:00"
+    },
+    {
+      "id": "PI-CLS-004",
+      "backend": "cuda",
+      "implementation": "CUDA parallel compensated binary64",
+      "workers": 1,
+      "strategy": "stream",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 76763120801800,
+      "deadline_qpc_ns": 76773120801800,
+      "pid": 33440,
+      "kill_requested_ns": 10000000000,
+      "joined_ns": 10054472500,
+      "observed_exit_code": -15,
+      "cpu_seconds": 10.0625,
+      "average_cpu_cores": 1.00625,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 34,
+      "checkpoints": [
+        {
+          "received_ns": 3266400,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 1
+        },
+        {
+          "received_ns": 305773200,
+          "steps": 12606025707,
+          "working_dps": 16,
+          "work": 12606025707,
+          "bytes": 7
+        },
+        {
+          "received_ns": 607534500,
+          "steps": 25212051414,
+          "working_dps": 16,
+          "work": 25212051414,
+          "bytes": 7
+        },
+        {
+          "received_ns": 909156300,
+          "steps": 37818077121,
+          "working_dps": 16,
+          "work": 37818077121,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1211200200,
+          "steps": 50424102828,
+          "working_dps": 16,
+          "work": 50424102828,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1512844800,
+          "steps": 63030128535,
+          "working_dps": 16,
+          "work": 63030128535,
+          "bytes": 7
+        },
+        {
+          "received_ns": 1814530100,
+          "steps": 75636154242,
+          "working_dps": 16,
+          "work": 75636154242,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2116579500,
+          "steps": 88242179949,
+          "working_dps": 16,
+          "work": 88242179949,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2418177600,
+          "steps": 100848205656,
+          "working_dps": 16,
+          "work": 100848205656,
+          "bytes": 7
+        },
+        {
+          "received_ns": 2719981900,
+          "steps": 113454231363,
+          "working_dps": 16,
+          "work": 113454231363,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3021948100,
+          "steps": 126060257070,
+          "working_dps": 16,
+          "work": 126060257070,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3323611100,
+          "steps": 138666282777,
+          "working_dps": 16,
+          "work": 138666282777,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3625486300,
+          "steps": 151272308484,
+          "working_dps": 16,
+          "work": 151272308484,
+          "bytes": 7
+        },
+        {
+          "received_ns": 3927560800,
+          "steps": 163878334191,
+          "working_dps": 16,
+          "work": 163878334191,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4229165400,
+          "steps": 176484359898,
+          "working_dps": 16,
+          "work": 176484359898,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4531102200,
+          "steps": 189090385605,
+          "working_dps": 16,
+          "work": 189090385605,
+          "bytes": 7
+        },
+        {
+          "received_ns": 4832824700,
+          "steps": 201696411312,
+          "working_dps": 16,
+          "work": 201696411312,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5134641900,
+          "steps": 214302437019,
+          "working_dps": 16,
+          "work": 214302437019,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5436437100,
+          "steps": 226908462726,
+          "working_dps": 16,
+          "work": 226908462726,
+          "bytes": 7
+        },
+        {
+          "received_ns": 5738454600,
+          "steps": 239514488433,
+          "working_dps": 16,
+          "work": 239514488433,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6040231700,
+          "steps": 252120514140,
+          "working_dps": 16,
+          "work": 252120514140,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6341974800,
+          "steps": 264726539847,
+          "working_dps": 16,
+          "work": 264726539847,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6643931100,
+          "steps": 277332565554,
+          "working_dps": 16,
+          "work": 277332565554,
+          "bytes": 7
+        },
+        {
+          "received_ns": 6945545100,
+          "steps": 289938591261,
+          "working_dps": 16,
+          "work": 289938591261,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7247072500,
+          "steps": 302544616968,
+          "working_dps": 16,
+          "work": 302544616968,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7549015100,
+          "steps": 315150642675,
+          "working_dps": 16,
+          "work": 315150642675,
+          "bytes": 7
+        },
+        {
+          "received_ns": 7850661600,
+          "steps": 327756668382,
+          "working_dps": 16,
+          "work": 327756668382,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8152490500,
+          "steps": 340362694089,
+          "working_dps": 16,
+          "work": 340362694089,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8454486400,
+          "steps": 352968719796,
+          "working_dps": 16,
+          "work": 352968719796,
+          "bytes": 7
+        },
+        {
+          "received_ns": 8756476700,
+          "steps": 365574745503,
+          "working_dps": 16,
+          "work": 365574745503,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9058083600,
+          "steps": 378180771210,
+          "working_dps": 16,
+          "work": 378180771210,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9359764400,
+          "steps": 390786796917,
+          "working_dps": 16,
+          "work": 390786796917,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9661455700,
+          "steps": 403392822624,
+          "working_dps": 16,
+          "work": 403392822624,
+          "bytes": 7
+        },
+        {
+          "received_ns": 9963510500,
+          "steps": 415998848331,
+          "working_dps": 16,
+          "work": 415998848331,
+          "bytes": 7
+        }
+      ],
+      "status": "published",
+      "steps": 415998848331,
+      "working_dps": 16,
+      "work": 415998848331,
+      "last_report_ns": 9963510500,
+      "matching_digits": 15,
+      "verification_places": 384,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 1,
+      "pi_mismatch_digit": 2,
+      "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+      "certificate_bytes": 15,
+      "verification_seconds": 0.00010250000923406333,
+      "started_utc": "2026-12-05T17:48:09.437766+00:00",
+      "finished_utc": "2026-12-05T17:48:20.244675+00:00"
+    }
+  ],
+  "pilots": [
+    {
+      "plan": {
+        "backend": "cuda",
+        "workers": 1,
+        "target": 252120514154,
+        "elasticity": 0.95,
+        "first": 0.1,
+        "kernel": "catalogue",
+        "implementation": "CUDA parallel compensated binary64"
+      },
+      "mode": "batch",
+      "run": {
+        "id": "PI-CLS-004",
+        "backend": "cuda",
+        "implementation": "CUDA parallel compensated binary64",
+        "workers": 1,
+        "strategy": "batch",
+        "budget_ns": 10000000000,
+        "window_start_qpc_ns": 76644100150600,
+        "deadline_qpc_ns": 76654100150600,
+        "pid": 34400,
+        "kill_requested_ns": 10000126200,
+        "joined_ns": 10058326300,
+        "observed_exit_code": -15,
+        "cpu_seconds": 10.0625,
+        "average_cpu_cores": 1.00625,
+        "rejected_late_messages": 0,
+        "checkpoint_count": 3,
+        "checkpoints": [
+          {
+            "received_ns": 3332800,
+            "steps": 2,
+            "working_dps": 80,
+            "work": 2,
+            "bytes": 1
+          },
+          {
+            "received_ns": 603187100,
+            "steps": 25212051415,
+            "working_dps": 165,
+            "work": 25212051415,
+            "bytes": 7
+          },
+          {
+            "received_ns": 8459387100,
+            "steps": 332122310034,
+            "working_dps": 179,
+            "work": 332122310034,
+            "bytes": 7
+          }
+        ],
+        "status": "published",
+        "steps": 332122310034,
+        "working_dps": 179,
+        "work": 332122310034,
+        "last_report_ns": 8459387100,
+        "matching_digits": 15,
+        "verification_places": 384,
+        "integer_part_matches": true,
+        "candidate_mismatch_digit": 1,
+        "pi_mismatch_digit": 2,
+        "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+        "certificate_bytes": 15,
+        "verification_seconds": 0.0005483999993884936,
+        "started_utc": "2026-12-05T17:46:10.381552+00:00",
+        "finished_utc": "2026-12-05T17:46:21.228276+00:00"
+      }
+    },
+    {
+      "plan": {
+        "backend": "cuda",
+        "workers": 1,
+        "target": 252120514154,
+        "elasticity": 0.95,
+        "first": 0.24,
+        "kernel": "catalogue",
+        "implementation": "CUDA parallel compensated binary64"
+      },
+      "mode": "stream",
+      "run": {
+        "id": "PI-CLS-004",
+        "backend": "cuda",
+        "implementation": "CUDA parallel compensated binary64",
+        "workers": 1,
+        "strategy": "stream",
+        "budget_ns": 10000000000,
+        "window_start_qpc_ns": 76654910874900,
+        "deadline_qpc_ns": 76664910874900,
+        "pid": 19252,
+        "kill_requested_ns": 10000109900,
+        "joined_ns": 10060163900,
+        "observed_exit_code": -15,
+        "cpu_seconds": 10.0625,
+        "average_cpu_cores": 1.00625,
+        "rejected_late_messages": 0,
+        "checkpoint_count": 34,
+        "checkpoints": [
+          {
+            "received_ns": 3053000,
+            "steps": 2,
+            "working_dps": 80,
+            "work": 2,
+            "bytes": 1
+          },
+          {
+            "received_ns": 304958200,
+            "steps": 12606025707,
+            "working_dps": 16,
+            "work": 12606025707,
+            "bytes": 7
+          },
+          {
+            "received_ns": 606056600,
+            "steps": 25212051414,
+            "working_dps": 16,
+            "work": 25212051414,
+            "bytes": 7
+          },
+          {
+            "received_ns": 906910500,
+            "steps": 37818077121,
+            "working_dps": 16,
+            "work": 37818077121,
+            "bytes": 7
+          },
+          {
+            "received_ns": 1208118900,
+            "steps": 50424102828,
+            "working_dps": 16,
+            "work": 50424102828,
+            "bytes": 7
+          },
+          {
+            "received_ns": 1509381400,
+            "steps": 63030128535,
+            "working_dps": 16,
+            "work": 63030128535,
+            "bytes": 7
+          },
+          {
+            "received_ns": 1810185200,
+            "steps": 75636154242,
+            "working_dps": 16,
+            "work": 75636154242,
+            "bytes": 7
+          },
+          {
+            "received_ns": 2111152400,
+            "steps": 88242179949,
+            "working_dps": 16,
+            "work": 88242179949,
+            "bytes": 7
+          },
+          {
+            "received_ns": 2412223900,
+            "steps": 100848205656,
+            "working_dps": 16,
+            "work": 100848205656,
+            "bytes": 7
+          },
+          {
+            "received_ns": 2713021200,
+            "steps": 113454231363,
+            "working_dps": 16,
+            "work": 113454231363,
+            "bytes": 7
+          },
+          {
+            "received_ns": 3013975400,
+            "steps": 126060257070,
+            "working_dps": 16,
+            "work": 126060257070,
+            "bytes": 7
+          },
+          {
+            "received_ns": 3315014600,
+            "steps": 138666282777,
+            "working_dps": 16,
+            "work": 138666282777,
+            "bytes": 7
+          },
+          {
+            "received_ns": 3615872300,
+            "steps": 151272308484,
+            "working_dps": 16,
+            "work": 151272308484,
+            "bytes": 7
+          },
+          {
+            "received_ns": 3916837100,
+            "steps": 163878334191,
+            "working_dps": 16,
+            "work": 163878334191,
+            "bytes": 7
+          },
+          {
+            "received_ns": 4217730200,
+            "steps": 176484359898,
+            "working_dps": 16,
+            "work": 176484359898,
+            "bytes": 7
+          },
+          {
+            "received_ns": 4518424100,
+            "steps": 189090385605,
+            "working_dps": 16,
+            "work": 189090385605,
+            "bytes": 7
+          },
+          {
+            "received_ns": 4819402300,
+            "steps": 201696411312,
+            "working_dps": 16,
+            "work": 201696411312,
+            "bytes": 7
+          },
+          {
+            "received_ns": 5122806200,
+            "steps": 214302437019,
+            "working_dps": 16,
+            "work": 214302437019,
+            "bytes": 7
+          },
+          {
+            "received_ns": 5424743900,
+            "steps": 226908462726,
+            "working_dps": 16,
+            "work": 226908462726,
+            "bytes": 7
+          },
+          {
+            "received_ns": 5725825100,
+            "steps": 239514488433,
+            "working_dps": 16,
+            "work": 239514488433,
+            "bytes": 7
+          },
+          {
+            "received_ns": 6027052600,
+            "steps": 252120514140,
+            "working_dps": 16,
+            "work": 252120514140,
+            "bytes": 7
+          },
+          {
+            "received_ns": 6327777200,
+            "steps": 264726539847,
+            "working_dps": 16,
+            "work": 264726539847,
+            "bytes": 7
+          },
+          {
+            "received_ns": 6628579700,
+            "steps": 277332565554,
+            "working_dps": 16,
+            "work": 277332565554,
+            "bytes": 7
+          },
+          {
+            "received_ns": 6929662900,
+            "steps": 289938591261,
+            "working_dps": 16,
+            "work": 289938591261,
+            "bytes": 7
+          },
+          {
+            "received_ns": 7230624100,
+            "steps": 302544616968,
+            "working_dps": 16,
+            "work": 302544616968,
+            "bytes": 7
+          },
+          {
+            "received_ns": 7531353300,
+            "steps": 315150642675,
+            "working_dps": 16,
+            "work": 315150642675,
+            "bytes": 7
+          },
+          {
+            "received_ns": 7832732900,
+            "steps": 327756668382,
+            "working_dps": 16,
+            "work": 327756668382,
+            "bytes": 7
+          },
+          {
+            "received_ns": 8133658200,
+            "steps": 340362694089,
+            "working_dps": 16,
+            "work": 340362694089,
+            "bytes": 7
+          },
+          {
+            "received_ns": 8434495700,
+            "steps": 352968719796,
+            "working_dps": 16,
+            "work": 352968719796,
+            "bytes": 7
+          },
+          {
+            "received_ns": 8735882300,
+            "steps": 365574745503,
+            "working_dps": 16,
+            "work": 365574745503,
+            "bytes": 7
+          },
+          {
+            "received_ns": 9036805200,
+            "steps": 378180771210,
+            "working_dps": 16,
+            "work": 378180771210,
+            "bytes": 7
+          },
+          {
+            "received_ns": 9337875400,
+            "steps": 390786796917,
+            "working_dps": 16,
+            "work": 390786796917,
+            "bytes": 7
+          },
+          {
+            "received_ns": 9639151300,
+            "steps": 403392822624,
+            "working_dps": 16,
+            "work": 403392822624,
+            "bytes": 7
+          },
+          {
+            "received_ns": 9939940200,
+            "steps": 415998848331,
+            "working_dps": 16,
+            "work": 415998848331,
+            "bytes": 7
+          }
+        ],
+        "status": "published",
+        "steps": 415998848331,
+        "working_dps": 16,
+        "work": 415998848331,
+        "last_report_ns": 9939940200,
+        "matching_digits": 15,
+        "verification_places": 384,
+        "integer_part_matches": true,
+        "candidate_mismatch_digit": 1,
+        "pi_mismatch_digit": 2,
+        "certificate_sha256": "6e064040246976f759d2a7ff88a30ee7c9ed7a2720d81f54450fedd72054af35",
+        "certificate_bytes": 15,
+        "verification_seconds": 8.859999070409685e-05,
+        "started_utc": "2026-12-05T17:46:21.228619+00:00",
+        "finished_utc": "2026-12-05T17:46:32.040390+00:00"
+      }
+    }
+  ]
+}

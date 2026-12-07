@@ -1,0 +1,189 @@
+{
+  "id": "PI-ITR-002",
+  "backend": "native",
+  "implementation": "MPFR recurrence with completed-update checkpoints",
+  "workers": 1,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 99249708379000,
+  "deadline_qpc_ns": 99259708379000,
+  "pid": 34784,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10007544200,
+  "observed_exit_code": -15,
+  "cpu_seconds": 9.984375,
+  "average_cpu_cores": 0.9984375,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 22,
+  "checkpoints": [
+    {
+      "received_ns": 246800,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 46
+    },
+    {
+      "received_ns": 846852300,
+      "steps": 2,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 1189553700,
+      "steps": 3,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 1530127300,
+      "steps": 4,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 1869946700,
+      "steps": 5,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 2206550600,
+      "steps": 6,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 2542518300,
+      "steps": 7,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 2881410400,
+      "steps": 8,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 3219547000,
+      "steps": 9,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 3558229400,
+      "steps": 10,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 3896973300,
+      "steps": 11,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 4235873600,
+      "steps": 12,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 4576958900,
+      "steps": 13,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 4915601000,
+      "steps": 14,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 5254967500,
+      "steps": 15,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 5591293900,
+      "steps": 16,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 5928284200,
+      "steps": 17,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 6271736500,
+      "steps": 18,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 6606266300,
+      "steps": 19,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 6939110600,
+      "steps": 20,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 7264002600,
+      "steps": 21,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    },
+    {
+      "received_ns": 7578604700,
+      "steps": 22,
+      "working_dps": 4615203,
+      "work": 4615203,
+      "bytes": 1916437
+    }
+  ],
+  "status": "published",
+  "steps": 22,
+  "working_dps": 4615203,
+  "work": 4615203,
+  "last_report_ns": 7578604700,
+  "matching_digits": 4615238,
+  "verification_places": 4653056,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 2,
+  "pi_mismatch_digit": 3,
+  "certificate_sha256": "91a6516f9c8ce8fb78a244f8ba2fd1e4eb24de28999d2c4601c6411eee260304",
+  "certificate_bytes": 1916445,
+  "verification_seconds": 0.004167799997958355,
+  "started_utc": "2026-12-06T00:02:55.298814+00:00",
+  "finished_utc": "2026-12-06T00:03:05.701961+00:00"
+}

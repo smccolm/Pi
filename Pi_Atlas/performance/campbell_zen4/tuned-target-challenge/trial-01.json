@@ -1,0 +1,33 @@
+{
+  "id": "Campbell-13260",
+  "backend": "native",
+  "implementation": "Campbell finite sum via specialized elliptic recurrence",
+  "workers": 16,
+  "strategy": "fresh-targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 132256286108600,
+  "deadline_qpc_ns": 132266286108600,
+  "pid": 41528,
+  "kill_requested_ns": 10000734600,
+  "joined_ns": 10013810400,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 1,
+  "checkpoints": [
+    {
+      "received_ns": 57881300,
+      "steps": 750,
+      "working_dps": 115450,
+      "work": 12,
+      "bytes": 47985
+    }
+  ],
+  "status": "published",
+  "steps": 750,
+  "working_dps": 115450,
+  "work": 12,
+  "last_report_ns": 57881300,
+  "certificate_sha256": "9297e17ba4d15bf99501c7ff2583feeee0c69ae1d2ee3d05aa27a2f514c261b9",
+  "trial": 1,
+  "started_utc": "2026-12-06T09:13:01.519397+00:00"
+}

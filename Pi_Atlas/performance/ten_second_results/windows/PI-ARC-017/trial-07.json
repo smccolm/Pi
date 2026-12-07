@@ -1,0 +1,105 @@
+{
+  "id": "PI-ARC-017",
+  "backend": "native",
+  "implementation": "Integer-polynomial binary splitting per rational component",
+  "workers": 16,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 73153551993600,
+  "deadline_qpc_ns": 73163551993600,
+  "pid": 35476,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10007724800,
+  "observed_exit_code": -15,
+  "cpu_seconds": 37.3125,
+  "average_cpu_cores": 3.73125,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 10,
+  "checkpoints": [
+    {
+      "received_ns": 1271900,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 47
+    },
+    {
+      "received_ns": 44715700,
+      "steps": 60674,
+      "working_dps": 191712,
+      "work": 191682,
+      "bytes": 79620
+    },
+    {
+      "received_ns": 505204700,
+      "steps": 404455,
+      "working_dps": 1277911,
+      "work": 1277881,
+      "bytes": 530654
+    },
+    {
+      "received_ns": 1056256400,
+      "steps": 461077,
+      "working_dps": 1456814,
+      "work": 1456784,
+      "bytes": 604942
+    },
+    {
+      "received_ns": 1688039400,
+      "steps": 525627,
+      "working_dps": 1660763,
+      "work": 1660733,
+      "bytes": 689630
+    },
+    {
+      "received_ns": 2439313900,
+      "steps": 599214,
+      "working_dps": 1893265,
+      "work": 1893235,
+      "bytes": 786175
+    },
+    {
+      "received_ns": 3713004400,
+      "steps": 683102,
+      "working_dps": 2158317,
+      "work": 2158287,
+      "bytes": 896235
+    },
+    {
+      "received_ns": 5311271200,
+      "steps": 778736,
+      "working_dps": 2460477,
+      "work": 2460447,
+      "bytes": 1021704
+    },
+    {
+      "received_ns": 7238012100,
+      "steps": 887758,
+      "working_dps": 2804939,
+      "work": 2804909,
+      "bytes": 1164739
+    },
+    {
+      "received_ns": 9577410200,
+      "steps": 1012043,
+      "working_dps": 3197626,
+      "work": 3197596,
+      "bytes": 1327799
+    }
+  ],
+  "status": "published",
+  "steps": 1012043,
+  "working_dps": 3197626,
+  "work": 3197596,
+  "last_report_ns": 9577410200,
+  "matching_digits": 3197623,
+  "verification_places": 3211264,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 4,
+  "pi_mismatch_digit": 3,
+  "certificate_sha256": "137cb2ae69ba44ac93b91ffdc6282bb2c19d0a4683cf8ecbf733ae1eb311fd45",
+  "certificate_bytes": 1327807,
+  "verification_seconds": 0.003157900006044656,
+  "started_utc": "2026-12-05T16:48:00.238222+00:00",
+  "finished_utc": "2026-12-05T16:48:10.635866+00:00"
+}

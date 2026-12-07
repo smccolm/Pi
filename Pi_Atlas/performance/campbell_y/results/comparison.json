@@ -1,0 +1,176 @@
+{
+  "metric": "Median verified decimal places in ten ten-second windows per implementation",
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "solver_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+  "y_custom": {
+    "Campbell": {
+      "scores": [
+        769365,
+        769365,
+        769365,
+        769365,
+        769365,
+        769365,
+        769365,
+        769365,
+        769365,
+        769365
+      ],
+      "terms": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "receipt_seconds": [
+        9.5412797,
+        9.4481092,
+        9.250328,
+        9.5074514,
+        9.572049,
+        9.4258713,
+        9.4556214,
+        9.4227814,
+        9.8834412,
+        9.6441049
+      ],
+      "median": 769365.0,
+      "best": 769365,
+      "mean_digits_per_second": 76936.5
+    },
+    "Chudnovsky": {
+      "scores": [
+        120261,
+        120261,
+        120261,
+        120261,
+        120261,
+        120261,
+        120261,
+        120261,
+        120261,
+        120261
+      ],
+      "terms": [
+        8480,
+        8480,
+        8480,
+        8480,
+        8480,
+        8480,
+        8480,
+        8480,
+        8480,
+        8480
+      ],
+      "receipt_seconds": [
+        9.3963972,
+        9.4206998,
+        9.4237007,
+        9.4013481,
+        9.5928912,
+        9.5052632,
+        9.4723082,
+        9.5243741,
+        9.4331868,
+        9.9933143
+      ],
+      "median": 120261.0,
+      "best": 120261,
+      "mean_digits_per_second": 12026.1
+    }
+  },
+  "original_scores": {
+    "chudnovsky_y_builtin": [
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796,
+      288988796
+    ],
+    "chudnovsky_c": [
+      69490073,
+      69490073,
+      69490073,
+      69490073,
+      69490073,
+      69490073,
+      69490073,
+      69490073,
+      69490073,
+      69490073
+    ],
+    "campbell_c": [
+      3692956,
+      3692956,
+      3692956,
+      3692956,
+      3692956,
+      3692956,
+      3692956,
+      3692956,
+      3692956,
+      3692956
+    ]
+  },
+  "median_ratios": {
+    "original_gap": 78.25405880817426,
+    "campbell_over_chudnovsky_matched_expression": 6.397460523361688,
+    "builtin_chudnovsky_over_custom_expression_campbell": 375.6198891293469,
+    "builtin_chudnovsky_over_custom_expression_chudnovsky": 2403.013412494491,
+    "c_campbell_over_custom_expression_campbell": 4.800005199092758,
+    "c_chudnovsky_over_c_campbell": 18.816924165898538,
+    "builtin_chudnovsky_over_c_chudnovsky": 4.1587061795143025
+  },
+  "median_solver_log_stats": {
+    "Campbell": {
+      "solver_computation_seconds": 5.0235,
+      "cpu_utilization_percent": 128.16,
+      "multicore_efficiency_percent": 4.005
+    },
+    "Chudnovsky": {
+      "solver_computation_seconds": 2.4210000000000003,
+      "cpu_utilization_percent": 48.650000000000006,
+      "multicore_efficiency_percent": 1.52
+    },
+    "builtin_chudnovsky": {
+      "solver_computation_seconds": 4.853,
+      "cpu_utilization_percent": 2373.8599999999997,
+      "multicore_efficiency_percent": 74.18
+    }
+  },
+  "finite_sum_checks": {
+    "352a88cf5f18c69355d8160f183ef82279ea51f556aad9c2b833a3e23f25daa2": {
+      "name": "Campbell",
+      "terms": 5000,
+      "hex_places": 638965,
+      "matching_digits": 769365,
+      "verification_places": 786432,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 2,
+      "pi_mismatch_digit": 0
+    },
+    "e5fb53e47adf128c127b2ee6e1e2ecbf79d618dc4cbf4741e131929486982fb8": {
+      "name": "Chudnovsky",
+      "terms": 8480,
+      "hex_places": 99891,
+      "matching_digits": 120261,
+      "verification_places": 131072,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 9,
+      "pi_mismatch_digit": 4
+    }
+  },
+  "report_pdf_sha256": "34bbc3bae1f80b9b9a5da5f33acd57ea797cc3abfd1725de22ce471ce1a8cab1"
+}

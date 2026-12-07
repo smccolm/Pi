@@ -1,0 +1,2 @@
+# Preserve the recorded byte hashes of sources and benchmark inputs on every OS.
+* -text

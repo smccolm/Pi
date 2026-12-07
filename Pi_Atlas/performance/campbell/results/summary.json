@@ -1,0 +1,26 @@
+{
+  "formula": "Campbell r=13260",
+  "pilot": false,
+  "trials": 10,
+  "seconds_per_trial": 10,
+  "scores": [
+    3692956,
+    3692956,
+    3692956,
+    3692956,
+    3692956,
+    3692956,
+    3692956,
+    3692956,
+    3692956,
+    3692956
+  ],
+  "best": 3692956,
+  "median": 3692956.0,
+  "minimum": 3692956,
+  "mean_digits_per_second": 369295.6,
+  "best_trial_terms": 24000,
+  "ycruncher_best": 288988796,
+  "ycruncher_summary_sha256": "31c7c845ceb31845ab04e80ab40e9039a805925d423d3ee4ab8c845b4f6ba884",
+  "beat_ycruncher": false
+}

@@ -1,0 +1,1654 @@
+{
+  "PI-HYP-018": {
+    "type": "geometric",
+    "digits_per_step": 14.181647462725477,
+    "anchor_n": 8,
+    "anchor_digits": 112.86405315313034
+  },
+  "PI-HYP-012": {
+    "type": "geometric",
+    "digits_per_step": 5.89093717026364,
+    "anchor_n": 8,
+    "anchor_digits": 46.71100551268271
+  },
+  "PI-BIN-023": {
+    "type": "geometric",
+    "digits_per_step": 14.181647462725477,
+    "anchor_n": 8,
+    "anchor_digits": 115.80852082472886
+  },
+  "PI-HYP-011": {
+    "type": "geometric",
+    "digits_per_step": 4.413634997198556,
+    "anchor_n": 8,
+    "anchor_digits": 34.97711531570437
+  },
+  "PI-HYP-017": {
+    "type": "geometric",
+    "digits_per_step": 7.9825407783902,
+    "anchor_n": 8,
+    "anchor_digits": 63.34678949285801
+  },
+  "PI-HYP-048": {
+    "type": "geometric",
+    "digits_per_step": 7.930358029458563,
+    "anchor_n": 8,
+    "anchor_digits": 63.04603948462784
+  },
+  "PI-HYP-047": {
+    "type": "geometric",
+    "digits_per_step": 5.70926996097583,
+    "anchor_n": 8,
+    "anchor_digits": 45.37311724098536
+  },
+  "PI-HYP-015": {
+    "type": "geometric",
+    "digits_per_step": 3.3803921600570273,
+    "anchor_n": 8,
+    "anchor_digits": 26.7818081459025
+  },
+  "PI-HYP-115": {
+    "type": "geometric",
+    "digits_per_step": 5.3979400086720375,
+    "anchor_n": 8,
+    "anchor_digits": 42.72850308504913
+  },
+  "PI-HYP-010": {
+    "type": "geometric",
+    "digits_per_step": 2.510545010206612,
+    "anchor_n": 8,
+    "anchor_digits": 19.893649463860136
+  },
+  "PI-HYP-016": {
+    "type": "geometric",
+    "digits_per_step": 3.9912703891951,
+    "anchor_n": 8,
+    "anchor_digits": 31.62570413277598
+  },
+  "PI-HYP-046": {
+    "type": "geometric",
+    "digits_per_step": 3.8519374645445623,
+    "anchor_n": 8,
+    "anchor_digits": 30.614850462056914
+  },
+  "PI-HYP-114": {
+    "type": "geometric",
+    "digits_per_step": 3.480581786829169,
+    "anchor_n": 8,
+    "anchor_digits": 27.518202419399174
+  },
+  "PI-HYP-020": {
+    "type": "geometric",
+    "digits_per_step": 3.010299956639812,
+    "anchor_n": 8,
+    "anchor_digits": 23.802244275795974
+  },
+  "PI-HYP-007": {
+    "type": "geometric",
+    "digits_per_step": 3.982076803158991,
+    "anchor_n": 8,
+    "anchor_digits": 31.648080714207964
+  },
+  "PI-BIN-021": {
+    "type": "geometric",
+    "digits_per_step": 1.806179973983887,
+    "anchor_n": 8,
+    "anchor_digits": 9.167087056949834
+  },
+  "PI-BIN-011": {
+    "type": "geometric",
+    "digits_per_step": 2.510545010206612,
+    "anchor_n": 8,
+    "anchor_digits": 17.819130703047552
+  },
+  "PI-DIG-002": {
+    "type": "geometric",
+    "digits_per_step": 3.010299956639812,
+    "anchor_n": 8,
+    "anchor_digits": 25.771902774927458
+  },
+  "PI-HYP-113": {
+    "type": "geometric",
+    "digits_per_step": 3.010299956639812,
+    "anchor_n": 8,
+    "anchor_digits": 23.794381832906225
+  },
+  "PI-HYP-014": {
+    "type": "geometric",
+    "digits_per_step": 1.9084850188786497,
+    "anchor_n": 8,
+    "anchor_digits": 15.130522791850508
+  },
+  "PI-HYP-002": {
+    "type": "geometric",
+    "digits_per_step": 1.806179973983887,
+    "anchor_n": 8,
+    "anchor_digits": 14.240740694048363
+  },
+  "PI-BIN-022": {
+    "type": "geometric",
+    "digits_per_step": 1.806179973983887,
+    "anchor_n": 8,
+    "anchor_digits": 7.881600362865266
+  },
+  "PI-HYP-112": {
+    "type": "geometric",
+    "digits_per_step": 1.9030899869919435,
+    "anchor_n": 8,
+    "anchor_digits": 15.045004935999332
+  },
+  "PI-HYP-045": {
+    "type": "geometric",
+    "digits_per_step": 2.709269960975831,
+    "anchor_n": 8,
+    "anchor_digits": 21.549528594334685
+  },
+  "PI-HYP-009": {
+    "type": "geometric",
+    "digits_per_step": 1.6812412373755872,
+    "anchor_n": 8,
+    "anchor_digits": 13.341464453160608
+  },
+  "PI-ARC-012": {
+    "type": "geometric",
+    "digits_per_step": 1.130333768495006,
+    "anchor_n": 8,
+    "anchor_digits": 9.121638141581782
+  },
+  "PI-BIN-007": {
+    "type": "geometric",
+    "digits_per_step": 1.130333768495006,
+    "anchor_n": 8,
+    "anchor_digits": 5.639178751556615
+  },
+  "PI-BIN-008": {
+    "type": "geometric",
+    "digits_per_step": 1.4313637641589874,
+    "anchor_n": 8,
+    "anchor_digits": 9.126891847083868
+  },
+  "PI-BIN-009": {
+    "type": "geometric",
+    "digits_per_step": 1.130333768495006,
+    "anchor_n": 8,
+    "anchor_digits": 5.882721189965879
+  },
+  "PI-HYP-027": {
+    "type": "geometric",
+    "digits_per_step": 2.2210880684827314,
+    "anchor_n": 8,
+    "anchor_digits": 17.679510548818463
+  },
+  "PI-BIN-004": {
+    "type": "geometric",
+    "digits_per_step": 1.2041199826559248,
+    "anchor_n": 8,
+    "anchor_digits": 4.641088407644803
+  },
+  "PI-HYP-004": {
+    "type": "geometric",
+    "digits_per_step": 1.130333768495006,
+    "anchor_n": 8,
+    "anchor_digits": 8.941429071226528
+  },
+  "PI-BIN-003": {
+    "type": "geometric",
+    "digits_per_step": 0.9030899869919435,
+    "anchor_n": 8,
+    "anchor_digits": 3.4839225084240777
+  },
+  "PI-HYP-005": {
+    "type": "geometric",
+    "digits_per_step": 1.494850021680094,
+    "anchor_n": 8,
+    "anchor_digits": 11.818305536573169
+  },
+  "PI-HYP-006": {
+    "type": "geometric",
+    "digits_per_step": 1.494850021680094,
+    "anchor_n": 8,
+    "anchor_digits": 11.926343797984346
+  },
+  "PI-BIN-019": {
+    "type": "geometric",
+    "digits_per_step": 1.2041199826559248,
+    "anchor_n": 8,
+    "anchor_digits": 9.702190934861854
+  },
+  "PI-HYP-077": {
+    "type": "geometric",
+    "digits_per_step": 1.1904411335953138,
+    "anchor_n": 8,
+    "anchor_digits": 9.476912819899583
+  },
+  "PI-HYP-111": {
+    "type": "geometric",
+    "digits_per_step": 1.2041199826559248,
+    "anchor_n": 8,
+    "anchor_digits": 9.544950147906416
+  },
+  "PI-ARC-011": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 6.173127728565241
+  },
+  "PI-HYP-044": {
+    "type": "geometric",
+    "digits_per_step": 1.2779061968168435,
+    "anchor_n": 8,
+    "anchor_digits": 10.225571685436849
+  },
+  "PI-HYP-013": {
+    "type": "geometric",
+    "digits_per_step": 0.9542425094393249,
+    "anchor_n": 8,
+    "anchor_digits": 7.585921862597899
+  },
+  "PI-BIN-001": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 2.3049060121706364
+  },
+  "PI-HYP-142": {
+    "type": "geometric",
+    "digits_per_step": 0.9030899869919435,
+    "anchor_n": 8,
+    "anchor_digits": 7.160963602616079
+  },
+  "PI-BIN-018": {
+    "type": "geometric",
+    "digits_per_step": 0.3010299956639812,
+    "anchor_n": 8,
+    "anchor_digits": 1.0755759937768146
+  },
+  "PI-HYP-008": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 4.872919604183958
+  },
+  "PI-BIN-005": {
+    "type": "geometric",
+    "digits_per_step": 0.4033350405587438,
+    "anchor_n": 8,
+    "anchor_digits": 1.0359615867673406
+  },
+  "PI-DIG-004": {
+    "type": "geometric",
+    "digits_per_step": 1.806179973983887,
+    "anchor_n": 8,
+    "anchor_digits": 17.294744213397216
+  },
+  "PI-HYP-001": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 4.737391702874162
+  },
+  "PI-BIN-010": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 2.359684173616583
+  },
+  "PI-ARC-008": {
+    "type": "geometric",
+    "digits_per_step": 0.3010299956639812,
+    "anchor_n": 8,
+    "anchor_digits": 2.350361780561063
+  },
+  "PI-BIN-015": {
+    "type": "geometric",
+    "digits_per_step": 0.4997549464331998,
+    "anchor_n": 8,
+    "anchor_digits": 0.0
+  },
+  "PI-HYP-026": {
+    "type": "geometric",
+    "digits_per_step": 0.6655462488490691,
+    "anchor_n": 8,
+    "anchor_digits": 5.338910605609275
+  },
+  "PI-ARC-014": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 7.108695474123715
+  },
+  "PI-ITR-002": {
+    "type": "iteration order",
+    "order": 2,
+    "anchor_n": 2,
+    "anchor_digits": 8.1321643160477
+  },
+  "PI-DIG-003": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 5.733657942158902
+  },
+  "PI-ITR-003": {
+    "type": "iteration order",
+    "order": 3,
+    "anchor_n": 2,
+    "anchor_digits": 21.546689097742043
+  },
+  "PI-ITR-004": {
+    "type": "iteration order",
+    "order": 4,
+    "anchor_n": 2,
+    "anchor_digits": 40.26184524884311
+  },
+  "PI-ITR-005": {
+    "type": "iteration order",
+    "order": 9,
+    "anchor_n": 2,
+    "anchor_digits": 21.66114003316141
+  },
+  "PI-BIN-020": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 7.6000501352959065
+  },
+  "PI-HYP-065": {
+    "type": "geometric",
+    "digits_per_step": 0.4033350405587438,
+    "anchor_n": 8,
+    "anchor_digits": 3.193670182308921
+  },
+  "PI-ARC-017": {
+    "type": "geometric",
+    "digits_per_step": 3.1595671932336202,
+    "anchor_n": 8,
+    "anchor_digits": 26.405063556794584
+  },
+  "PI-HYP-094": {
+    "type": "geometric",
+    "digits_per_step": 0.3010299956639812,
+    "anchor_n": 8,
+    "anchor_digits": 2.3408443390355806
+  },
+  "PI-ARC-006": {
+    "type": "geometric",
+    "digits_per_step": 3.511749711344983,
+    "anchor_n": 8,
+    "anchor_digits": 28.83492838281388
+  },
+  "PI-ARC-005": {
+    "type": "geometric",
+    "digits_per_step": 3.3803921600570273,
+    "anchor_n": 8,
+    "anchor_digits": 28.202103200821888
+  },
+  "PI-ARC-016": {
+    "type": "geometric",
+    "digits_per_step": 2.510545010206612,
+    "anchor_n": 8,
+    "anchor_digits": 20.890037898749814
+  },
+  "PI-HYP-043": {
+    "type": "geometric",
+    "digits_per_step": 0.2907300390241692,
+    "anchor_n": 8,
+    "anchor_digits": 2.495597567237858
+  },
+  "PI-BIN-006": {
+    "type": "geometric",
+    "digits_per_step": 0.4033350405587438,
+    "anchor_n": 8,
+    "anchor_digits": 0.0
+  },
+  "PI-DIG-005": {
+    "type": "geometric",
+    "digits_per_step": 2.8627275283179747,
+    "anchor_n": 8,
+    "anchor_digits": 25.82479669869149
+  },
+  "PI-HYP-110": {
+    "type": "geometric",
+    "digits_per_step": 0.2498774732165999,
+    "anchor_n": 8,
+    "anchor_digits": 2.1208355387220457
+  },
+  "PI-ARC-018": {
+    "type": "geometric",
+    "digits_per_step": 1.806179973983887,
+    "anchor_n": 8,
+    "anchor_digits": 15.208796033209033
+  },
+  "PI-DIG-006": {
+    "type": "geometric",
+    "digits_per_step": 2.8627275283179747,
+    "anchor_n": 8,
+    "anchor_digits": 26.272966174235627
+  },
+  "PI-ARC-002": {
+    "type": "geometric",
+    "digits_per_step": 1.3979400086720377,
+    "anchor_n": 8,
+    "anchor_digits": 11.92408466481995
+  },
+  "PI-ARC-004": {
+    "type": "geometric",
+    "digits_per_step": 1.2041199826559248,
+    "anchor_n": 8,
+    "anchor_digits": 10.409905215800125
+  },
+  "PI-CLS-008": {
+    "type": "geometric fit",
+    "digits_per_step": 0.7655205106435773,
+    "anchor_n": 96,
+    "anchor_digits": 73.54283616869512
+  },
+  "PI-ARC-003": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 5.833400647769313
+  },
+  "PI-ARC-001": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 5.832910541578923
+  },
+  "PI-ARC-007": {
+    "type": "geometric",
+    "digits_per_step": 0.47712125471966244,
+    "anchor_n": 8,
+    "anchor_digits": 4.6209185233905234
+  },
+  "PI-BIN-014": {
+    "type": "geometric",
+    "digits_per_step": 0.07378621416091867,
+    "anchor_n": 8,
+    "anchor_digits": 0.0
+  },
+  "PI-DIG-001": {
+    "type": "geometric",
+    "digits_per_step": 1.2041199826559248,
+    "anchor_n": 8,
+    "anchor_digits": 12.085903671693307
+  },
+  "PI-CLS-009": {
+    "type": "geometric fit",
+    "digits_per_step": 1.1440085557046151,
+    "anchor_n": 96,
+    "anchor_digits": 110.25157748691159
+  },
+  "PI-BIN-013": {
+    "type": "geometric",
+    "digits_per_step": 0.022633691713537376,
+    "anchor_n": 8,
+    "anchor_digits": 0.0
+  },
+  "PI-HYP-064": {
+    "type": "geometric",
+    "digits_per_step": 24.152120415947646,
+    "anchor_n": 8,
+    "anchor_digits": 192.43176950203022
+  },
+  "PI-ARC-013": {
+    "type": "geometric",
+    "digits_per_step": 9.842780098535847,
+    "anchor_n": 8,
+    "anchor_digits": 80.18244122064792
+  },
+  "PI-HYP-062": {
+    "type": "geometric",
+    "digits_per_step": 17.677949710658375,
+    "anchor_n": 8,
+    "anchor_digits": 140.7552566148468
+  },
+  "PI-HYP-076": {
+    "type": "geometric",
+    "digits_per_step": 16.39839021224319,
+    "anchor_n": 8,
+    "anchor_digits": 130.41693341510302
+  },
+  "PI-HYP-092": {
+    "type": "geometric",
+    "digits_per_step": 16.546282110965677,
+    "anchor_n": 8,
+    "anchor_digits": 131.59667650417055
+  },
+  "PI-HYP-075": {
+    "type": "geometric",
+    "digits_per_step": 13.148043927056497,
+    "anchor_n": 8,
+    "anchor_digits": 104.49630715662477
+  },
+  "PI-HYP-059": {
+    "type": "geometric",
+    "digits_per_step": 11.8941220226216,
+    "anchor_n": 8,
+    "anchor_digits": 94.62478695094954
+  },
+  "PI-HYP-089": {
+    "type": "geometric",
+    "digits_per_step": 11.029308731807843,
+    "anchor_n": 8,
+    "anchor_digits": 87.60977333761849
+  },
+  "PI-HYP-088": {
+    "type": "geometric",
+    "digits_per_step": 10.749329097692675,
+    "anchor_n": 8,
+    "anchor_digits": 85.37904347495189
+  },
+  "PI-HYP-086": {
+    "type": "geometric",
+    "digits_per_step": 9.248996711836076,
+    "anchor_n": 8,
+    "anchor_digits": 73.42873482185406
+  },
+  "PI-HYP-072": {
+    "type": "geometric",
+    "digits_per_step": 9.64160572353187,
+    "anchor_n": 8,
+    "anchor_digits": 76.55528663990377
+  },
+  "PI-HYP-084": {
+    "type": "geometric",
+    "digits_per_step": 7.142394498869939,
+    "anchor_n": 8,
+    "anchor_digits": 56.66203671526587
+  },
+  "PI-CMP-001": {
+    "type": "geometric",
+    "digits_per_step": 999.0273458503573,
+    "anchor_n": 8,
+    "anchor_digits": 7993.382742958841
+  },
+  "PI-HYP-071": {
+    "type": "geometric",
+    "digits_per_step": 6.433929463936634,
+    "anchor_n": 8,
+    "anchor_digits": 51.02759311869505
+  },
+  "PI-ARC-010": {
+    "type": "geometric",
+    "digits_per_step": 999.6294058416852,
+    "anchor_n": 8,
+    "anchor_digits": 7997.768545782166
+  },
+  "PI-HYP-083": {
+    "type": "geometric",
+    "digits_per_step": 6.74427482514824,
+    "anchor_n": 8,
+    "anchor_digits": 53.49546437011578
+  },
+  "PI-HYP-019": {
+    "type": "geometric",
+    "digits_per_step": 24.955899657654268,
+    "anchor_n": 8,
+    "anchor_digits": 198.84946651372965
+  },
+  "PI-HYP-070": {
+    "type": "geometric",
+    "digits_per_step": 5.547373420674654,
+    "anchor_n": 8,
+    "anchor_digits": 43.98073427000251
+  },
+  "PI-HYP-082": {
+    "type": "geometric",
+    "digits_per_step": 5.4295048165332735,
+    "anchor_n": 8,
+    "anchor_digits": 43.04422490832351
+  },
+  "PI-HYP-069": {
+    "type": "geometric",
+    "digits_per_step": 4.811363812671215,
+    "anchor_n": 8,
+    "anchor_digits": 38.134515486822345
+  },
+  "PI-HYP-063": {
+    "type": "geometric",
+    "digits_per_step": 19.056549581038695,
+    "anchor_n": 8,
+    "anchor_digits": 151.75640340765602
+  },
+  "PI-HYP-093": {
+    "type": "geometric",
+    "digits_per_step": 19.293494463886606,
+    "anchor_n": 8,
+    "anchor_digits": 153.51575075774636
+  },
+  "PI-HYP-052": {
+    "type": "geometric",
+    "digits_per_step": 4.834212886320617,
+    "anchor_n": 8,
+    "anchor_digits": 38.41707941190739
+  },
+  "PI-HYP-133": {
+    "type": "geometric",
+    "digits_per_step": 13.897289133807611,
+    "anchor_n": 8,
+    "anchor_digits": 110.39381228677159
+  },
+  "PI-HYP-042": {
+    "type": "geometric",
+    "digits_per_step": 17.544017745587833,
+    "anchor_n": 8,
+    "anchor_digits": 139.68658358715862
+  },
+  "PI-ARC-009": {
+    "type": "geometric",
+    "digits_per_step": 1.414973347970818,
+    "anchor_n": 8,
+    "anchor_digits": 11.339094420493678
+  },
+  "PI-HYP-081": {
+    "type": "geometric",
+    "digits_per_step": 3.844092690900725,
+    "anchor_n": 8,
+    "anchor_digits": 30.45834490941147
+  },
+  "PI-HYP-131": {
+    "type": "geometric",
+    "digits_per_step": 10.19532656517943,
+    "anchor_n": 8,
+    "anchor_digits": 80.89251860550542
+  },
+  "PI-HYP-132": {
+    "type": "geometric",
+    "digits_per_step": 10.789778538978084,
+    "anchor_n": 8,
+    "anchor_digits": 85.62760896947478
+  },
+  "PI-HYP-091": {
+    "type": "geometric",
+    "digits_per_step": 15.74360682175993,
+    "anchor_n": 8,
+    "anchor_digits": 125.19401136958217
+  },
+  "PI-HYP-109": {
+    "type": "geometric",
+    "digits_per_step": 10.067807435908684,
+    "anchor_n": 8,
+    "anchor_digits": 79.87689786518183
+  },
+  "PI-HYP-061": {
+    "type": "geometric",
+    "digits_per_step": 15.420022290965951,
+    "anchor_n": 8,
+    "anchor_digits": 122.74131434357729
+  },
+  "PI-BIN-012": {
+    "type": "geometric",
+    "digits_per_step": 1.7624562618571256,
+    "anchor_n": 8,
+    "anchor_digits": 8.362557609485114
+  },
+  "PI-HYP-130": {
+    "type": "geometric",
+    "digits_per_step": 9.354556347729414,
+    "anchor_n": 8,
+    "anchor_digits": 74.19715055634742
+  },
+  "PI-HYP-041": {
+    "type": "geometric",
+    "digits_per_step": 13.36081098660525,
+    "anchor_n": 8,
+    "anchor_digits": 106.31825756844485
+  },
+  "PI-HYP-153": {
+    "type": "geometric",
+    "digits_per_step": 8.584600767457616,
+    "anchor_n": 8,
+    "anchor_digits": 68.01614348985542
+  },
+  "PI-HYP-129": {
+    "type": "geometric",
+    "digits_per_step": 8.680768148059583,
+    "anchor_n": 8,
+    "anchor_digits": 68.83320267969835
+  },
+  "PI-HYP-080": {
+    "type": "geometric",
+    "digits_per_step": 3.217120860511808,
+    "anchor_n": 8,
+    "anchor_digits": 25.488127226896513
+  },
+  "PI-HYP-090": {
+    "type": "geometric",
+    "digits_per_step": 13.326515738057887,
+    "anchor_n": 8,
+    "anchor_digits": 105.91914463112164
+  },
+  "PI-HYP-060": {
+    "type": "geometric",
+    "digits_per_step": 13.304640420354607,
+    "anchor_n": 8,
+    "anchor_digits": 105.8703604213765
+  },
+  "PI-HYP-127": {
+    "type": "geometric",
+    "digits_per_step": 7.961661308548782,
+    "anchor_n": 8,
+    "anchor_digits": 63.11036340165775
+  },
+  "PI-HYP-025": {
+    "type": "geometric",
+    "digits_per_step": 13.850180700885456,
+    "anchor_n": 8,
+    "anchor_digits": 110.0942940794841
+  },
+  "PI-HYP-074": {
+    "type": "geometric",
+    "digits_per_step": 11.371285758099024,
+    "anchor_n": 8,
+    "anchor_digits": 90.33471869944943
+  },
+  "PI-HYP-079": {
+    "type": "geometric",
+    "digits_per_step": 2.8757321661359585,
+    "anchor_n": 8,
+    "anchor_digits": 22.784066410617445
+  },
+  "PI-HYP-068": {
+    "type": "geometric",
+    "digits_per_step": 3.04942295607233,
+    "anchor_n": 8,
+    "anchor_digits": 24.15929540009938
+  },
+  "PI-HYP-128": {
+    "type": "geometric",
+    "digits_per_step": 8.206975960629507,
+    "anchor_n": 8,
+    "anchor_digits": 65.06240640805014
+  },
+  "PI-HYP-040": {
+    "type": "geometric",
+    "digits_per_step": 11.20165836970861,
+    "anchor_n": 8,
+    "anchor_digits": 89.10534682400757
+  },
+  "PI-HYP-021": {
+    "type": "geometric",
+    "digits_per_step": 2.6971435105183685,
+    "anchor_n": 8,
+    "anchor_digits": 21.36954769653679
+  },
+  "PI-HYP-058": {
+    "type": "geometric",
+    "digits_per_step": 11.393762629235775,
+    "anchor_n": 8,
+    "anchor_digits": 90.63646234986119
+  },
+  "PI-HYP-108": {
+    "type": "geometric",
+    "digits_per_step": 7.152926738662819,
+    "anchor_n": 8,
+    "anchor_digits": 56.67692382083232
+  },
+  "PI-HYP-126": {
+    "type": "geometric",
+    "digits_per_step": 7.452017909231504,
+    "anchor_n": 8,
+    "anchor_digits": 59.05581911526047
+  },
+  "PI-HYP-140": {
+    "type": "geometric",
+    "digits_per_step": 6.492997440728299,
+    "anchor_n": 8,
+    "anchor_digits": 51.380361453740065
+  },
+  "PI-HYP-087": {
+    "type": "geometric",
+    "digits_per_step": 10.17068848540027,
+    "anchor_n": 8,
+    "anchor_digits": 80.76936850772353
+  },
+  "PI-HYP-124": {
+    "type": "geometric",
+    "digits_per_step": 5.724748283726715,
+    "anchor_n": 8,
+    "anchor_digits": 45.324410714575414
+  },
+  "PI-HYP-057": {
+    "type": "geometric",
+    "digits_per_step": 10.337829577428222,
+    "anchor_n": 8,
+    "anchor_digits": 82.22140440231603
+  },
+  "PI-HYP-073": {
+    "type": "geometric",
+    "digits_per_step": 9.946713392113624,
+    "anchor_n": 8,
+    "anchor_digits": 78.98533646771538
+  },
+  "PI-HYP-056": {
+    "type": "geometric",
+    "digits_per_step": 9.777777155986437,
+    "anchor_n": 8,
+    "anchor_digits": 77.75920750499775
+  },
+  "PI-HYP-067": {
+    "type": "geometric",
+    "digits_per_step": 2.318946370068294,
+    "anchor_n": 8,
+    "anchor_digits": 18.376544604647687
+  },
+  "PI-HYP-107": {
+    "type": "geometric",
+    "digits_per_step": 6.738288984039497,
+    "anchor_n": 8,
+    "anchor_digits": 53.37975978709551
+  },
+  "PI-HYP-125": {
+    "type": "geometric",
+    "digits_per_step": 6.631529811892072,
+    "anchor_n": 8,
+    "anchor_digits": 52.53097173535258
+  },
+  "PI-HYP-039": {
+    "type": "geometric",
+    "digits_per_step": 10.406219800282877,
+    "anchor_n": 8,
+    "anchor_digits": 82.76635245320807
+  },
+  "PI-HYP-038": {
+    "type": "geometric",
+    "digits_per_step": 9.561440966688856,
+    "anchor_n": 8,
+    "anchor_digits": 76.03576686082415
+  },
+  "PI-CMP-002": {
+    "type": "growing depth",
+    "offset": 1658
+  },
+  "PI-HYP-106": {
+    "type": "geometric",
+    "digits_per_step": 5.999806872682832,
+    "anchor_n": 8,
+    "anchor_digits": 47.50985141997674
+  },
+  "PI-HYP-037": {
+    "type": "geometric",
+    "digits_per_step": 8.339573525418375,
+    "anchor_n": 8,
+    "anchor_digits": 66.30420886829648
+  },
+  "PI-HYP-024": {
+    "type": "geometric",
+    "digits_per_step": 9.006951598939583,
+    "anchor_n": 8,
+    "anchor_digits": 71.50144364523744
+  },
+  "PI-HYP-085": {
+    "type": "geometric",
+    "digits_per_step": 7.892575611332987,
+    "anchor_n": 8,
+    "anchor_digits": 62.63082501640659
+  },
+  "PI-HYP-105": {
+    "type": "geometric",
+    "digits_per_step": 5.012187081891361,
+    "anchor_n": 8,
+    "anchor_digits": 39.66545467631875
+  },
+  "PI-HYP-152": {
+    "type": "geometric",
+    "digits_per_step": 5.413420451312123,
+    "anchor_n": 8,
+    "anchor_digits": 42.803846339593015
+  },
+  "PI-HYP-139": {
+    "type": "geometric",
+    "digits_per_step": 5.01570336599949,
+    "anchor_n": 8,
+    "anchor_digits": 39.64652719586842
+  },
+  "PI-HYP-104": {
+    "type": "geometric",
+    "digits_per_step": 4.833789106862248,
+    "anchor_n": 8,
+    "anchor_digits": 38.24932188118058
+  },
+  "PI-HYP-055": {
+    "type": "geometric",
+    "digits_per_step": 8.578302088861578,
+    "anchor_n": 8,
+    "anchor_digits": 68.20521394870137
+  },
+  "PI-HYP-036": {
+    "type": "geometric",
+    "digits_per_step": 7.677467096521439,
+    "anchor_n": 8,
+    "anchor_digits": 61.03281075649688
+  },
+  "PI-HYP-151": {
+    "type": "geometric",
+    "digits_per_step": 4.593308224054357,
+    "anchor_n": 8,
+    "anchor_digits": 36.29490510819095
+  },
+  "PI-HYP-122": {
+    "type": "geometric",
+    "digits_per_step": 4.317394417348529,
+    "anchor_n": 8,
+    "anchor_digits": 34.15184950083878
+  },
+  "PI-HYP-103": {
+    "type": "geometric",
+    "digits_per_step": 4.26836979018923,
+    "anchor_n": 8,
+    "anchor_digits": 33.762971205677665
+  },
+  "PI-HYP-035": {
+    "type": "geometric",
+    "digits_per_step": 7.330870063363001,
+    "anchor_n": 8,
+    "anchor_digits": 58.27397836590675
+  },
+  "PI-HYP-154": {
+    "type": "geometric",
+    "digits_per_step": 1.6778894197481455,
+    "anchor_n": 8,
+    "anchor_digits": 13.383681381443226
+  },
+  "PI-HYP-054": {
+    "type": "geometric",
+    "digits_per_step": 6.506052284102456,
+    "anchor_n": 8,
+    "anchor_digits": 51.71053889721418
+  },
+  "PI-HYP-150": {
+    "type": "geometric",
+    "digits_per_step": 3.982361696922713,
+    "anchor_n": 8,
+    "anchor_digits": 31.450537442536362
+  },
+  "PI-HYP-123": {
+    "type": "geometric",
+    "digits_per_step": 4.696881584025678,
+    "anchor_n": 8,
+    "anchor_digits": 37.16274436214593
+  },
+  "PI-HYP-023": {
+    "type": "geometric",
+    "digits_per_step": 6.845410712803253,
+    "anchor_n": 8,
+    "anchor_digits": 54.29980673936271
+  },
+  "PI-HYP-121": {
+    "type": "geometric",
+    "digits_per_step": 4.017175606451268,
+    "anchor_n": 8,
+    "anchor_digits": 31.770956179795757
+  },
+  "PI-HYP-066": {
+    "type": "geometric",
+    "digits_per_step": 1.4570390700926046,
+    "anchor_n": 8,
+    "anchor_digits": 11.562369898572038
+  },
+  "PI-HYP-034": {
+    "type": "geometric",
+    "digits_per_step": 6.601114114320746,
+    "anchor_n": 8,
+    "anchor_digits": 52.46684009812548
+  },
+  "PI-HYP-033": {
+    "type": "geometric",
+    "digits_per_step": 6.215133037796834,
+    "anchor_n": 8,
+    "anchor_digits": 49.396275169931656
+  },
+  "PI-HYP-102": {
+    "type": "geometric",
+    "digits_per_step": 3.861379061593328,
+    "anchor_n": 8,
+    "anchor_digits": 30.535769458464014
+  },
+  "PI-HYP-003": {
+    "type": "geometric",
+    "digits_per_step": 3.478081095983717,
+    "anchor_n": 8,
+    "anchor_digits": 27.455415792447052
+  },
+  "PI-HYP-101": {
+    "type": "geometric",
+    "digits_per_step": 3.646966055540545,
+    "anchor_n": 8,
+    "anchor_digits": 28.836391523459064
+  },
+  "PI-HYP-149": {
+    "type": "geometric",
+    "digits_per_step": 3.651289092515094,
+    "anchor_n": 8,
+    "anchor_digits": 28.82731066008188
+  },
+  "PI-HYP-022": {
+    "type": "geometric",
+    "digits_per_step": 5.064758613865425,
+    "anchor_n": 8,
+    "anchor_digits": 40.146803500597805
+  },
+  "PI-HYP-032": {
+    "type": "geometric",
+    "digits_per_step": 5.391530748561976,
+    "anchor_n": 8,
+    "anchor_digits": 42.8468101889305
+  },
+  "PI-HYP-031": {
+    "type": "geometric",
+    "digits_per_step": 4.948716489165365,
+    "anchor_n": 8,
+    "anchor_digits": 39.32702664126804
+  },
+  "PI-HYP-053": {
+    "type": "geometric",
+    "digits_per_step": 5.061632001748319,
+    "anchor_n": 8,
+    "anchor_digits": 40.22444386597496
+  },
+  "PI-HYP-030": {
+    "type": "geometric",
+    "digits_per_step": 4.480540621118124,
+    "anchor_n": 8,
+    "anchor_digits": 35.60701827283467
+  },
+  "PI-HYP-100": {
+    "type": "geometric",
+    "digits_per_step": 3.1918484784291117,
+    "anchor_n": 8,
+    "anchor_digits": 25.231289039035403
+  },
+  "PI-HYP-148": {
+    "type": "geometric",
+    "digits_per_step": 2.919962625256003,
+    "anchor_n": 8,
+    "anchor_digits": 23.038692116739416
+  },
+  "PI-HYP-138": {
+    "type": "geometric",
+    "digits_per_step": 3.1132744346926047,
+    "anchor_n": 8,
+    "anchor_digits": 24.56762618647556
+  },
+  "PI-HYP-147": {
+    "type": "geometric",
+    "digits_per_step": 2.507851682999745,
+    "anchor_n": 8,
+    "anchor_digits": 19.78128430650201
+  },
+  "PI-HYP-098": {
+    "type": "geometric",
+    "digits_per_step": 2.423248966068127,
+    "anchor_n": 8,
+    "anchor_digits": 19.150278618490315
+  },
+  "PI-HYP-099": {
+    "type": "geometric",
+    "digits_per_step": 2.948764402743258,
+    "anchor_n": 8,
+    "anchor_digits": 23.30700328360164
+  },
+  "PI-HYP-120": {
+    "type": "geometric",
+    "digits_per_step": 2.4911562559596936,
+    "anchor_n": 8,
+    "anchor_digits": 19.688263862137365
+  },
+  "PI-HYP-119": {
+    "type": "geometric",
+    "digits_per_step": 2.3516823257815402,
+    "anchor_n": 8,
+    "anchor_digits": 18.58611646990933
+  },
+  "PI-HYP-051": {
+    "type": "geometric",
+    "digits_per_step": 3.5842893362754564,
+    "anchor_n": 8,
+    "anchor_digits": 28.4902707709354
+  },
+  "PI-HYP-097": {
+    "type": "geometric",
+    "digits_per_step": 2.136052870323813,
+    "anchor_n": 8,
+    "anchor_digits": 16.880669569961704
+  },
+  "PI-HYP-137": {
+    "type": "geometric",
+    "digits_per_step": 2.2877901901334377,
+    "anchor_n": 8,
+    "anchor_digits": 18.041814570324984
+  },
+  "PI-HYP-029": {
+    "type": "geometric",
+    "digits_per_step": 3.4465749098527576,
+    "anchor_n": 8,
+    "anchor_digits": 27.39723086686489
+  },
+  "PI-HYP-146": {
+    "type": "geometric",
+    "digits_per_step": 2.0514170430055327,
+    "anchor_n": 8,
+    "anchor_digits": 16.17871456240933
+  },
+  "PI-HYP-096": {
+    "type": "geometric",
+    "digits_per_step": 1.8281379586432782,
+    "anchor_n": 8,
+    "anchor_digits": 14.448927356943816
+  },
+  "PI-HYP-028": {
+    "type": "geometric",
+    "digits_per_step": 2.8643884588514035,
+    "anchor_n": 8,
+    "anchor_digits": 22.77880285158514
+  },
+  "PI-HYP-145": {
+    "type": "geometric",
+    "digits_per_step": 1.8010605033443488,
+    "anchor_n": 8,
+    "anchor_digits": 14.205741633220349
+  },
+  "PI-HYP-144": {
+    "type": "geometric",
+    "digits_per_step": 1.5311027413514524,
+    "anchor_n": 8,
+    "anchor_digits": 12.081572574141667
+  },
+  "PI-HYP-136": {
+    "type": "geometric",
+    "digits_per_step": 1.2539258414998724,
+    "anchor_n": 8,
+    "anchor_digits": 9.886722585127174
+  },
+  "PI-SAT-001": {
+    "type": "geometric fit",
+    "digits_per_step": 2.600020630880044,
+    "anchor_n": 96,
+    "anchor_digits": 249.36775191088245
+  },
+  "PI-HYP-118": {
+    "type": "geometric",
+    "digits_per_step": 1.3934546746408145,
+    "anchor_n": 8,
+    "anchor_digits": 11.031839056773528
+  },
+  "PI-HYP-050": {
+    "type": "geometric",
+    "digits_per_step": 2.044982834988156,
+    "anchor_n": 8,
+    "anchor_digits": 16.28741648710601
+  },
+  "PI-HYP-135": {
+    "type": "geometric",
+    "digits_per_step": 0.9420191315392631,
+    "anchor_n": 8,
+    "anchor_digits": 7.4269557716882
+  },
+  "PI-HYP-117": {
+    "type": "geometric",
+    "digits_per_step": 0.780307039191841,
+    "anchor_n": 8,
+    "anchor_digits": 6.229571272838084
+  },
+  "PI-HYP-095": {
+    "type": "geometric",
+    "digits_per_step": 0.7292432086512063,
+    "anchor_n": 8,
+    "anchor_digits": 5.7696636215243835
+  },
+  "PI-HYP-078": {
+    "type": "geometric",
+    "digits_per_step": 0.23454929811024103,
+    "anchor_n": 8,
+    "anchor_digits": 2.025727135375075
+  },
+  "PI-HYP-116": {
+    "type": "geometric",
+    "digits_per_step": 0.5343895683735258,
+    "anchor_n": 8,
+    "anchor_digits": 4.3178276040969905
+  },
+  "PI-HYP-049": {
+    "type": "geometric",
+    "digits_per_step": 0.8292813102031013,
+    "anchor_n": 8,
+    "anchor_digits": 6.696415086620698
+  },
+  "PI-HYP-143": {
+    "type": "geometric",
+    "digits_per_step": 0.5117226599441534,
+    "anchor_n": 8,
+    "anchor_digits": 4.120403990524537
+  },
+  "PI-HYP-134": {
+    "type": "geometric",
+    "digits_per_step": 0.24523706902164566,
+    "anchor_n": 8,
+    "anchor_digits": 1.8677369254197378
+  },
+  "PI-CLS-006": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 4.705242371802594
+  },
+  "PI-ITR-001": {
+    "type": "geometric",
+    "digits_per_step": 0.6020599913279624,
+    "anchor_n": 8,
+    "anchor_digits": 5.960512515096045
+  },
+  "PI-SAT-003": {
+    "type": "geometric fit",
+    "digits_per_step": 2.3987372837404357,
+    "anchor_n": 96,
+    "anchor_digits": 229.82774203062178
+  },
+  "PI-SAT-002": {
+    "type": "geometric fit",
+    "digits_per_step": 0.36074791424891445,
+    "anchor_n": 96,
+    "anchor_digits": 35.10735455163208
+  },
+  "PI-ACC-005": {
+    "type": "power law",
+    "order": 10.998752198925457,
+    "anchor_n": 512,
+    "anchor_digits": 28.65395714863872,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 15.421296486725474
+      },
+      {
+        "n": 128,
+        "absolute_digits": 22.032048495135253
+      },
+      {
+        "n": 512,
+        "absolute_digits": 28.65395714863872
+      }
+    ]
+  },
+  "PI-ACC-004": {
+    "type": "power law",
+    "order": 8.999288336500143,
+    "anchor_n": 512,
+    "anchor_digits": 24.031275707965534,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 13.201430790578135
+      },
+      {
+        "n": 128,
+        "absolute_digits": 18.613164250134425
+      },
+      {
+        "n": 512,
+        "absolute_digits": 24.031275707965534
+      }
+    ]
+  },
+  "PI-ACC-003": {
+    "type": "power law",
+    "order": 6.999638965732114,
+    "anchor_n": 512,
+    "anchor_digits": 19.214781695884167,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 10.78961856382261
+      },
+      {
+        "n": 128,
+        "absolute_digits": 15.000579120876623
+      },
+      {
+        "n": 512,
+        "absolute_digits": 19.214781695884167
+      }
+    ]
+  },
+  "PI-INT-001": {
+    "type": "power law",
+    "order": 5.999999998642622,
+    "anchor_n": 512,
+    "anchor_digits": 19.46320028062362,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 12.2384805947137
+      },
+      {
+        "n": 128,
+        "absolute_digits": 15.85084033347307
+      },
+      {
+        "n": 512,
+        "absolute_digits": 19.46320028062362
+      }
+    ]
+  },
+  "PI-ACC-002": {
+    "type": "power law",
+    "order": 4.999845254655854,
+    "anchor_n": 512,
+    "anchor_digits": 14.148416008747287,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 8.129394325832656
+      },
+      {
+        "n": 128,
+        "absolute_digits": 11.13820921808803
+      },
+      {
+        "n": 512,
+        "absolute_digits": 14.148416008747287
+      }
+    ]
+  },
+  "PI-INT-004": {
+    "type": "power law",
+    "order": 6.000000000123398,
+    "anchor_n": 512,
+    "anchor_digits": 18.4218075954619,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 11.197087680433118
+      },
+      {
+        "n": 128,
+        "absolute_digits": 14.809447647419832
+      },
+      {
+        "n": 512,
+        "absolute_digits": 18.4218075954619
+      }
+    ]
+  },
+  "PI-PAR-001": {
+    "type": "power law",
+    "order": 5.082498885148577,
+    "anchor_n": 512,
+    "anchor_digits": 13.12299281239532,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 6.9496564315445974
+      },
+      {
+        "n": 128,
+        "absolute_digits": 10.06302357767839
+      },
+      {
+        "n": 512,
+        "absolute_digits": 13.12299281239532
+      }
+    ]
+  },
+  "PI-INT-005": {
+    "type": "power law",
+    "order": 3.999983369201531,
+    "anchor_n": 512,
+    "anchor_digits": 14.433783997196887,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 9.617474359011
+      },
+      {
+        "n": 128,
+        "absolute_digits": 12.02555404462342
+      },
+      {
+        "n": 512,
+        "absolute_digits": 14.433783997196887
+      }
+    ]
+  },
+  "PI-ACC-001": {
+    "type": "power law",
+    "order": 2.999948413315713,
+    "anchor_n": 512,
+    "anchor_digits": 8.729871945113764,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 5.118038822472559
+      },
+      {
+        "n": 128,
+        "absolute_digits": 6.923723029408571
+      },
+      {
+        "n": 512,
+        "absolute_digits": 8.729871945113764
+      }
+    ]
+  },
+  "PI-CLS-002": {
+    "type": "power law",
+    "order": 2.9873308898853512,
+    "anchor_n": 512,
+    "anchor_digits": 8.732414149456142,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 5.158099208205511
+      },
+      {
+        "n": 128,
+        "absolute_digits": 6.933861739798013
+      },
+      {
+        "n": 512,
+        "absolute_digits": 8.732414149456142
+      }
+    ]
+  },
+  "PI-CLS-004": {
+    "type": "power law",
+    "order": 1.9957591659522258,
+    "anchor_n": 512,
+    "anchor_digits": 5.439417346228257,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 3.044040759040366
+      },
+      {
+        "n": 128,
+        "absolute_digits": 4.237850600082359
+      },
+      {
+        "n": 512,
+        "absolute_digits": 5.439417346228257
+      }
+    ]
+  },
+  "PI-INT-002": {
+    "type": "power law",
+    "order": 1.4997141494485513,
+    "anchor_n": 512,
+    "anchor_digits": 4.526852297668286,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 2.721532420711396
+      },
+      {
+        "n": 128,
+        "absolute_digits": 3.623934409856869
+      },
+      {
+        "n": 512,
+        "absolute_digits": 4.526852297668286
+      }
+    ]
+  },
+  "PI-INT-003": {
+    "type": "power law",
+    "order": 2.0000019392553323,
+    "anchor_n": 512,
+    "anchor_digits": 5.647086162436304,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 3.2388265870976802
+      },
+      {
+        "n": 128,
+        "absolute_digits": 4.442965012232331
+      },
+      {
+        "n": 512,
+        "absolute_digits": 5.647086162436304
+      }
+    ]
+  },
+  "PI-BIN-002": {
+    "type": "power law",
+    "order": 1.4965406478086798,
+    "anchor_n": 512,
+    "anchor_digits": 4.509297291191649,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 2.7134521278813346
+      },
+      {
+        "n": 128,
+        "absolute_digits": 3.6082900417500117
+      },
+      {
+        "n": 512,
+        "absolute_digits": 4.509297291191649
+      }
+    ]
+  },
+  "PI-CLS-003": {
+    "type": "power law",
+    "order": 0.9985290785221984,
+    "anchor_n": 512,
+    "anchor_digits": 2.7295937782612527,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 1.5299010810813423
+      },
+      {
+        "n": 128,
+        "absolute_digits": 2.1284193699054597
+      },
+      {
+        "n": 512,
+        "absolute_digits": 2.7295937782612527
+      }
+    ]
+  },
+  "PI-CLS-005": {
+    "type": "power law",
+    "order": 0.997364463680103,
+    "anchor_n": 512,
+    "anchor_digits": 2.8147099784168454,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 1.6184798338780755
+      },
+      {
+        "n": 128,
+        "absolute_digits": 2.2142367380627848
+      },
+      {
+        "n": 512,
+        "absolute_digits": 2.8147099784168454
+      }
+    ]
+  },
+  "PI-ARC-015": {
+    "type": "power law",
+    "order": 1.4965202935769628,
+    "anchor_n": 512,
+    "anchor_digits": 4.489270635547475,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 2.6935132299121305
+      },
+      {
+        "n": 128,
+        "absolute_digits": 3.5882756405744094
+      },
+      {
+        "n": 512,
+        "absolute_digits": 4.489270635547475
+      }
+    ]
+  },
+  "PI-CLS-001": {
+    "type": "power law",
+    "order": 0.9999896817936352,
+    "anchor_n": 512,
+    "anchor_digits": 2.7092703751495466,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 1.505255891113298
+      },
+      {
+        "n": 128,
+        "absolute_digits": 2.1072165960008187
+      },
+      {
+        "n": 512,
+        "absolute_digits": 2.7092703751495466
+      }
+    ]
+  },
+  "PI-CLS-007": {
+    "type": "power law",
+    "order": 0.9957837291710434,
+    "anchor_n": 512,
+    "anchor_digits": 2.7101177776724,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 1.5186135374704222
+      },
+      {
+        "n": 128,
+        "absolute_digits": 2.1105962343231557
+      },
+      {
+        "n": 512,
+        "absolute_digits": 2.7101177776724
+      }
+    ]
+  },
+  "PI-HYP-141": {
+    "type": "power law",
+    "order": 0.5192412294202143,
+    "anchor_n": 512,
+    "anchor_digits": 1.0949855771347694,
+    "samples": [
+      {
+        "n": 32,
+        "absolute_digits": 0.45654518857300697
+      },
+      {
+        "n": 128,
+        "absolute_digits": 0.7823712070529146
+      },
+      {
+        "n": 512,
+        "absolute_digits": 1.0949855771347694
+      }
+    ]
+  }
+}

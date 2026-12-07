@@ -1,0 +1,61 @@
+{
+  "id": "Campbell-13260",
+  "backend": "native",
+  "implementation": "Campbell finite C/FLINT rectangular splitting",
+  "workers": 32,
+  "strategy": "incremental",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 129309321438000,
+  "deadline_qpc_ns": 129319321438000,
+  "pid": 40140,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10013515600,
+  "observed_exit_code": -15,
+  "cpu_seconds": 185.015625,
+  "average_cpu_cores": 18.5015625,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 4,
+  "checkpoints": [
+    {
+      "received_ns": 557700,
+      "steps": 2,
+      "working_dps": 356,
+      "work": 2,
+      "bytes": 148
+    },
+    {
+      "received_ns": 7098869700,
+      "steps": 16000,
+      "working_dps": 2462020,
+      "work": 16000,
+      "bytes": 1022332
+    },
+    {
+      "received_ns": 8208476000,
+      "steps": 21200,
+      "working_dps": 3262161,
+      "work": 21200,
+      "bytes": 1354583
+    },
+    {
+      "received_ns": 8816228900,
+      "steps": 23200,
+      "working_dps": 3569907,
+      "work": 23200,
+      "bytes": 1482372
+    }
+  ],
+  "status": "published",
+  "steps": 23200,
+  "working_dps": 3569907,
+  "work": 23200,
+  "last_report_ns": 8816228900,
+  "certificate_sha256": "83ea41aa14fce04639809d142d0f1ddaa56b7c971e2afa8d6d6f1ede63b929fe",
+  "trial": 1,
+  "started_utc": "2026-12-06T08:23:54.886632+00:00",
+  "matching_digits": 3569858,
+  "verification_places": 3604480,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 4,
+  "pi_mismatch_digit": 3
+}

@@ -1,0 +1,942 @@
+{
+  "id": "PI-ARC-003",
+  "name": "Dase three-angle",
+  "family": "ARC",
+  "selected": {
+    "backend": "native",
+    "workers": 16,
+    "target": 609701,
+    "elasticity": 0.76,
+    "first": 0.24,
+    "kernel": "rational",
+    "implementation": "Integer-polynomial binary splitting per rational component"
+  },
+  "strategy": "batch",
+  "best": 1445294,
+  "median": 1445294.0,
+  "minimum": 1445294,
+  "runs": [
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71246339808100,
+      "deadline_qpc_ns": 71256339808100,
+      "pid": 25352,
+      "kill_requested_ns": 10000007200,
+      "joined_ns": 10008766800,
+      "observed_exit_code": -15,
+      "cpu_seconds": 27.0625,
+      "average_cpu_cores": 2.70625,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 928400,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 119814000,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1465610300,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3089921700,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5632205700,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8305620600,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8305620600,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.0014189999928930774,
+      "started_utc": "2026-12-05T16:16:13.025892+00:00",
+      "finished_utc": "2026-12-05T16:16:23.420767+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71256738951200,
+      "deadline_qpc_ns": 71266738951200,
+      "pid": 35760,
+      "kill_requested_ns": 10000103600,
+      "joined_ns": 10007734800,
+      "observed_exit_code": -15,
+      "cpu_seconds": 26.046875,
+      "average_cpu_cores": 2.6046875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 1282000,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 120958500,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1484797500,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3133716500,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5832396600,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8560681800,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8560681800,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.0010252000065520406,
+      "started_utc": "2026-12-05T16:16:23.425468+00:00",
+      "finished_utc": "2026-12-05T16:16:33.818767+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71267139324200,
+      "deadline_qpc_ns": 71277139324200,
+      "pid": 37760,
+      "kill_requested_ns": 10000000000,
+      "joined_ns": 10008970200,
+      "observed_exit_code": -15,
+      "cpu_seconds": 27.65625,
+      "average_cpu_cores": 2.765625,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 836300,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 121349200,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1462225600,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3064390600,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5289358600,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8017533300,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8017533300,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.0013776999985566363,
+      "started_utc": "2026-12-05T16:16:33.823425+00:00",
+      "finished_utc": "2026-12-05T16:16:44.220630+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71277538716500,
+      "deadline_qpc_ns": 71287538716500,
+      "pid": 38332,
+      "kill_requested_ns": 10000202300,
+      "joined_ns": 10008174300,
+      "observed_exit_code": -15,
+      "cpu_seconds": 25.46875,
+      "average_cpu_cores": 2.546875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 995000,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 120971900,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1467903200,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3086907200,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5512867700,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8924664300,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8924664300,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.0013638000091305003,
+      "started_utc": "2026-12-05T16:16:44.225482+00:00",
+      "finished_utc": "2026-12-05T16:16:54.619351+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71287940900500,
+      "deadline_qpc_ns": 71297940900500,
+      "pid": 33000,
+      "kill_requested_ns": 10000000100,
+      "joined_ns": 10007853400,
+      "observed_exit_code": -15,
+      "cpu_seconds": 25.46875,
+      "average_cpu_cores": 2.546875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 932600,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 123078400,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1513817600,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3261359900,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 6015923600,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8885519200,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8885519200,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.001030600004014559,
+      "started_utc": "2026-12-05T16:16:54.624045+00:00",
+      "finished_utc": "2026-12-05T16:17:05.020615+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71298339752300,
+      "deadline_qpc_ns": 71308339752300,
+      "pid": 12076,
+      "kill_requested_ns": 10000144300,
+      "joined_ns": 10007564600,
+      "observed_exit_code": -15,
+      "cpu_seconds": 25.453125,
+      "average_cpu_cores": 2.5453125,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 1335100,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 120560300,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1462510100,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3103704300,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5603481500,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8827296200,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8827296200,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.001148700001067482,
+      "started_utc": "2026-12-05T16:17:05.021868+00:00",
+      "finished_utc": "2026-12-05T16:17:15.419208+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71308741383400,
+      "deadline_qpc_ns": 71318741383400,
+      "pid": 3812,
+      "kill_requested_ns": 10000169100,
+      "joined_ns": 10007657200,
+      "observed_exit_code": -15,
+      "cpu_seconds": 25.46875,
+      "average_cpu_cores": 2.546875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 1476300,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 122896200,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1473279100,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3130425100,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5535294100,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8797063400,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8797063400,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.0013863000058336183,
+      "started_utc": "2026-12-05T16:17:15.423969+00:00",
+      "finished_utc": "2026-12-05T16:17:25.821238+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71319159384600,
+      "deadline_qpc_ns": 71329159384600,
+      "pid": 17316,
+      "kill_requested_ns": 10000000000,
+      "joined_ns": 10008208200,
+      "observed_exit_code": -15,
+      "cpu_seconds": 26.1875,
+      "average_cpu_cores": 2.61875,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 1092300,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 121989600,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1484588500,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3144395300,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5640702800,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8598051700,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8598051700,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.00137420000100974,
+      "started_utc": "2026-12-05T16:17:25.826141+00:00",
+      "finished_utc": "2026-12-05T16:17:36.239762+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71329565382800,
+      "deadline_qpc_ns": 71339565382800,
+      "pid": 36748,
+      "kill_requested_ns": 10000217600,
+      "joined_ns": 10009388300,
+      "observed_exit_code": -15,
+      "cpu_seconds": 25.28125,
+      "average_cpu_cores": 2.528125,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 954500,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 119783900,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1484586900,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3146859500,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5701969800,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 9062992200,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 9062992200,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.0013901000056648627,
+      "started_utc": "2026-12-05T16:17:36.244619+00:00",
+      "finished_utc": "2026-12-05T16:17:46.647011+00:00"
+    },
+    {
+      "id": "PI-ARC-003",
+      "backend": "native",
+      "implementation": "Integer-polynomial binary splitting per rational component",
+      "workers": 16,
+      "strategy": "batch",
+      "budget_ns": 10000000000,
+      "window_start_qpc_ns": 71339962516200,
+      "deadline_qpc_ns": 71349962516200,
+      "pid": 36892,
+      "kill_requested_ns": 10000000100,
+      "joined_ns": 10007190800,
+      "observed_exit_code": -15,
+      "cpu_seconds": 25.828125,
+      "average_cpu_cores": 2.5828125,
+      "rejected_late_messages": 0,
+      "checkpoint_count": 6,
+      "checkpoints": [
+        {
+          "received_ns": 1154800,
+          "steps": 2,
+          "working_dps": 80,
+          "work": 2,
+          "bytes": 47
+        },
+        {
+          "received_ns": 122144800,
+          "steps": 243066,
+          "working_dps": 146358,
+          "work": 146328,
+          "bytes": 60787
+        },
+        {
+          "received_ns": 1475719600,
+          "steps": 1620325,
+          "working_dps": 975551,
+          "work": 975521,
+          "bytes": 405101
+        },
+        {
+          "received_ns": 3103742100,
+          "steps": 1847167,
+          "working_dps": 1112123,
+          "work": 1112093,
+          "bytes": 461812
+        },
+        {
+          "received_ns": 5603754000,
+          "steps": 2105767,
+          "working_dps": 1267816,
+          "work": 1267786,
+          "bytes": 526463
+        },
+        {
+          "received_ns": 8786610700,
+          "steps": 2400572,
+          "working_dps": 1445306,
+          "work": 1445276,
+          "bytes": 600164
+        }
+      ],
+      "status": "published",
+      "steps": 2400572,
+      "working_dps": 1445306,
+      "work": 1445276,
+      "last_report_ns": 8786610700,
+      "matching_digits": 1445294,
+      "verification_places": 1507328,
+      "integer_part_matches": true,
+      "candidate_mismatch_digit": 8,
+      "pi_mismatch_digit": 9,
+      "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+      "certificate_bytes": 600172,
+      "verification_seconds": 0.0013888000103179365,
+      "started_utc": "2026-12-05T16:17:46.652037+00:00",
+      "finished_utc": "2026-12-05T16:17:57.041802+00:00"
+    }
+  ],
+  "pilots": [
+    {
+      "plan": {
+        "backend": "native",
+        "workers": 16,
+        "target": 609701,
+        "elasticity": 0.76,
+        "first": 0.1,
+        "kernel": "catalogue",
+        "implementation": "parallel native arctangent component sums"
+      },
+      "mode": "batch",
+      "run": {
+        "id": "PI-ARC-003",
+        "backend": "native",
+        "implementation": "parallel native arctangent component sums",
+        "workers": 16,
+        "strategy": "batch",
+        "budget_ns": 10000000000,
+        "window_start_qpc_ns": 71225377685600,
+        "deadline_qpc_ns": 71235377685600,
+        "pid": 38200,
+        "kill_requested_ns": 10000049100,
+        "joined_ns": 10037750300,
+        "observed_exit_code": -15,
+        "cpu_seconds": 12.5,
+        "average_cpu_cores": 1.25,
+        "rejected_late_messages": 0,
+        "checkpoint_count": 2,
+        "checkpoints": [
+          {
+            "received_ns": 963100,
+            "steps": 2,
+            "working_dps": 80,
+            "work": 2,
+            "bytes": 47
+          },
+          {
+            "received_ns": 248646100,
+            "steps": 101289,
+            "working_dps": 61000,
+            "work": 60970,
+            "bytes": 25343
+          }
+        ],
+        "status": "published",
+        "steps": 101289,
+        "working_dps": 61000,
+        "work": 60970,
+        "last_report_ns": 248646100,
+        "matching_digits": 60986,
+        "verification_places": 61184,
+        "integer_part_matches": true,
+        "candidate_mismatch_digit": 5,
+        "pi_mismatch_digit": 4,
+        "certificate_sha256": "43d8f430ca588e75ccc392ca380e968bd6dcb83de79f38be1207e86438b2cbbe",
+        "certificate_bytes": 25351,
+        "verification_seconds": 0.003405800001928583,
+        "started_utc": "2026-12-05T16:15:52.068422+00:00",
+        "finished_utc": "2026-12-05T16:16:02.488257+00:00"
+      }
+    },
+    {
+      "plan": {
+        "backend": "native",
+        "workers": 16,
+        "target": 609701,
+        "elasticity": 0.76,
+        "first": 0.24,
+        "kernel": "rational",
+        "implementation": "Integer-polynomial binary splitting per rational component"
+      },
+      "mode": "batch",
+      "run": {
+        "id": "PI-ARC-003",
+        "backend": "native",
+        "implementation": "Integer-polynomial binary splitting per rational component",
+        "workers": 16,
+        "strategy": "batch",
+        "budget_ns": 10000000000,
+        "window_start_qpc_ns": 71235801097600,
+        "deadline_qpc_ns": 71245801097600,
+        "pid": 21124,
+        "kill_requested_ns": 10000000100,
+        "joined_ns": 10008009500,
+        "observed_exit_code": -15,
+        "cpu_seconds": 25.796875,
+        "average_cpu_cores": 2.5796875,
+        "rejected_late_messages": 0,
+        "checkpoint_count": 6,
+        "checkpoints": [
+          {
+            "received_ns": 1100900,
+            "steps": 2,
+            "working_dps": 80,
+            "work": 2,
+            "bytes": 47
+          },
+          {
+            "received_ns": 119850500,
+            "steps": 243066,
+            "working_dps": 146358,
+            "work": 146328,
+            "bytes": 60787
+          },
+          {
+            "received_ns": 1460265600,
+            "steps": 1620325,
+            "working_dps": 975551,
+            "work": 975521,
+            "bytes": 405101
+          },
+          {
+            "received_ns": 3072434800,
+            "steps": 1847167,
+            "working_dps": 1112123,
+            "work": 1112093,
+            "bytes": 461812
+          },
+          {
+            "received_ns": 5311390300,
+            "steps": 2105767,
+            "working_dps": 1267816,
+            "work": 1267786,
+            "bytes": 526463
+          },
+          {
+            "received_ns": 8625872200,
+            "steps": 2400572,
+            "working_dps": 1445306,
+            "work": 1445276,
+            "bytes": 600164
+          }
+        ],
+        "status": "published",
+        "steps": 2400572,
+        "working_dps": 1445306,
+        "work": 1445276,
+        "last_report_ns": 8625872200,
+        "matching_digits": 1445294,
+        "verification_places": 1507328,
+        "integer_part_matches": true,
+        "candidate_mismatch_digit": 8,
+        "pi_mismatch_digit": 9,
+        "certificate_sha256": "8ace476fa5943efbbb137503c517b80c36ef9190ad4c0acd7ee6c515e4cf1a53",
+        "certificate_bytes": 600172,
+        "verification_seconds": 0.145667400007369,
+        "started_utc": "2026-12-05T16:16:02.488661+00:00",
+        "finished_utc": "2026-12-05T16:16:13.025518+00:00"
+      }
+    }
+  ]
+}

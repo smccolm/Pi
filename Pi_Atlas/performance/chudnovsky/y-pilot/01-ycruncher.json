@@ -1,0 +1,38 @@
+{
+  "id": "PI-HYP-018",
+  "backend": "native",
+  "implementation": "y-cruncher Zen 4 Chudnovsky (1988), hexadecimal output",
+  "workers": 32,
+  "strategy": "fresh-targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 127415758667200,
+  "deadline_qpc_ns": 127425758667200,
+  "pid": 36440,
+  "kill_requested_ns": 10000458200,
+  "joined_ns": 10020847000,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 521276000,
+      "steps": 97,
+      "working_dps": 1205,
+      "work": 1000,
+      "bytes": 501
+    },
+    {
+      "received_ns": 6936230400,
+      "steps": 15283258,
+      "working_dps": 216741597,
+      "work": 180000000,
+      "bytes": 90000001
+    }
+  ],
+  "status": "published",
+  "steps": 15283258,
+  "working_dps": 216741597,
+  "work": 180000000,
+  "last_report_ns": 6936230400,
+  "certificate_sha256": "33f9e590c4a921fb0e791ac45193860796240f4ec139bbbf3dadb14c87d3855a"
+}

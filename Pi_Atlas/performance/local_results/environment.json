@@ -1,0 +1,31 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.5",
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "available_logical_cpus": 32,
+  "physical_cores": 16,
+  "numpy": "2.5.5",
+  "numba": "0.68.1",
+  "gmpy2": "2.3.2",
+  "ram_bytes": 67756347392,
+  "flint": "3.6.0",
+  "python_flint": "0.9.0",
+  "gmp": "GMP 6.3.0",
+  "mpfr": "MPFR 4.2.2",
+  "implementation_sha256": "cb84ba5a59b751baa24411c241fdb14c9b112966f37aa76847d76a11f9e6ccee",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4090",
+    "multiprocessors": 128,
+    "blocks": 512,
+    "validation": "ten finite sums agree with compiled CPU at N=1024 within 2e-12",
+    "cupy": "14.2.0",
+    "runtime": 12090,
+    "driver_api": 13040,
+    "vram_bytes": 25756696576
+  },
+  "host_scope": "This machine only; not a prediction for another PC",
+  "timing": "one-second wall-clock eligibility; process initialized and compiled first; fresh formula setup included; verification excluded",
+  "precision_guard": 10000000,
+  "steps_guard": 1125899906842624,
+  "started_utc": "2026-12-05T13:45:17.799023+00:00"
+}

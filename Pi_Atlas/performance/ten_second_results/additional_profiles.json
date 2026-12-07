@@ -1,0 +1,996 @@
+{
+  "rows": [
+    {
+      "compute_seconds": 0.00021139999444130808,
+      "setup_seconds": 0.0,
+      "working_dps": 100,
+      "steps": 1,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            18
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            -20,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 2,
+      "integer_part_matches": true,
+      "absolute_digits": 2,
+      "accuracy_score": 2.553538409133398,
+      "absolute_error_upper": "0.0027955134806",
+      "precision_capped": false,
+      "verification_cap": 85,
+      "value": "3.1443881670703956544079864934302282903912500917565881230272333553549144828598693386185",
+      "value_truncated": false,
+      "reference_terms": [
+        84,
+        25
+      ],
+      "verification_seconds": 0.00046880000445526093,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-016",
+      "name": "Gauss three-angle"
+    },
+    {
+      "compute_seconds": 0.0003142000059597194,
+      "setup_seconds": 0.0,
+      "working_dps": 102,
+      "steps": 2,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            18
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            -20,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 4,
+      "integer_part_matches": true,
+      "absolute_digits": 5,
+      "accuracy_score": 5.294137834241409,
+      "absolute_error_upper": "5.07998191012e-6",
+      "precision_capped": false,
+      "verification_cap": 87,
+      "value": "3.141587573607883117581411853379420096518319525641515786613247122467060453329973032813679",
+      "value_truncated": false,
+      "reference_terms": [
+        86,
+        25
+      ],
+      "verification_seconds": 0.00027119999867863953,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-016",
+      "name": "Gauss three-angle"
+    },
+    {
+      "compute_seconds": 0.00018350000027567148,
+      "setup_seconds": 0.0,
+      "working_dps": 128,
+      "steps": 3,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            18
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            -20,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 7,
+      "integer_part_matches": true,
+      "absolute_digits": 7,
+      "accuracy_score": 7.951714648020342,
+      "absolute_error_upper": "1.1175973208e-8",
+      "precision_capped": false,
+      "verification_cap": 113,
+      "value": "3.14159266476576644646795446252164072013074216589794950583738081240194495894885908979275854108622757556401076460891",
+      "value_truncated": false,
+      "reference_terms": [
+        104,
+        31
+      ],
+      "verification_seconds": 0.0003512999974191189,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-016",
+      "name": "Gauss three-angle"
+    },
+    {
+      "compute_seconds": 0.00018850000924430788,
+      "setup_seconds": 0.0,
+      "working_dps": 154,
+      "steps": 4,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            18
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            -20,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 10,
+      "integer_part_matches": true,
+      "absolute_digits": 10,
+      "accuracy_score": 10.571539981981248,
+      "absolute_error_upper": "2.68200768548e-11",
+      "precision_capped": false,
+      "verification_cap": 139,
+      "value": "3.1415926535629731616078265085816757517121971939061437708584377535510924876365138736526408730103662940611832980307154489063752862932600188547",
+      "value_truncated": false,
+      "reference_terms": [
+        123,
+        36
+      ],
+      "verification_seconds": 0.00035850000858772546,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-016",
+      "name": "Gauss three-angle"
+    },
+    {
+      "compute_seconds": 0.00020399999630171806,
+      "setup_seconds": 0.0,
+      "working_dps": 180,
+      "steps": 5,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            18
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            -20,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 12,
+      "integer_part_matches": true,
+      "absolute_digits": 13,
+      "accuracy_score": 13.169280747531847,
+      "absolute_error_upper": "6.77203591151e-14",
+      "precision_capped": false,
+      "verification_cap": 165,
+      "value": "3.141592653589860958821758446223180726536314829211976596634300812550952228456419747972363972745946799073482756033747169685538223017422111728499036525133360968589656857",
+      "value_truncated": false,
+      "reference_terms": [
+        141,
+        42
+      ],
+      "verification_seconds": 0.00047959999938029796,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-016",
+      "name": "Gauss three-angle"
+    },
+    {
+      "compute_seconds": 0.0002007000002777204,
+      "setup_seconds": 0.0,
+      "working_dps": 206,
+      "steps": 6,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            18
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            -20,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 15,
+      "integer_part_matches": true,
+      "absolute_digits": 15,
+      "accuracy_score": 15.752404677285845,
+      "absolute_error_upper": "1.76846033213e-16",
+      "precision_capped": false,
+      "verification_cap": 191,
+      "value": "3.14159265358979306161661017036979707898659930202427005218950143198947322605262292090280108271378412323733682670712633069471392450162780430713374933468244122046688357053366903731019507601708135",
+      "value_truncated": false,
+      "reference_terms": [
+        160,
+        47
+      ],
+      "verification_seconds": 0.000381799996830523,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-016",
+      "name": "Gauss three-angle"
+    },
+    {
+      "compute_seconds": 0.00021669999114237726,
+      "setup_seconds": 0.0,
+      "working_dps": 232,
+      "steps": 7,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            18
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            -20,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 18,
+      "integer_part_matches": true,
+      "absolute_digits": 18,
+      "accuracy_score": 18.32511865589852,
+      "absolute_error_upper": "4.73022004455e-19",
+      "precision_capped": false,
+      "verification_cap": 217,
+      "value": "3.1415926535897932389356653877342968456386852459133950686854665102818801795618366193448669160354769160232194216839767894189872293920717477818748048033234183323366338115756497563820253586035229566545467154780987324641277",
+      "value_truncated": false,
+      "reference_terms": [
+        178,
+        53
+      ],
+      "verification_seconds": 0.00040950000402517617,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-016",
+      "name": "Gauss three-angle"
+    },
+    {
+      "compute_seconds": 0.0005210999952396378,
+      "setup_seconds": 0.0,
+      "working_dps": 258,
+      "steps": 8,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            18
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            -20,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 20,
+      "integer_part_matches": true,
+      "absolute_digits": 20,
+      "accuracy_score": 20.890037898749814,
+      "absolute_error_upper": "1.28813713738e-21",
+      "precision_capped": false,
+      "verification_cap": 243,
+      "value": "3.141592653589793238461355246142126021641710534311192250289250924346313057725021875628634512939781854288177144228212353627306917647729205022829258670098178856424222362393810457528634986716422613957334358668641827442072896087310971627090273412003",
+      "value_truncated": false,
+      "reference_terms": [
+        197,
+        58
+      ],
+      "verification_seconds": 0.0006545999931404367,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-016",
+      "name": "Gauss three-angle"
+    },
+    {
+      "compute_seconds": 0.0002944999869214371,
+      "setup_seconds": 0.0,
+      "working_dps": 100,
+      "steps": 1,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            38
+          ],
+          [
+            80,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            96,
+            268
+          ]
+        ]
+      },
+      "matching_digits": 2,
+      "integer_part_matches": true,
+      "absolute_digits": 3,
+      "accuracy_score": 3.3587440669728936,
+      "absolute_error_upper": "0.000437780016235",
+      "precision_capped": false,
+      "verification_cap": 85,
+      "value": "3.1420304336060284352297091946127105060471700077020753970732113491121796873373717188117",
+      "value_truncated": false,
+      "reference_terms": [
+        84,
+        25
+      ],
+      "verification_seconds": 0.00021009999909438193,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-017",
+      "name": "Gauss four-angle"
+    },
+    {
+      "compute_seconds": 0.00018600000475998968,
+      "setup_seconds": 0.0,
+      "working_dps": 102,
+      "steps": 2,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            38
+          ],
+          [
+            80,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            96,
+            268
+          ]
+        ]
+      },
+      "matching_digits": 6,
+      "integer_part_matches": true,
+      "absolute_digits": 6,
+      "accuracy_score": 6.830603856613349,
+      "absolute_error_upper": "1.47705321878e-7",
+      "precision_capped": false,
+      "verification_cap": 87,
+      "value": "3.141592505884471360409919837066412611961974663915607097432794355143717578277892616102508",
+      "value_truncated": false,
+      "reference_terms": [
+        86,
+        25
+      ],
+      "verification_seconds": 0.00019990000873804092,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-017",
+      "name": "Gauss four-angle"
+    },
+    {
+      "compute_seconds": 0.00018940000154543668,
+      "setup_seconds": 0.0,
+      "working_dps": 128,
+      "steps": 3,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            38
+          ],
+          [
+            80,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            96,
+            268
+          ]
+        ]
+      },
+      "matching_digits": 9,
+      "integer_part_matches": true,
+      "absolute_digits": 10,
+      "accuracy_score": 10.182140006855631,
+      "absolute_error_upper": "6.57445857306e-11",
+      "precision_capped": false,
+      "verification_cap": 113,
+      "value": "3.14159265365553782419323770959771612982018802762983854187514395566202751845584560064876242922987329427918380346591",
+      "value_truncated": false,
+      "reference_terms": [
+        104,
+        31
+      ],
+      "verification_seconds": 0.0002099999983329326,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-017",
+      "name": "Gauss four-angle"
+    },
+    {
+      "compute_seconds": 0.0008076000085566193,
+      "setup_seconds": 0.0,
+      "working_dps": 154,
+      "steps": 4,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            38
+          ],
+          [
+            80,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            96,
+            268
+          ]
+        ]
+      },
+      "matching_digits": 13,
+      "integer_part_matches": true,
+      "absolute_digits": 13,
+      "accuracy_score": 13.472862315411453,
+      "absolute_error_upper": "3.36618270713e-14",
+      "precision_capped": false,
+      "verification_cap": 139,
+      "value": "3.1415926535897595766355720704359236208513444017669288014434315738420414582627539222597552080950920090543980825511168622984505028787843869255",
+      "value_truncated": false,
+      "reference_terms": [
+        123,
+        36
+      ],
+      "verification_seconds": 0.00022729999909643084,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-017",
+      "name": "Gauss four-angle"
+    },
+    {
+      "compute_seconds": 0.00020309998944867402,
+      "setup_seconds": 0.0,
+      "working_dps": 180,
+      "steps": 5,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            38
+          ],
+          [
+            80,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            96,
+            268
+          ]
+        ]
+      },
+      "matching_digits": 16,
+      "integer_part_matches": true,
+      "absolute_digits": 16,
+      "accuracy_score": 16.729734201266222,
+      "absolute_error_upper": "1.86322712787e-17",
+      "precision_capped": false,
+      "verification_cap": 165,
+      "value": "3.141592653589793257094914662004613873759747065349386537248600335582080915354271912480342920993828517415094426324585642553483457930768237821246884519134523272457123260",
+      "value_truncated": false,
+      "reference_terms": [
+        141,
+        42
+      ],
+      "verification_seconds": 0.00020769999537151307,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-017",
+      "name": "Gauss four-angle"
+    },
+    {
+      "compute_seconds": 0.00020389999554026872,
+      "setup_seconds": 0.0,
+      "working_dps": 206,
+      "steps": 6,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            38
+          ],
+          [
+            80,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            96,
+            268
+          ]
+        ]
+      },
+      "matching_digits": 19,
+      "integer_part_matches": true,
+      "absolute_digits": 19,
+      "accuracy_score": 19.96644487654566,
+      "absolute_error_upper": "1.08032673421e-20",
+      "precision_capped": false,
+      "verification_cap": 191,
+      "value": "3.14159265358979323845184011593739240245165692953100717896106137921040469527803412146327056006266713337863878322175291721014827666748380294126203491360902331148742613679978962027406458404310133",
+      "value_truncated": false,
+      "reference_terms": [
+        160,
+        47
+      ],
+      "verification_seconds": 0.00021070000366307795,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-017",
+      "name": "Gauss four-angle"
+    },
+    {
+      "compute_seconds": 0.00021300000662449747,
+      "setup_seconds": 0.0,
+      "working_dps": 232,
+      "steps": 7,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            38
+          ],
+          [
+            80,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            96,
+            268
+          ]
+        ]
+      },
+      "matching_digits": 23,
+      "integer_part_matches": true,
+      "absolute_digits": 23,
+      "accuracy_score": 23.190218874177422,
+      "absolute_error_upper": "6.45328916511e-24",
+      "precision_capped": false,
+      "verification_cap": 217,
+      "value": "3.1415926535897932384626498365686679915484180874893005532653978270384017878729877137182884852825416193761701058635299282292451263337500559705847940033303459856043476965555915360393862684168444142388397747739254350741751",
+      "value_truncated": false,
+      "reference_terms": [
+        178,
+        53
+      ],
+      "verification_seconds": 0.0003184999950462952,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-017",
+      "name": "Gauss four-angle"
+    },
+    {
+      "compute_seconds": 0.0002342000079806894,
+      "setup_seconds": 0.0,
+      "working_dps": 258,
+      "steps": 8,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            48,
+            38
+          ],
+          [
+            80,
+            57
+          ],
+          [
+            28,
+            239
+          ],
+          [
+            96,
+            268
+          ]
+        ]
+      },
+      "matching_digits": 25,
+      "integer_part_matches": true,
+      "absolute_digits": 26,
+      "accuracy_score": 26.405063556794584,
+      "absolute_error_upper": "3.93492485613e-27",
+      "precision_capped": false,
+      "verification_cap": 243,
+      "value": "3.141592653589793238462643379344578028072101773013395045478668845914735945474556027627475916080927141734219084594520562247119511453775368377781633427367980504447736194550602007442449773912281727716041216534012353468206068574862197751310832732465",
+      "value_truncated": false,
+      "reference_terms": [
+        197,
+        58
+      ],
+      "verification_seconds": 0.00021970001398585737,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-017",
+      "name": "Gauss four-angle"
+    },
+    {
+      "compute_seconds": 0.00017460000526625663,
+      "setup_seconds": 0.0,
+      "working_dps": 100,
+      "steps": 1,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            24,
+            8
+          ],
+          [
+            8,
+            57
+          ],
+          [
+            4,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 1,
+      "integer_part_matches": true,
+      "absolute_digits": 1,
+      "accuracy_score": 1.8098189223077628,
+      "absolute_error_upper": "0.0154946252768",
+      "precision_capped": false,
+      "verification_cap": 85,
+      "value": "3.1570872788666226235043676135946560963077148939293841297805182412097188578139910445569",
+      "value_truncated": false,
+      "reference_terms": [
+        84,
+        25
+      ],
+      "verification_seconds": 0.0002125000028172508,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-018",
+      "name": "Størmer three-angle"
+    },
+    {
+      "compute_seconds": 0.00017120000848080963,
+      "setup_seconds": 0.0,
+      "working_dps": 102,
+      "steps": 2,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            24,
+            8
+          ],
+          [
+            8,
+            57
+          ],
+          [
+            4,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 3,
+      "integer_part_matches": true,
+      "absolute_digits": 3,
+      "accuracy_score": 3.8390161981434576,
+      "absolute_error_upper": "0.000144871781883",
+      "precision_capped": false,
+      "verification_cap": 87,
+      "value": "3.141447781807909832155288289042275874348823959883793332205492487917884152632538195353023",
+      "value_truncated": false,
+      "reference_terms": [
+        86,
+        25
+      ],
+      "verification_seconds": 0.00018950000230688602,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-018",
+      "name": "Størmer three-angle"
+    },
+    {
+      "compute_seconds": 0.00017889999435283244,
+      "setup_seconds": 0.0,
+      "working_dps": 128,
+      "steps": 3,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            24,
+            8
+          ],
+          [
+            8,
+            57
+          ],
+          [
+            4,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 5,
+      "integer_part_matches": true,
+      "absolute_digits": 5,
+      "accuracy_score": 5.79175936031251,
+      "absolute_error_upper": "1.61525331004e-6",
+      "precision_capped": false,
+      "verification_cap": 113,
+      "value": "3.14159426884310328293524243987442353769853785841480919602575104089805913432390862650364899932697224488520925920017",
+      "value_truncated": false,
+      "reference_terms": [
+        104,
+        31
+      ],
+      "verification_seconds": 0.00032279999868478626,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-018",
+      "name": "Størmer three-angle"
+    },
+    {
+      "compute_seconds": 0.00017970000044442713,
+      "setup_seconds": 0.0,
+      "working_dps": 154,
+      "steps": 4,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            24,
+            8
+          ],
+          [
+            8,
+            57
+          ],
+          [
+            4,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 7,
+      "integer_part_matches": true,
+      "absolute_digits": 7,
+      "accuracy_score": 7.707355646303312,
+      "absolute_error_upper": "1.96175312771e-8",
+      "precision_capped": false,
+      "verification_cap": 139,
+      "value": "3.1415926339722619613663332600038658085891899707797687984586294836928715126758031841434110676711788332882592213916195291246011230857523062877",
+      "value_truncated": false,
+      "reference_terms": [
+        123,
+        36
+      ],
+      "verification_seconds": 0.0002099999983329326,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-018",
+      "name": "Størmer three-angle"
+    },
+    {
+      "compute_seconds": 0.00018259999342262745,
+      "setup_seconds": 0.0,
+      "working_dps": 180,
+      "steps": 5,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            24,
+            8
+          ],
+          [
+            8,
+            57
+          ],
+          [
+            4,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 9,
+      "integer_part_matches": true,
+      "absolute_digits": 9,
+      "accuracy_score": 9.600873751468981,
+      "absolute_error_upper": "2.50683787984e-10",
+      "precision_capped": false,
+      "verification_cap": 165,
+      "value": "3.141592653840477026446997817256672697950580649195818235876162013710281365863554303686063990589434120119562720353943518402865686980226250541594912317454039826900316573",
+      "value_truncated": false,
+      "reference_terms": [
+        141,
+        42
+      ],
+      "verification_seconds": 0.00019869999960064888,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-018",
+      "name": "Størmer three-angle"
+    },
+    {
+      "compute_seconds": 0.0001871999993454665,
+      "setup_seconds": 0.0,
+      "working_dps": 206,
+      "steps": 6,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            24,
+            8
+          ],
+          [
+            8,
+            57
+          ],
+          [
+            4,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 11,
+      "integer_part_matches": true,
+      "absolute_digits": 11,
+      "accuracy_score": 11.479742142179878,
+      "absolute_error_upper": "3.31327785511e-12",
+      "precision_capped": false,
+      "verification_cap": 191,
+      "value": "3.14159265358647996060753331866587788632663618715534450144315711201524365553435226153489016547954347245138480636210587958430692661988889815495141314569984134985947797459513288713576877417906033",
+      "value_truncated": false,
+      "reference_terms": [
+        160,
+        47
+      ],
+      "verification_seconds": 0.0002001999964704737,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-018",
+      "name": "Størmer three-angle"
+    },
+    {
+      "compute_seconds": 0.00031960000342223793,
+      "setup_seconds": 0.0,
+      "working_dps": 232,
+      "steps": 7,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            24,
+            8
+          ],
+          [
+            8,
+            57
+          ],
+          [
+            4,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 12,
+      "integer_part_matches": true,
+      "absolute_digits": 13,
+      "accuracy_score": 13.34817530947915,
+      "absolute_error_upper": "4.48564283684e-14",
+      "precision_capped": false,
+      "verification_cap": 217,
+      "value": "3.1415926535898380948910117706977691939713781493367261099163686105747308057071764693805477444872456544385623176502280103066513323401658012000946945761830517715796577209416976657454331302372595583522550201501729552120200",
+      "value_truncated": false,
+      "reference_terms": [
+        178,
+        53
+      ],
+      "verification_seconds": 0.0002082999999402091,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-018",
+      "name": "Størmer three-angle"
+    },
+    {
+      "compute_seconds": 0.00020140000560786575,
+      "setup_seconds": 0.0,
+      "working_dps": 258,
+      "steps": 8,
+      "backend": "recurrence",
+      "params": {
+        "angles": [
+          [
+            24,
+            8
+          ],
+          [
+            8,
+            57
+          ],
+          [
+            4,
+            239
+          ]
+        ]
+      },
+      "matching_digits": 14,
+      "integer_part_matches": true,
+      "absolute_digits": 15,
+      "accuracy_score": 15.208796033209033,
+      "absolute_error_upper": "6.18306720261e-16",
+      "precision_capped": false,
+      "verification_cap": 243,
+      "value": "3.141592653589792620155923121837509961753404982055879925679206941251505845482226209028084697761137167979193279916207498023215114931587467003373206249283014740229149491662879217315591292633261820014953600229369621332862654679798778904552768864171",
+      "value_truncated": false,
+      "reference_terms": [
+        197,
+        58
+      ],
+      "verification_seconds": 0.00020870000298600644,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-ARC-018",
+      "name": "Størmer three-angle"
+    }
+  ]
+}

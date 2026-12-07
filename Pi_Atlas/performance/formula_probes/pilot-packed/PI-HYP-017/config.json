@@ -1,0 +1,10 @@
+{
+  "id": "PI-HYP-017",
+  "target_hex_places": 240500000,
+  "solver_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+  "runner_sha256": "056f53cee7bf724f18dc3cbeba439ba7d3779cf621954273acf17b54a0a2f32d",
+  "formula_sha256": "becb3aa9079596ce2cf92e80c82b5d534efeb869e2890d7a57771324844fc411",
+  "budget_ns": 10000000000,
+  "repeats": 1,
+  "baseline_sha256": "f536d88b67ee63bc8ac5327e1b3ae3594551cfb3ee9ed8628a68edc943df6e4c"
+}

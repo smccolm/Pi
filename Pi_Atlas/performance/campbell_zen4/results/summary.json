@@ -1,0 +1,60 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "trials": 10,
+  "seconds_per_trial": 10,
+  "scores": [
+    132330972,
+    132330972,
+    132330972,
+    132330972,
+    132330972,
+    132330972,
+    132330972,
+    132330972,
+    132330972,
+    132330972
+  ],
+  "best": 132330972,
+  "median": 132330972.0,
+  "mean_correct_digits_per_second": 13233097.2,
+  "terms_represented": [
+    860000,
+    860000,
+    860000,
+    860000,
+    860000,
+    860000,
+    860000,
+    860000,
+    860000,
+    860000
+  ],
+  "last_receipt_seconds": [
+    9.9091555,
+    9.4907475,
+    9.4475959,
+    9.4381572,
+    9.5245855,
+    9.3341385,
+    9.3328319,
+    9.6713669,
+    9.6289421,
+    9.7179735
+  ],
+  "physical_cores_observed": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+  ],
+  "reference_digits": 288988796,
+  "reference_sha256": "31c7c845ceb31845ab04e80ab40e9039a805925d423d3ee4ab8c845b4f6ba884",
+  "beat_reference": false,
+  "report_pdf_sha256": "34bbc3bae1f80b9b9a5da5f33acd57ea797cc3abfd1725de22ce471ce1a8cab1"
+}

@@ -1,0 +1,30 @@
+{
+  "Campbell": {
+    "scores": [
+      769365
+    ],
+    "terms": [
+      5000
+    ],
+    "receipt_seconds": [
+      9.2922145
+    ],
+    "median": 769365,
+    "best": 769365,
+    "mean_digits_per_second": 76936.5
+  },
+  "Chudnovsky": {
+    "scores": [
+      120261
+    ],
+    "terms": [
+      8480
+    ],
+    "receipt_seconds": [
+      9.4812986
+    ],
+    "median": 120261,
+    "best": 120261,
+    "mean_digits_per_second": 12026.1
+  }
+}

@@ -1,0 +1,2779 @@
+{
+  "id": "PI-CLS-006",
+  "backend": "native",
+  "implementation": "MPFR roots and fused native arithmetic",
+  "workers": 1,
+  "strategy": "stream",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 76955445966400,
+  "deadline_qpc_ns": 76965445966400,
+  "pid": 28972,
+  "kill_requested_ns": 10000145200,
+  "joined_ns": 10006160400,
+  "observed_exit_code": -15,
+  "cpu_seconds": 9.984375,
+  "average_cpu_cores": 0.9984375,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 392,
+  "checkpoints": [
+    {
+      "received_ns": 217500,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 46
+    },
+    {
+      "received_ns": 27329700,
+      "steps": 77,
+      "working_dps": 34097,
+      "work": 77,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 52828000,
+      "steps": 153,
+      "working_dps": 34097,
+      "work": 153,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 78379900,
+      "steps": 229,
+      "working_dps": 34097,
+      "work": 229,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 104073000,
+      "steps": 306,
+      "working_dps": 34097,
+      "work": 306,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 129540800,
+      "steps": 382,
+      "working_dps": 34097,
+      "work": 382,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 155106000,
+      "steps": 458,
+      "working_dps": 34097,
+      "work": 458,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 180639700,
+      "steps": 533,
+      "working_dps": 34097,
+      "work": 533,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 206079100,
+      "steps": 609,
+      "working_dps": 34097,
+      "work": 609,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 231531300,
+      "steps": 685,
+      "working_dps": 34097,
+      "work": 685,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 256987500,
+      "steps": 761,
+      "working_dps": 34097,
+      "work": 761,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 282534700,
+      "steps": 837,
+      "working_dps": 34097,
+      "work": 837,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 308242700,
+      "steps": 913,
+      "working_dps": 34097,
+      "work": 913,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 333613400,
+      "steps": 988,
+      "working_dps": 34097,
+      "work": 988,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 359033100,
+      "steps": 1064,
+      "working_dps": 34097,
+      "work": 1064,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 384558600,
+      "steps": 1140,
+      "working_dps": 34097,
+      "work": 1140,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 410029500,
+      "steps": 1216,
+      "working_dps": 34097,
+      "work": 1216,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 435538200,
+      "steps": 1292,
+      "working_dps": 34097,
+      "work": 1292,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 461107400,
+      "steps": 1368,
+      "working_dps": 34097,
+      "work": 1368,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 486711800,
+      "steps": 1444,
+      "working_dps": 34097,
+      "work": 1444,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 512141800,
+      "steps": 1518,
+      "working_dps": 34097,
+      "work": 1518,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 537600600,
+      "steps": 1594,
+      "working_dps": 34097,
+      "work": 1594,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 563042200,
+      "steps": 1670,
+      "working_dps": 34097,
+      "work": 1670,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 588558300,
+      "steps": 1746,
+      "working_dps": 34097,
+      "work": 1746,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 614059700,
+      "steps": 1822,
+      "working_dps": 34097,
+      "work": 1822,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 639580600,
+      "steps": 1898,
+      "working_dps": 34097,
+      "work": 1898,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 665070200,
+      "steps": 1974,
+      "working_dps": 34097,
+      "work": 1974,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 690608800,
+      "steps": 2050,
+      "working_dps": 34097,
+      "work": 2050,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 716087200,
+      "steps": 2126,
+      "working_dps": 34097,
+      "work": 2126,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 741570800,
+      "steps": 2202,
+      "working_dps": 34097,
+      "work": 2202,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 767245500,
+      "steps": 2278,
+      "working_dps": 34097,
+      "work": 2278,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 792624200,
+      "steps": 2353,
+      "working_dps": 34097,
+      "work": 2353,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 818278400,
+      "steps": 2429,
+      "working_dps": 34097,
+      "work": 2429,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 843933400,
+      "steps": 2505,
+      "working_dps": 34097,
+      "work": 2505,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 869327800,
+      "steps": 2581,
+      "working_dps": 34097,
+      "work": 2581,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 894767400,
+      "steps": 2657,
+      "working_dps": 34097,
+      "work": 2657,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 920356400,
+      "steps": 2733,
+      "working_dps": 34097,
+      "work": 2733,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 945863700,
+      "steps": 2809,
+      "working_dps": 34097,
+      "work": 2809,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 971294200,
+      "steps": 2885,
+      "working_dps": 34097,
+      "work": 2885,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 996823900,
+      "steps": 2961,
+      "working_dps": 34097,
+      "work": 2961,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1022290400,
+      "steps": 3037,
+      "working_dps": 34097,
+      "work": 3037,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1047914700,
+      "steps": 3113,
+      "working_dps": 34097,
+      "work": 3113,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1073556200,
+      "steps": 3189,
+      "working_dps": 34097,
+      "work": 3189,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1098934700,
+      "steps": 3264,
+      "working_dps": 34097,
+      "work": 3264,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1124536600,
+      "steps": 3340,
+      "working_dps": 34097,
+      "work": 3340,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1149977300,
+      "steps": 3416,
+      "working_dps": 34097,
+      "work": 3416,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1175453300,
+      "steps": 3492,
+      "working_dps": 34097,
+      "work": 3492,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 1201079600,
+      "steps": 3568,
+      "working_dps": 34097,
+      "work": 3568,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1226716900,
+      "steps": 3644,
+      "working_dps": 34097,
+      "work": 3644,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1252406900,
+      "steps": 3720,
+      "working_dps": 34097,
+      "work": 3720,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1277837300,
+      "steps": 3796,
+      "working_dps": 34097,
+      "work": 3796,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1303337500,
+      "steps": 3872,
+      "working_dps": 34097,
+      "work": 3872,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1328820900,
+      "steps": 3948,
+      "working_dps": 34097,
+      "work": 3948,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1354318200,
+      "steps": 4024,
+      "working_dps": 34097,
+      "work": 4024,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1379955900,
+      "steps": 4100,
+      "working_dps": 34097,
+      "work": 4100,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1405663400,
+      "steps": 4176,
+      "working_dps": 34097,
+      "work": 4176,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1431024900,
+      "steps": 4251,
+      "working_dps": 34097,
+      "work": 4251,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 1456712100,
+      "steps": 4327,
+      "working_dps": 34097,
+      "work": 4327,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1482203100,
+      "steps": 4403,
+      "working_dps": 34097,
+      "work": 4403,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1507720900,
+      "steps": 4479,
+      "working_dps": 34097,
+      "work": 4479,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1533228100,
+      "steps": 4555,
+      "working_dps": 34097,
+      "work": 4555,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1558791600,
+      "steps": 4631,
+      "working_dps": 34097,
+      "work": 4631,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1584402000,
+      "steps": 4707,
+      "working_dps": 34097,
+      "work": 4707,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1609831400,
+      "steps": 4782,
+      "working_dps": 34097,
+      "work": 4782,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1635533100,
+      "steps": 4858,
+      "working_dps": 34097,
+      "work": 4858,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1661153200,
+      "steps": 4933,
+      "working_dps": 34097,
+      "work": 4933,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1686635700,
+      "steps": 5008,
+      "working_dps": 34097,
+      "work": 5008,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1712006000,
+      "steps": 5083,
+      "working_dps": 34097,
+      "work": 5083,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1737495300,
+      "steps": 5159,
+      "working_dps": 34097,
+      "work": 5159,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1763027900,
+      "steps": 5235,
+      "working_dps": 34097,
+      "work": 5235,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1788562200,
+      "steps": 5311,
+      "working_dps": 34097,
+      "work": 5311,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1814251400,
+      "steps": 5387,
+      "working_dps": 34097,
+      "work": 5387,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1839960100,
+      "steps": 5463,
+      "working_dps": 34097,
+      "work": 5463,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1865404100,
+      "steps": 5538,
+      "working_dps": 34097,
+      "work": 5538,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1890787000,
+      "steps": 5613,
+      "working_dps": 34097,
+      "work": 5613,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1916230500,
+      "steps": 5689,
+      "working_dps": 34097,
+      "work": 5689,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1941697400,
+      "steps": 5765,
+      "working_dps": 34097,
+      "work": 5765,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1967295300,
+      "steps": 5841,
+      "working_dps": 34097,
+      "work": 5841,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 1992975700,
+      "steps": 5917,
+      "working_dps": 34097,
+      "work": 5917,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2018375300,
+      "steps": 5992,
+      "working_dps": 34097,
+      "work": 5992,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2043731500,
+      "steps": 6067,
+      "working_dps": 34097,
+      "work": 6067,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2069195200,
+      "steps": 6143,
+      "working_dps": 34097,
+      "work": 6143,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2094659000,
+      "steps": 6219,
+      "working_dps": 34097,
+      "work": 6219,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2120170700,
+      "steps": 6295,
+      "working_dps": 34097,
+      "work": 6295,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2145655400,
+      "steps": 6371,
+      "working_dps": 34097,
+      "work": 6371,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2171099900,
+      "steps": 6446,
+      "working_dps": 34097,
+      "work": 6446,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2196519800,
+      "steps": 6521,
+      "working_dps": 34097,
+      "work": 6521,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 2221956500,
+      "steps": 6596,
+      "working_dps": 34097,
+      "work": 6596,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2247636800,
+      "steps": 6672,
+      "working_dps": 34097,
+      "work": 6672,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2273024200,
+      "steps": 6747,
+      "working_dps": 34097,
+      "work": 6747,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2298473200,
+      "steps": 6823,
+      "working_dps": 34097,
+      "work": 6823,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2323983900,
+      "steps": 6899,
+      "working_dps": 34097,
+      "work": 6899,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2349556000,
+      "steps": 6975,
+      "working_dps": 34097,
+      "work": 6975,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2375269700,
+      "steps": 7051,
+      "working_dps": 34097,
+      "work": 7051,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2400678700,
+      "steps": 7126,
+      "working_dps": 34097,
+      "work": 7126,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2426048300,
+      "steps": 7201,
+      "working_dps": 34097,
+      "work": 7201,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2451523300,
+      "steps": 7277,
+      "working_dps": 34097,
+      "work": 7277,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2477088300,
+      "steps": 7353,
+      "working_dps": 34097,
+      "work": 7353,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2502615900,
+      "steps": 7429,
+      "working_dps": 34097,
+      "work": 7429,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 2528322100,
+      "steps": 7505,
+      "working_dps": 34097,
+      "work": 7505,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2553753300,
+      "steps": 7580,
+      "working_dps": 34097,
+      "work": 7580,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2579155600,
+      "steps": 7655,
+      "working_dps": 34097,
+      "work": 7655,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2604524500,
+      "steps": 7730,
+      "working_dps": 34097,
+      "work": 7730,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2630063900,
+      "steps": 7806,
+      "working_dps": 34097,
+      "work": 7806,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2655661400,
+      "steps": 7882,
+      "working_dps": 34097,
+      "work": 7882,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2681299500,
+      "steps": 7958,
+      "working_dps": 34097,
+      "work": 7958,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2706929700,
+      "steps": 8034,
+      "working_dps": 34097,
+      "work": 8034,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2732633200,
+      "steps": 8110,
+      "working_dps": 34097,
+      "work": 8110,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2758291200,
+      "steps": 8186,
+      "working_dps": 34097,
+      "work": 8186,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2783782400,
+      "steps": 8261,
+      "working_dps": 34097,
+      "work": 8261,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2809465600,
+      "steps": 8337,
+      "working_dps": 34097,
+      "work": 8337,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2834849100,
+      "steps": 8412,
+      "working_dps": 34097,
+      "work": 8412,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2860449100,
+      "steps": 8488,
+      "working_dps": 34097,
+      "work": 8488,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2886115900,
+      "steps": 8564,
+      "working_dps": 34097,
+      "work": 8564,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2911784100,
+      "steps": 8640,
+      "working_dps": 34097,
+      "work": 8640,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2937485700,
+      "steps": 8716,
+      "working_dps": 34097,
+      "work": 8716,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 2963101700,
+      "steps": 8792,
+      "working_dps": 34097,
+      "work": 8792,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 2988773700,
+      "steps": 8868,
+      "working_dps": 34097,
+      "work": 8868,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3014442900,
+      "steps": 8944,
+      "working_dps": 34097,
+      "work": 8944,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 3040117800,
+      "steps": 9020,
+      "working_dps": 34097,
+      "work": 9020,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3065750100,
+      "steps": 9096,
+      "working_dps": 34097,
+      "work": 9096,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 3091387800,
+      "steps": 9172,
+      "working_dps": 34097,
+      "work": 9172,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3117018800,
+      "steps": 9248,
+      "working_dps": 34097,
+      "work": 9248,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3142642300,
+      "steps": 9324,
+      "working_dps": 34097,
+      "work": 9324,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3168308500,
+      "steps": 9400,
+      "working_dps": 34097,
+      "work": 9400,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3193970600,
+      "steps": 9476,
+      "working_dps": 34097,
+      "work": 9476,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3219573500,
+      "steps": 9552,
+      "working_dps": 34097,
+      "work": 9552,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3245191600,
+      "steps": 9628,
+      "working_dps": 34097,
+      "work": 9628,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3270785800,
+      "steps": 9704,
+      "working_dps": 34097,
+      "work": 9704,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3296185400,
+      "steps": 9779,
+      "working_dps": 34097,
+      "work": 9779,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3321834100,
+      "steps": 9855,
+      "working_dps": 34097,
+      "work": 9855,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3347461300,
+      "steps": 9931,
+      "working_dps": 34097,
+      "work": 9931,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3373143900,
+      "steps": 10007,
+      "working_dps": 34097,
+      "work": 10007,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3398711600,
+      "steps": 10083,
+      "working_dps": 34097,
+      "work": 10083,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3424323900,
+      "steps": 10159,
+      "working_dps": 34097,
+      "work": 10159,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3449912000,
+      "steps": 10235,
+      "working_dps": 34097,
+      "work": 10235,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3475539600,
+      "steps": 10311,
+      "working_dps": 34097,
+      "work": 10311,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3501215500,
+      "steps": 10387,
+      "working_dps": 34097,
+      "work": 10387,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3526814500,
+      "steps": 10463,
+      "working_dps": 34097,
+      "work": 10463,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3552488700,
+      "steps": 10539,
+      "working_dps": 34097,
+      "work": 10539,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3578238400,
+      "steps": 10604,
+      "working_dps": 34097,
+      "work": 10604,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3603884900,
+      "steps": 10680,
+      "working_dps": 34097,
+      "work": 10680,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3629549600,
+      "steps": 10756,
+      "working_dps": 34097,
+      "work": 10756,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3655139000,
+      "steps": 10832,
+      "working_dps": 34097,
+      "work": 10832,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3680749100,
+      "steps": 10908,
+      "working_dps": 34097,
+      "work": 10908,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3706138300,
+      "steps": 10983,
+      "working_dps": 34097,
+      "work": 10983,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 3731782600,
+      "steps": 11059,
+      "working_dps": 34097,
+      "work": 11059,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3757458800,
+      "steps": 11135,
+      "working_dps": 34097,
+      "work": 11135,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3782849700,
+      "steps": 11210,
+      "working_dps": 34097,
+      "work": 11210,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3808374700,
+      "steps": 11284,
+      "working_dps": 34097,
+      "work": 11284,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3834020000,
+      "steps": 11360,
+      "working_dps": 34097,
+      "work": 11360,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 3859620000,
+      "steps": 11436,
+      "working_dps": 34097,
+      "work": 11436,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3885258700,
+      "steps": 11512,
+      "working_dps": 34097,
+      "work": 11512,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3910668600,
+      "steps": 11587,
+      "working_dps": 34097,
+      "work": 11587,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3936353500,
+      "steps": 11663,
+      "working_dps": 34097,
+      "work": 11663,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3961989600,
+      "steps": 11738,
+      "working_dps": 34097,
+      "work": 11738,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 3987674000,
+      "steps": 11814,
+      "working_dps": 34097,
+      "work": 11814,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4013218900,
+      "steps": 11889,
+      "working_dps": 34097,
+      "work": 11889,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4038731900,
+      "steps": 11964,
+      "working_dps": 34097,
+      "work": 11964,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4064352000,
+      "steps": 12039,
+      "working_dps": 34097,
+      "work": 12039,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4089838300,
+      "steps": 12114,
+      "working_dps": 34097,
+      "work": 12114,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4115394800,
+      "steps": 12189,
+      "working_dps": 34097,
+      "work": 12189,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4140875700,
+      "steps": 12264,
+      "working_dps": 34097,
+      "work": 12264,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4166414500,
+      "steps": 12339,
+      "working_dps": 34097,
+      "work": 12339,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4191924900,
+      "steps": 12414,
+      "working_dps": 34097,
+      "work": 12414,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4217486500,
+      "steps": 12489,
+      "working_dps": 34097,
+      "work": 12489,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4242992800,
+      "steps": 12564,
+      "working_dps": 34097,
+      "work": 12564,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4268555300,
+      "steps": 12639,
+      "working_dps": 34097,
+      "work": 12639,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4294003800,
+      "steps": 12714,
+      "working_dps": 34097,
+      "work": 12714,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4319598900,
+      "steps": 12789,
+      "working_dps": 34097,
+      "work": 12789,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4345060900,
+      "steps": 12864,
+      "working_dps": 34097,
+      "work": 12864,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4370664700,
+      "steps": 12939,
+      "working_dps": 34097,
+      "work": 12939,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4396168700,
+      "steps": 13014,
+      "working_dps": 34097,
+      "work": 13014,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4421738800,
+      "steps": 13089,
+      "working_dps": 34097,
+      "work": 13089,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4447208400,
+      "steps": 13164,
+      "working_dps": 34097,
+      "work": 13164,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 4472717400,
+      "steps": 13239,
+      "working_dps": 34097,
+      "work": 13239,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4498203900,
+      "steps": 13314,
+      "working_dps": 34097,
+      "work": 13314,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4523726700,
+      "steps": 13389,
+      "working_dps": 34097,
+      "work": 13389,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4549254800,
+      "steps": 13464,
+      "working_dps": 34097,
+      "work": 13464,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4575371800,
+      "steps": 13524,
+      "working_dps": 34097,
+      "work": 13524,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4600856100,
+      "steps": 13573,
+      "working_dps": 34097,
+      "work": 13573,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4626343100,
+      "steps": 13631,
+      "working_dps": 34097,
+      "work": 13631,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4651798800,
+      "steps": 13706,
+      "working_dps": 34097,
+      "work": 13706,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4677357000,
+      "steps": 13781,
+      "working_dps": 34097,
+      "work": 13781,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 4702918700,
+      "steps": 13856,
+      "working_dps": 34097,
+      "work": 13856,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4728476600,
+      "steps": 13931,
+      "working_dps": 34097,
+      "work": 13931,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4753899300,
+      "steps": 14005,
+      "working_dps": 34097,
+      "work": 14005,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4779752400,
+      "steps": 14079,
+      "working_dps": 34097,
+      "work": 14079,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4805162200,
+      "steps": 14154,
+      "working_dps": 34097,
+      "work": 14154,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4830651800,
+      "steps": 14228,
+      "working_dps": 34097,
+      "work": 14228,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4856175300,
+      "steps": 14304,
+      "working_dps": 34097,
+      "work": 14304,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4881730900,
+      "steps": 14380,
+      "working_dps": 34097,
+      "work": 14380,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4907326500,
+      "steps": 14456,
+      "working_dps": 34097,
+      "work": 14456,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4932951600,
+      "steps": 14532,
+      "working_dps": 34097,
+      "work": 14532,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4958561200,
+      "steps": 14608,
+      "working_dps": 34097,
+      "work": 14608,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 4984262200,
+      "steps": 14684,
+      "working_dps": 34097,
+      "work": 14684,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5009886000,
+      "steps": 14760,
+      "working_dps": 34097,
+      "work": 14760,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5035444300,
+      "steps": 14836,
+      "working_dps": 34097,
+      "work": 14836,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5061093800,
+      "steps": 14912,
+      "working_dps": 34097,
+      "work": 14912,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5086645700,
+      "steps": 14988,
+      "working_dps": 34097,
+      "work": 14988,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5112286300,
+      "steps": 15064,
+      "working_dps": 34097,
+      "work": 15064,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5137908000,
+      "steps": 15140,
+      "working_dps": 34097,
+      "work": 15140,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5163506300,
+      "steps": 15216,
+      "working_dps": 34097,
+      "work": 15216,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5189089400,
+      "steps": 15292,
+      "working_dps": 34097,
+      "work": 15292,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5214628800,
+      "steps": 15368,
+      "working_dps": 34097,
+      "work": 15368,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5240191100,
+      "steps": 15444,
+      "working_dps": 34097,
+      "work": 15444,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5265762400,
+      "steps": 15520,
+      "working_dps": 34097,
+      "work": 15520,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5291352600,
+      "steps": 15596,
+      "working_dps": 34097,
+      "work": 15596,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5316965800,
+      "steps": 15672,
+      "working_dps": 34097,
+      "work": 15672,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5342564500,
+      "steps": 15748,
+      "working_dps": 34097,
+      "work": 15748,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5368106700,
+      "steps": 15824,
+      "working_dps": 34097,
+      "work": 15824,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5393689100,
+      "steps": 15900,
+      "working_dps": 34097,
+      "work": 15900,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 5419301700,
+      "steps": 15976,
+      "working_dps": 34097,
+      "work": 15976,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5444886100,
+      "steps": 16052,
+      "working_dps": 34097,
+      "work": 16052,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5470455200,
+      "steps": 16128,
+      "working_dps": 34097,
+      "work": 16128,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5496106900,
+      "steps": 16204,
+      "working_dps": 34097,
+      "work": 16204,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5521736900,
+      "steps": 16280,
+      "working_dps": 34097,
+      "work": 16280,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5547308300,
+      "steps": 16356,
+      "working_dps": 34097,
+      "work": 16356,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5572912900,
+      "steps": 16432,
+      "working_dps": 34097,
+      "work": 16432,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5598301100,
+      "steps": 16507,
+      "working_dps": 34097,
+      "work": 16507,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5623921300,
+      "steps": 16583,
+      "working_dps": 34097,
+      "work": 16583,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5649533400,
+      "steps": 16659,
+      "working_dps": 34097,
+      "work": 16659,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5675108400,
+      "steps": 16735,
+      "working_dps": 34097,
+      "work": 16735,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5700724600,
+      "steps": 16811,
+      "working_dps": 34097,
+      "work": 16811,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5726306900,
+      "steps": 16887,
+      "working_dps": 34097,
+      "work": 16887,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5751723500,
+      "steps": 16962,
+      "working_dps": 34097,
+      "work": 16962,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5777310500,
+      "steps": 17038,
+      "working_dps": 34097,
+      "work": 17038,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5803004800,
+      "steps": 17114,
+      "working_dps": 34097,
+      "work": 17114,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5828699200,
+      "steps": 17190,
+      "working_dps": 34097,
+      "work": 17190,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5854333300,
+      "steps": 17266,
+      "working_dps": 34097,
+      "work": 17266,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5879889400,
+      "steps": 17342,
+      "working_dps": 34097,
+      "work": 17342,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5905493700,
+      "steps": 17418,
+      "working_dps": 34097,
+      "work": 17418,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5931041600,
+      "steps": 17494,
+      "working_dps": 34097,
+      "work": 17494,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5956676300,
+      "steps": 17569,
+      "working_dps": 34097,
+      "work": 17569,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 5982290700,
+      "steps": 17645,
+      "working_dps": 34097,
+      "work": 17645,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6007937200,
+      "steps": 17721,
+      "working_dps": 34097,
+      "work": 17721,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6033553600,
+      "steps": 17797,
+      "working_dps": 34097,
+      "work": 17797,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6059001900,
+      "steps": 17872,
+      "working_dps": 34097,
+      "work": 17872,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 6084546600,
+      "steps": 17948,
+      "working_dps": 34097,
+      "work": 17948,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6110160700,
+      "steps": 18024,
+      "working_dps": 34097,
+      "work": 18024,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6135790300,
+      "steps": 18100,
+      "working_dps": 34097,
+      "work": 18100,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6161403800,
+      "steps": 18176,
+      "working_dps": 34097,
+      "work": 18176,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6187006000,
+      "steps": 18252,
+      "working_dps": 34097,
+      "work": 18252,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6212657300,
+      "steps": 18328,
+      "working_dps": 34097,
+      "work": 18328,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6238244000,
+      "steps": 18404,
+      "working_dps": 34097,
+      "work": 18404,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6263757700,
+      "steps": 18480,
+      "working_dps": 34097,
+      "work": 18480,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6289326700,
+      "steps": 18556,
+      "working_dps": 34097,
+      "work": 18556,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6314999200,
+      "steps": 18632,
+      "working_dps": 34097,
+      "work": 18632,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6340987400,
+      "steps": 18708,
+      "working_dps": 34097,
+      "work": 18708,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6366535900,
+      "steps": 18783,
+      "working_dps": 34097,
+      "work": 18783,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6392013600,
+      "steps": 18858,
+      "working_dps": 34097,
+      "work": 18858,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6417651700,
+      "steps": 18932,
+      "working_dps": 34097,
+      "work": 18932,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6443058400,
+      "steps": 19007,
+      "working_dps": 34097,
+      "work": 19007,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6468551500,
+      "steps": 19082,
+      "working_dps": 34097,
+      "work": 19082,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6494138700,
+      "steps": 19156,
+      "working_dps": 34097,
+      "work": 19156,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6519606800,
+      "steps": 19231,
+      "working_dps": 34097,
+      "work": 19231,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6545049400,
+      "steps": 19306,
+      "working_dps": 34097,
+      "work": 19306,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6570540200,
+      "steps": 19381,
+      "working_dps": 34097,
+      "work": 19381,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6595925900,
+      "steps": 19456,
+      "working_dps": 34097,
+      "work": 19456,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6621378800,
+      "steps": 19531,
+      "working_dps": 34097,
+      "work": 19531,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 6646809300,
+      "steps": 19606,
+      "working_dps": 34097,
+      "work": 19606,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6672342000,
+      "steps": 19681,
+      "working_dps": 34097,
+      "work": 19681,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6697825800,
+      "steps": 19756,
+      "working_dps": 34097,
+      "work": 19756,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6723311600,
+      "steps": 19831,
+      "working_dps": 34097,
+      "work": 19831,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6748952100,
+      "steps": 19906,
+      "working_dps": 34097,
+      "work": 19906,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6774431600,
+      "steps": 19981,
+      "working_dps": 34097,
+      "work": 19981,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6800069500,
+      "steps": 20056,
+      "working_dps": 34097,
+      "work": 20056,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6825642800,
+      "steps": 20131,
+      "working_dps": 34097,
+      "work": 20131,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6851241500,
+      "steps": 20205,
+      "working_dps": 34097,
+      "work": 20205,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6876751200,
+      "steps": 20280,
+      "working_dps": 34097,
+      "work": 20280,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6902237000,
+      "steps": 20355,
+      "working_dps": 34097,
+      "work": 20355,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6927775400,
+      "steps": 20430,
+      "working_dps": 34097,
+      "work": 20430,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6953249100,
+      "steps": 20505,
+      "working_dps": 34097,
+      "work": 20505,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 6978933600,
+      "steps": 20580,
+      "working_dps": 34097,
+      "work": 20580,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7004567600,
+      "steps": 20656,
+      "working_dps": 34097,
+      "work": 20656,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7030143200,
+      "steps": 20732,
+      "working_dps": 34097,
+      "work": 20732,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7055736300,
+      "steps": 20808,
+      "working_dps": 34097,
+      "work": 20808,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7081395100,
+      "steps": 20884,
+      "working_dps": 34097,
+      "work": 20884,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7106936800,
+      "steps": 20960,
+      "working_dps": 34097,
+      "work": 20960,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7132484400,
+      "steps": 21036,
+      "working_dps": 34097,
+      "work": 21036,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7158100700,
+      "steps": 21112,
+      "working_dps": 34097,
+      "work": 21112,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7183674200,
+      "steps": 21188,
+      "working_dps": 34097,
+      "work": 21188,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7209226100,
+      "steps": 21264,
+      "working_dps": 34097,
+      "work": 21264,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7234796500,
+      "steps": 21340,
+      "working_dps": 34097,
+      "work": 21340,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7260351700,
+      "steps": 21416,
+      "working_dps": 34097,
+      "work": 21416,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7285880900,
+      "steps": 21492,
+      "working_dps": 34097,
+      "work": 21492,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7311539200,
+      "steps": 21568,
+      "working_dps": 34097,
+      "work": 21568,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7337147300,
+      "steps": 21644,
+      "working_dps": 34097,
+      "work": 21644,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7362738600,
+      "steps": 21720,
+      "working_dps": 34097,
+      "work": 21720,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7388372100,
+      "steps": 21796,
+      "working_dps": 34097,
+      "work": 21796,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7413953700,
+      "steps": 21872,
+      "working_dps": 34097,
+      "work": 21872,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7439633000,
+      "steps": 21947,
+      "working_dps": 34097,
+      "work": 21947,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7465204700,
+      "steps": 22023,
+      "working_dps": 34097,
+      "work": 22023,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7490800900,
+      "steps": 22099,
+      "working_dps": 34097,
+      "work": 22099,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7516457700,
+      "steps": 22175,
+      "working_dps": 34097,
+      "work": 22175,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7542100700,
+      "steps": 22251,
+      "working_dps": 34097,
+      "work": 22251,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7567628000,
+      "steps": 22327,
+      "working_dps": 34097,
+      "work": 22327,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7593298100,
+      "steps": 22403,
+      "working_dps": 34097,
+      "work": 22403,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7618881500,
+      "steps": 22479,
+      "working_dps": 34097,
+      "work": 22479,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7644525900,
+      "steps": 22555,
+      "working_dps": 34097,
+      "work": 22555,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7670112500,
+      "steps": 22631,
+      "working_dps": 34097,
+      "work": 22631,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7695698200,
+      "steps": 22707,
+      "working_dps": 34097,
+      "work": 22707,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7721315100,
+      "steps": 22783,
+      "working_dps": 34097,
+      "work": 22783,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7746747700,
+      "steps": 22858,
+      "working_dps": 34097,
+      "work": 22858,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7772125300,
+      "steps": 22933,
+      "working_dps": 34097,
+      "work": 22933,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7797764500,
+      "steps": 23009,
+      "working_dps": 34097,
+      "work": 23009,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7823442600,
+      "steps": 23085,
+      "working_dps": 34097,
+      "work": 23085,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7848886300,
+      "steps": 23159,
+      "working_dps": 34097,
+      "work": 23159,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7874458900,
+      "steps": 23235,
+      "working_dps": 34097,
+      "work": 23235,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 7900072600,
+      "steps": 23311,
+      "working_dps": 34097,
+      "work": 23311,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7925654500,
+      "steps": 23387,
+      "working_dps": 34097,
+      "work": 23387,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7951279600,
+      "steps": 23463,
+      "working_dps": 34097,
+      "work": 23463,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 7976917600,
+      "steps": 23538,
+      "working_dps": 34097,
+      "work": 23538,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8002490800,
+      "steps": 23614,
+      "working_dps": 34097,
+      "work": 23614,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8028119900,
+      "steps": 23690,
+      "working_dps": 34097,
+      "work": 23690,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8053822200,
+      "steps": 23766,
+      "working_dps": 34097,
+      "work": 23766,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8079353100,
+      "steps": 23842,
+      "working_dps": 34097,
+      "work": 23842,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8105000200,
+      "steps": 23918,
+      "working_dps": 34097,
+      "work": 23918,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8130575700,
+      "steps": 23994,
+      "working_dps": 34097,
+      "work": 23994,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8156222500,
+      "steps": 24070,
+      "working_dps": 34097,
+      "work": 24070,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8181844700,
+      "steps": 24146,
+      "working_dps": 34097,
+      "work": 24146,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 8207481900,
+      "steps": 24222,
+      "working_dps": 34097,
+      "work": 24222,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8233033700,
+      "steps": 24298,
+      "working_dps": 34097,
+      "work": 24298,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8258647800,
+      "steps": 24374,
+      "working_dps": 34097,
+      "work": 24374,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8284199800,
+      "steps": 24450,
+      "working_dps": 34097,
+      "work": 24450,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8309782000,
+      "steps": 24526,
+      "working_dps": 34097,
+      "work": 24526,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8335340400,
+      "steps": 24602,
+      "working_dps": 34097,
+      "work": 24602,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8360881600,
+      "steps": 24672,
+      "working_dps": 34097,
+      "work": 24672,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8386515300,
+      "steps": 24745,
+      "working_dps": 34097,
+      "work": 24745,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8412111700,
+      "steps": 24821,
+      "working_dps": 34097,
+      "work": 24821,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8437716700,
+      "steps": 24897,
+      "working_dps": 34097,
+      "work": 24897,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8463280200,
+      "steps": 24973,
+      "working_dps": 34097,
+      "work": 24973,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8488881500,
+      "steps": 25049,
+      "working_dps": 34097,
+      "work": 25049,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8514492600,
+      "steps": 25125,
+      "working_dps": 34097,
+      "work": 25125,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8540076100,
+      "steps": 25201,
+      "working_dps": 34097,
+      "work": 25201,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8565670200,
+      "steps": 25277,
+      "working_dps": 34097,
+      "work": 25277,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 8591227400,
+      "steps": 25353,
+      "working_dps": 34097,
+      "work": 25353,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8616809500,
+      "steps": 25429,
+      "working_dps": 34097,
+      "work": 25429,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8642371300,
+      "steps": 25505,
+      "working_dps": 34097,
+      "work": 25505,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8667983000,
+      "steps": 25581,
+      "working_dps": 34097,
+      "work": 25581,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 8693500300,
+      "steps": 25657,
+      "working_dps": 34097,
+      "work": 25657,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8719138300,
+      "steps": 25733,
+      "working_dps": 34097,
+      "work": 25733,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8744818600,
+      "steps": 25809,
+      "working_dps": 34097,
+      "work": 25809,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8770466900,
+      "steps": 25885,
+      "working_dps": 34097,
+      "work": 25885,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8796022000,
+      "steps": 25961,
+      "working_dps": 34097,
+      "work": 25961,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8821451100,
+      "steps": 26036,
+      "working_dps": 34097,
+      "work": 26036,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8846985500,
+      "steps": 26112,
+      "working_dps": 34097,
+      "work": 26112,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8872654700,
+      "steps": 26188,
+      "working_dps": 34097,
+      "work": 26188,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8898215400,
+      "steps": 26264,
+      "working_dps": 34097,
+      "work": 26264,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8923921200,
+      "steps": 26340,
+      "working_dps": 34097,
+      "work": 26340,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8949472900,
+      "steps": 26416,
+      "working_dps": 34097,
+      "work": 26416,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 8975085100,
+      "steps": 26491,
+      "working_dps": 34097,
+      "work": 26491,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9000621600,
+      "steps": 26567,
+      "working_dps": 34097,
+      "work": 26567,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 9026247900,
+      "steps": 26643,
+      "working_dps": 34097,
+      "work": 26643,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9051827500,
+      "steps": 26719,
+      "working_dps": 34097,
+      "work": 26719,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9077423400,
+      "steps": 26795,
+      "working_dps": 34097,
+      "work": 26795,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9102993200,
+      "steps": 26871,
+      "working_dps": 34097,
+      "work": 26871,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9128598100,
+      "steps": 26947,
+      "working_dps": 34097,
+      "work": 26947,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9154153900,
+      "steps": 27023,
+      "working_dps": 34097,
+      "work": 27023,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9179666400,
+      "steps": 27099,
+      "working_dps": 34097,
+      "work": 27099,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9205263700,
+      "steps": 27175,
+      "working_dps": 34097,
+      "work": 27175,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9230864700,
+      "steps": 27251,
+      "working_dps": 34097,
+      "work": 27251,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9256415800,
+      "steps": 27327,
+      "working_dps": 34097,
+      "work": 27327,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9281991200,
+      "steps": 27403,
+      "working_dps": 34097,
+      "work": 27403,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9307571200,
+      "steps": 27479,
+      "working_dps": 34097,
+      "work": 27479,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9333197100,
+      "steps": 27555,
+      "working_dps": 34097,
+      "work": 27555,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9358794100,
+      "steps": 27631,
+      "working_dps": 34097,
+      "work": 27631,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9384368900,
+      "steps": 27707,
+      "working_dps": 34097,
+      "work": 27707,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9409979900,
+      "steps": 27783,
+      "working_dps": 34097,
+      "work": 27783,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9435562900,
+      "steps": 27859,
+      "working_dps": 34097,
+      "work": 27859,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9461060800,
+      "steps": 27934,
+      "working_dps": 34097,
+      "work": 27934,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9486603200,
+      "steps": 28009,
+      "working_dps": 34097,
+      "work": 28009,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9512176300,
+      "steps": 28084,
+      "working_dps": 34097,
+      "work": 28084,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9537591200,
+      "steps": 28158,
+      "working_dps": 34097,
+      "work": 28158,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9563026800,
+      "steps": 28227,
+      "working_dps": 34097,
+      "work": 28227,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9588706000,
+      "steps": 28302,
+      "working_dps": 34097,
+      "work": 28302,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9614262700,
+      "steps": 28377,
+      "working_dps": 34097,
+      "work": 28377,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9640041200,
+      "steps": 28438,
+      "working_dps": 34097,
+      "work": 28438,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9665615300,
+      "steps": 28497,
+      "working_dps": 34097,
+      "work": 28497,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9691283500,
+      "steps": 28556,
+      "working_dps": 34097,
+      "work": 28556,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9716843200,
+      "steps": 28615,
+      "working_dps": 34097,
+      "work": 28615,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9742604000,
+      "steps": 28674,
+      "working_dps": 34097,
+      "work": 28674,
+      "bytes": 14171
+    },
+    {
+      "received_ns": 9768159800,
+      "steps": 28733,
+      "working_dps": 34097,
+      "work": 28733,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9793748000,
+      "steps": 28792,
+      "working_dps": 34097,
+      "work": 28792,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9819324400,
+      "steps": 28851,
+      "working_dps": 34097,
+      "work": 28851,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9844979000,
+      "steps": 28910,
+      "working_dps": 34097,
+      "work": 28910,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9870487000,
+      "steps": 28968,
+      "working_dps": 34097,
+      "work": 28968,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9896035200,
+      "steps": 29027,
+      "working_dps": 34097,
+      "work": 29027,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9921592200,
+      "steps": 29086,
+      "working_dps": 34097,
+      "work": 29086,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9947197700,
+      "steps": 29145,
+      "working_dps": 34097,
+      "work": 29145,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9972861500,
+      "steps": 29203,
+      "working_dps": 34097,
+      "work": 29203,
+      "bytes": 14172
+    },
+    {
+      "received_ns": 9998474400,
+      "steps": 29262,
+      "working_dps": 34097,
+      "work": 29262,
+      "bytes": 14172
+    }
+  ],
+  "status": "published",
+  "steps": 29262,
+  "working_dps": 34097,
+  "work": 29262,
+  "last_report_ns": 9998474400,
+  "matching_digits": 17616,
+  "verification_places": 34304,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 6,
+  "pi_mismatch_digit": 7,
+  "certificate_sha256": "d00e1bbc46f880e01d875ecf96db46ef41173aa385e7b2f4c02f031890e9caae",
+  "certificate_bytes": 14180,
+  "verification_seconds": 0.0025159999931929633,
+  "started_utc": "2026-12-05T17:51:22.147668+00:00",
+  "finished_utc": "2026-12-05T17:51:32.523938+00:00"
+}

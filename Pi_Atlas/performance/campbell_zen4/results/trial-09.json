@@ -1,0 +1,92 @@
+{
+  "id": "Campbell-13260",
+  "backend": "native",
+  "implementation": "Campbell finite sum via specialized elliptic recurrence",
+  "workers": 16,
+  "strategy": "fresh-targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 131987266480900,
+  "deadline_qpc_ns": 131997266480900,
+  "pid": 39416,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10024838600,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 58319400,
+      "steps": 750,
+      "working_dps": 115450,
+      "work": 12,
+      "bytes": 47985
+    },
+    {
+      "received_ns": 9628942100,
+      "steps": 860000,
+      "working_dps": 132331020,
+      "work": 21,
+      "bytes": 54949317,
+      "cfg_sha256": "36bba690f33cbd59ff67598c1709a5c7cf3ff897b3df1f3be5983f7915ecb06e",
+      "solver_log": "trial-09-0.txt",
+      "core_audit": {
+        "samples": 166,
+        "core_masks": [
+          "0x3",
+          "0xc",
+          "0x30",
+          "0xc0",
+          "0x300",
+          "0xc00",
+          "0x3000",
+          "0xc000",
+          "0x30000",
+          "0xc0000",
+          "0x300000",
+          "0xc00000",
+          "0x3000000",
+          "0xc000000",
+          "0x30000000",
+          "0xc0000000"
+        ],
+        "pinned_thread_cpu_seconds_per_core": [
+          0.09375,
+          0.21875,
+          0.203125,
+          0.171875,
+          0.171875,
+          0.1875,
+          0.125,
+          0.109375,
+          0.140625,
+          0.09375,
+          0.125,
+          0.109375,
+          0.109375,
+          0.125,
+          0.09375,
+          0.078125
+        ],
+        "cores_with_measured_cpu": 16,
+        "affinity_audit_completed": true
+      }
+    }
+  ],
+  "status": "published",
+  "steps": 860000,
+  "working_dps": 132331020,
+  "work": 21,
+  "last_report_ns": 9628942100,
+  "certificate_sha256": "1236039d0858e4289397aa1369374897afcafd1242a872939fbf85d784c41c29",
+  "trial": 9,
+  "started_utc": "2026-12-06T09:08:32.505749+00:00",
+  "matching_digits": 132330972,
+  "verification_places": 132382720,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 8,
+  "pi_mismatch_digit": 0,
+  "finite_sum_check": {
+    "relative_error_upper": 6.588204807697175e-105,
+    "matching_relative_decimal_digits_at_least": 32
+  }
+}

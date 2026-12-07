@@ -1,0 +1,49 @@
+{
+  "id": "PI-DIG-003",
+  "backend": "native",
+  "implementation": "Integer-polynomial binary splitting per rational component",
+  "workers": 16,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 78000617352000,
+  "deadline_qpc_ns": 78010617352000,
+  "pid": 34964,
+  "kill_requested_ns": 10000031700,
+  "joined_ns": 10007976000,
+  "observed_exit_code": -15,
+  "cpu_seconds": 27.34375,
+  "average_cpu_cores": 2.734375,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 872500,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 47
+    },
+    {
+      "received_ns": 654897300,
+      "steps": 1118757,
+      "working_dps": 673577,
+      "work": 673547,
+      "bytes": 279710
+    }
+  ],
+  "status": "published",
+  "steps": 1118757,
+  "working_dps": 673577,
+  "work": 673547,
+  "last_report_ns": 654897300,
+  "matching_digits": 673563,
+  "verification_places": 720896,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 9,
+  "pi_mismatch_digit": 8,
+  "certificate_sha256": "a1c9c6c30991bae68cf71a5f4ef0ff0db4d11d695005931f6f08032012f1b326",
+  "certificate_bytes": 279718,
+  "verification_seconds": 0.000687599997036159,
+  "started_utc": "2026-12-05T18:08:47.310232+00:00",
+  "finished_utc": "2026-12-05T18:08:57.695832+00:00"
+}

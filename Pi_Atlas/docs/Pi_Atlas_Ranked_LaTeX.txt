@@ -1,0 +1,686 @@
+1. PI-HYP-018 Chudnovsky
+\frac{1}{\pi}=12\sum_{n=0}^{\infty}\frac{(-1)^n(6n)!(13591409+545140134n)}{(3n)!(n!)^3\,640320^{3n+3/2}}
+
+2. PI-HYP-012 Ramanujan 1914 equation 39
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(1123,21460),\\z=- \frac{1}{777924},\quad K=3528.\end{gathered}
+
+3. PI-BIN-023 Sun 2020 rational-weight Chudnovsky transform
+\pi=\left[0+\left(\frac{\sqrt{10005}}{6237743310706887788886}\right)\sum_{n=0}^{\infty}\frac{\left(- \frac{1}{262537412640768000}\right)^{n} \left(637379600041024803108 n^{2} + 657229991696087780968 n + 19850391655004126179\right) \left(6 n\right)!}{\left(n + 1\right) \left(2 n - 1\right) \left(6 n - 1\right) n!^{3} \left(3 n\right)!}\right]^{-1}
+
+4. PI-HYP-011 Ramanujan 1914 equation 38
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(41,644),\\z=- \frac{1}{25920},\quad K=\frac{288 \sqrt{5}}{5}.\end{gathered}
+
+5. PI-HYP-017 Ramanujan 1914 equation 44 (1103 series)
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(1103,26390),\\z=\frac{1}{96059601},\quad K=\frac{9801 \sqrt{2}}{4}.\end{gathered}
+
+6. PI-HYP-048 Ramanujan-type level 1, nu=67, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{10177}{261702},\\z=- \frac{1}{85184000},\\K=\frac{880 \sqrt{330}}{130851}.\end{gathered}
+
+7. PI-HYP-047 Ramanujan-type level 1, nu=43, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{263}{5418},\\z=- \frac{1}{512000},\\K=\frac{320 \sqrt{15}}{8127}.\end{gathered}
+
+8. PI-HYP-015 Ramanujan 1914 equation 42
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(3,40),\\z=\frac{1}{2401},\quad K=\frac{49 \sqrt{3}}{9}.\end{gathered}
+
+9. PI-HYP-115 Ramanujan-type level 3, nu=89, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{827}{14151},\\z=- \frac{1}{250000},\\K=\frac{500 \sqrt{3}}{4717}.\end{gathered}
+
+10. PI-HYP-010 Ramanujan 1914 equation 37
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(23,260),\\z=- \frac{1}{324},\quad K=72.\end{gathered}
+
+11. PI-HYP-016 Ramanujan 1914 equation 43
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(19,280),\\z=\frac{1}{9801},\quad K=18 \sqrt{11}.\end{gathered}
+
+12. PI-HYP-046 Ramanujan-type level 1, nu=27, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{31}{506},\\z=- \frac{9}{64000},\\K=\frac{80 \sqrt{30}}{2277}.\end{gathered}
+
+13. PI-HYP-114 Ramanujan-type level 3, nu=49, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{13}{165},\\z=- \frac{1}{3024},\\K=\frac{36 \sqrt{7}}{385}.\end{gathered}
+
+14. PI-HYP-020 Guillera inverse-square series
+\frac{128}{\pi^2}=\sum_{n=0}^{\infty}\frac{(-1)^n\binom{2n}{n}^{5}(820n^2+180n+13)}{2^{20n}}
+
+15. PI-HYP-007 Ramanujan 1914 equation 34
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{6},\frac{5}{6}),\quad (A,B)=(8,133),\\z=\frac{64}{614125},\quad K=\frac{85 \sqrt{255}}{54}.\end{gathered}
+
+16. PI-BIN-021 Sun 2022 polynomial-weight inverse-pi series
+\pi=\left[0+\left(-21\right)\sum_{n=1}^{\infty}\frac{4096^{- n} \left(198 n^{5} - 425 n^{4} + 210 n^{3}\right) \left(2 n\right)!^{3}}{n!^{6}}\right]^{-1}
+
+17. PI-BIN-011 Binomial series, Bailey formula 29
+\pi=\left[- \frac{89 \sqrt{3}}{60}+\left(\frac{\sqrt{3}}{60}\right)\sum_{n=1}^{\infty}\frac{\left(- \frac{1}{3}\right)^{n} \left(4123 - 22100 n\right) \left(2 n\right)!^{2} \left(3 n\right)!}{n! \left(6 n\right)!}\right]
+
+18. PI-DIG-002 Bellard binary-digit series
+\begin{aligned}\pi=\frac{1}{64}\sum_{n=0}^{\infty}\frac{(-1)^n}{1024^n}\Bigl(&-\frac{32}{4n+1}-\frac{1}{4n+3}+\frac{256}{10n+1}\\&-\frac{64}{10n+3}-\frac{4}{10n+5}-\frac{4}{10n+7}+\frac{1}{10n+9}\Bigr).\end{aligned}
+
+19. PI-HYP-113 Ramanujan-type level 3, nu=41, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{53}{615},\\z=- \frac{1}{1024},\\K=\frac{32 \sqrt{3}}{205}.\end{gathered}
+
+20. PI-HYP-014 Ramanujan 1914 equation 41
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(1,10),\\z=\frac{1}{81},\quad K=\frac{9 \sqrt{2}}{4}.\end{gathered}
+
+21. PI-HYP-002 Ramanujan 1914 equation 29
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\quad (A,B)=(5,42),\\z=\frac{1}{64},\quad K=16.\end{gathered}
+
+22. PI-BIN-022 Sun 2022 inverse-binomial square series
+\pi=\left[816+\left(- \frac{63}{4}\right)\sum_{n=0}^{\infty}\frac{\left(198 n^{2} - 227 n + 47\right) n!^{6}}{\left(2 n\right)!^{3}}\right]^{\frac{1}{2}}
+
+23. PI-HYP-112 Ramanujan-type level 3, nu=25, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{1}{9},\\z=- \frac{1}{80},\\K=\frac{4 \sqrt{15}}{45}.\end{gathered}
+
+24. PI-HYP-045 Ramanujan-type level 1, nu=19, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{25}{342},\\z=- \frac{1}{512},\\K=\frac{16 \sqrt{6}}{171}.\end{gathered}
+
+25. PI-HYP-009 Ramanujan 1914 equation 36
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(3,28),\\z=- \frac{1}{48},\quad K=\frac{16 \sqrt{3}}{3}.\end{gathered}
+
+26. PI-ARC-012 Brink accelerated Nilakantha transform
+\pi=\sum_{n=0}^{\infty}\frac{(5n+3)n!(2n)!}{2^{n-1}(3n+2)!}
+
+27. PI-BIN-007 Binomial series, Bailey formula 25
+\pi=\left[0+\left(1\right)\sum_{n=0}^{\infty}\frac{2^{- n} \left(50 n - 6\right) n! \left(2 n\right)!}{\left(3 n\right)!}\right]
+
+28. PI-BIN-008 Binomial series, Bailey formula 26
+\pi=\left[- \frac{14}{5}+\left(\frac{1}{15}\right)\sum_{n=1}^{\infty}\frac{\left(-4\right)^{n} \left(201 - 952 n\right) \left(2 n\right)!^{2} \left(3 n\right)!}{n! \left(6 n\right)!}\right]
+
+29. PI-BIN-009 Binomial series, Bailey formula 27
+\pi=\left[- \frac{9 \sqrt{2}}{10}+\left(\frac{\sqrt{2}}{30}\right)\sum_{n=0}^{\infty}\frac{8^{n} \left(350 n - 17\right) \left(2 n\right)!^{2} \left(3 n\right)!}{n! \left(6 n\right)!}\right]
+
+30. PI-HYP-027 Ramanujan-type level 1, nu=4, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{5}{63},\\z=\frac{8}{1331},\\K=\frac{11 \sqrt{33}}{252}.\end{gathered}
+
+31. PI-BIN-004 Binomial series, Bailey formula 22
+\pi=\left[- \frac{304}{105}+\left(\frac{1}{105}\right)\sum_{n=0}^{\infty}\frac{16^{n} \left(1920 n^{3} - 928 n^{2} + 424 n - 16\right) \left(4 n\right)!^{2}}{\left(8 n\right)!}\right]
+
+32. PI-HYP-004 Ramanujan 1914 equation 31
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{3},\frac{2}{3}),\quad (A,B)=(2,15),\\z=\frac{2}{27},\quad K=\frac{27}{4}.\end{gathered}
+
+33. PI-BIN-003 Binomial series, Bailey formula 21
+\pi=\left[- \frac{52}{15}+\left(\frac{1}{15}\right)\sum_{n=0}^{\infty}\frac{8^{n} \left(126 n^{2} - 24 n + 8\right) \left(3 n\right)!^{2}}{\left(6 n\right)!}\right]
+
+34. PI-HYP-005 Ramanujan 1914 equation 32
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{3},\frac{2}{3}),\quad (A,B)=(4,33),\\z=\frac{4}{125},\quad K=\frac{15 \sqrt{3}}{2}.\end{gathered}
+
+35. PI-HYP-006 Ramanujan 1914 equation 33
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{6},\frac{5}{6}),\quad (A,B)=(1,11),\\z=\frac{4}{125},\quad K=\frac{5 \sqrt{15}}{6}.\end{gathered}
+
+36. PI-BIN-019 Guillera positive inverse-square series
+\pi=\left[0+\left(\frac{1}{32}\right)\sum_{n=0}^{\infty}\frac{65536^{- n} \left(120 n^{2} + 34 n + 3\right) \left(2 n\right)!^{2} \left(4 n\right)!}{n!^{8}}\right]^{- \frac{1}{2}}
+
+37. PI-HYP-077 Ramanujan-type level 2, nu=7, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{8}{65},\\z=- \frac{256}{3969},\\K=\frac{9 \sqrt{7}}{65}.\end{gathered}
+
+38. PI-HYP-111 Ramanujan-type level 3, nu=17, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{7}{51},\\z=- \frac{1}{16},\\K=\frac{4 \sqrt{3}}{17}.\end{gathered}
+
+39. PI-ARC-011 Arcsine at one half
+\pi=3\sum_{n=0}^{\infty}\frac{\binom{2n}{n}}{16^n(2n+1)}
+
+40. PI-HYP-044 Ramanujan-type level 1, nu=11, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{15}{154},\\z=- \frac{27}{512},\\K=\frac{16 \sqrt{2}}{77}.\end{gathered}
+
+41. PI-HYP-013 Ramanujan 1914 equation 40
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(1,8),\\z=\frac{1}{9},\quad K=2 \sqrt{3}.\end{gathered}
+
+42. PI-BIN-001 Binomial series, Bailey formula 19
+\pi=\left[- \frac{8}{3}+\left(\frac{1}{3}\right)\sum_{n=0}^{\infty}\frac{12 \cdot 4^{n} n \left(2 n\right)!^{2}}{\left(4 n\right)!}\right]
+
+43. PI-HYP-142 Ramanujan-type level 4, nu=4, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{6},\\z=- \frac{1}{8},\\K=\frac{\sqrt{2}}{3}.\end{gathered}
+
+44. PI-BIN-018 Binomial series, Bailey formula 49
+\pi=\left[-4+\left(1\right)\sum_{n=0}^{\infty}\frac{2 \cdot 2^{n} n!^{2}}{\left(2 n\right)!}\right]
+
+45. PI-HYP-008 Ramanujan 1914 equation 35
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{4},\frac{3}{4}),\quad (A,B)=(3,20),\\z=- \frac{1}{4},\quad K=8.\end{gathered}
+
+46. PI-BIN-005 Binomial series, Bailey formula 23
+\pi=\left[- \frac{27 \sqrt{3}}{16}+\left(\frac{\sqrt{3}}{48}\right)\sum_{n=0}^{\infty}\frac{\left(\frac{8}{3}\right)^{n} \left(49 n + 1\right) n! \left(2 n\right)!}{\left(3 n\right)!}\right]
+
+47. PI-DIG-004 BBP-type block series, Bailey formula 16
+\pi=\left[\frac{9}{8}\sum_{n=0}^{\infty}\left(\frac{1}{64}\right)^n\left(\frac{16}{(6n+1)^{2}}+\frac{-24}{(6n+2)^{2}}+\frac{-8}{(6n+3)^{2}}+\frac{-6}{(6n+4)^{2}}+\frac{1}{(6n+5)^{2}}\right)\right]^{\frac{1}{2}}
+
+48. PI-HYP-001 Ramanujan 1914 equation 28
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\quad (A,B)=(1,6),\\z=\frac{1}{4},\quad K=4.\end{gathered}
+
+49. PI-BIN-010 Binomial series, Bailey formula 28
+\pi=\left[- \frac{81 \sqrt{3}}{40}+\left(\frac{\sqrt{3}}{120}\right)\sum_{n=1}^{\infty}\frac{\left(-27\right)^{n} \left(81 - 1080 n\right) \left(2 n\right)!^{2} \left(3 n\right)!}{n! \left(6 n\right)!}\right]
+
+50. PI-ARC-008 Euler transformed Leibniz
+\pi=\sum_{n=0}^{\infty}\frac{2^{n+1}(n!)^2}{(2n+1)!}
+
+51. PI-BIN-015 Binomial series, Bailey formula 33
+\pi=\left[- \frac{78 \sqrt{3}}{5}+\left(\frac{\sqrt{3}}{120}\right)\sum_{n=1}^{\infty}\frac{3^{n} \left(7175 n^{2} - 15215 n + 480\right) n! \left(3 n\right)!}{\left(4 n\right)!}\right]
+
+52. PI-HYP-026 Ramanujan-type level 1, nu=2, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{3}{28},\\z=\frac{27}{125},\\K=\frac{5 \sqrt{5}}{28}.\end{gathered}
+
+53. PI-ARC-014 Newton integrated binomial series
+\pi=\left[\frac{3 \sqrt{3}}{4}+\left(-6\right)\sum_{n=0}^{\infty}\frac{16^{- n} \left(2 n\right)!}{\left(2 n - 1\right) \left(2 n + 3\right) n!^{2}}\right]
+
+54. PI-ITR-002 Gauss–Legendre / Brent–Salamin
+\begin{gathered}a_0=1,\ b_0=1/\sqrt2,\ t_0=1/4,\ p_0=1,\\a_{k+1}=(a_k+b_k)/2,\quad b_{k+1}=\sqrt{a_kb_k},\\t_{k+1}=t_k-p_k(a_k-a_{k+1})^2,\quad p_{k+1}=2p_k,\\\pi=\lim_{N\to\infty}\frac{(a_N+b_N)^2}{4t_N}.\end{gathered}
+
+55. PI-DIG-003 Alternating base-four BBP-type series
+\pi=\sum_{n=0}^{\infty}\frac{(-1)^n}{4^n}\left(\frac{2}{4n+1}+\frac{2}{4n+2}+\frac{1}{4n+3}\right)
+
+56. PI-ITR-003 Borwein cubic
+\begin{gathered}a_0=1/3,\quad s_0=(\sqrt3-1)/2,\\r_{k+1}=\frac{3}{1+2(1-s_k^3)^{1/3}},\quad s_{k+1}=(r_{k+1}-1)/2,\\a_{k+1}=r_{k+1}^2a_k-3^k(r_{k+1}^2-1),\quad\pi=\lim_{N\to\infty}a_N^{-1}.\end{gathered}
+
+57. PI-ITR-004 Borwein quartic
+\begin{gathered}a_0=6-4\sqrt2,\quad y_0=\sqrt2-1,\\y_{k+1}=\frac{1-(1-y_k^4)^{1/4}}{1+(1-y_k^4)^{1/4}},\\a_{k+1}=a_k(1+y_{k+1})^4-2^{2k+3}y_{k+1}(1+y_{k+1}+y_{k+1}^2),\\\pi=\lim_{N\to\infty}a_N^{-1}.\end{gathered}
+
+58. PI-ITR-005 Borwein nonic iteration
+\begin{gathered}a_0=1/3,\ r_0=(\sqrt3-1)/2,\ s_0=(1-r_0^3)^{1/3},\\t_k=1+2r_k,\quad u_k=(9r_k(1+r_k+r_k^2))^{1/3},\\v_k=t_k^2+t_ku_k+u_k^2,\quad w_k=27(1+s_k+s_k^2)/v_k,\\a_{k+1}=w_ka_k+3^{2k-1}(1-w_k),\\s_{k+1}=\frac{(1-r_k)^3}{(t_k+2u_k)v_k},\quad r_{k+1}=(1-s_{k+1}^3)^{1/3},\\\pi=\lim_{N\to\infty}a_N^{-1}.\end{gathered}
+
+59. PI-BIN-020 Sun 2020 inverse-central-binomial square series
+\pi=\left[8+\left(2\right)\sum_{n=1}^{\infty}\frac{16^{n} \left(3 n + 1\right) n!^{6}}{n^{3} \left(2 n + 1\right)^{2} \left(2 n\right)!^{3}}\right]^{\frac{1}{2}}
+
+60. PI-HYP-065 Ramanujan-type level 2, nu=2, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{1}{7},\\z=\frac{32}{81},\\K=\frac{9}{14}.\end{gathered}
+
+61. PI-ARC-017 Gauss four-angle
+\pi=48\arctan(1/38)+80\arctan(1/57)+28\arctan(1/239)+96\arctan(1/268)
+
+62. PI-HYP-094 Ramanujan-type level 3, nu=2, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{1}{6},\\z=\frac{1}{2},\\K=\frac{\sqrt{3}}{2}.\end{gathered}
+
+63. PI-ARC-006 Kanada four-angle B
+\pi=176\arctan\!\frac{1}{57}+28\arctan\!\frac{1}{239}-48\arctan\!\frac{1}{682}+96\arctan\!\frac{1}{12943},\qquad \arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}
+
+64. PI-ARC-005 Kanada four-angle A
+\pi=48\arctan\!\frac{1}{49}+128\arctan\!\frac{1}{57}-20\arctan\!\frac{1}{239}+48\arctan\!\frac{1}{110443},\qquad \arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}
+
+65. PI-ARC-016 Gauss three-angle
+\pi=48\arctan(1/18)+32\arctan(1/57)-20\arctan(1/239)
+
+66. PI-HYP-043 Ramanujan-type level 1, nu=7, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{8}{63},\\z=- \frac{64}{125},\\K=\frac{5 \sqrt{15}}{63}.\end{gathered}
+
+67. PI-BIN-006 Binomial series, Bailey formula 24
+\pi=\left[\frac{\sqrt{3} \left(162 - 18 \log{\left(3 \right)}\right)}{18}+\left(- \frac{\sqrt{3}}{18}\right)\sum_{n=0}^{\infty}\frac{\left(\frac{8}{3}\right)^{n} \left(338 - 245 n\right) n! \left(2 n\right)!}{\left(3 n\right)!}\right]
+
+68. PI-DIG-005 BBP-type block series, Bailey formula 17
+\pi=\left[\frac{\sqrt{3}}{27}\sum_{n=0}^{\infty}\left(\frac{1}{729}\right)^n\left(\frac{81}{(12n+1)^{1}}+\frac{-54}{(12n+2)^{1}}+\frac{-9}{(12n+4)^{1}}+\frac{-12}{(12n+6)^{1}}+\frac{-3}{(12n+7)^{1}}+\frac{-2}{(12n+8)^{1}}+\frac{-1}{(12n+10)^{1}}\right)\right]^{1}
+
+69. PI-HYP-110 Ramanujan-type level 3, nu=9, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{1}{5},\\z=- \frac{9}{16},\\K=\frac{4 \sqrt{3}}{15}.\end{gathered}
+
+70. PI-ARC-018 Størmer three-angle
+\pi=24\arctan(1/8)+8\arctan(1/57)+4\arctan(1/239)
+
+71. PI-DIG-006 BBP-type block series, Bailey formula 18
+\pi=\left[\frac{2}{27}\sum_{n=0}^{\infty}\left(\frac{1}{729}\right)^n\left(\frac{243}{(12n+1)^{2}}+\frac{-405}{(12n+2)^{2}}+\frac{-81}{(12n+4)^{2}}+\frac{-27}{(12n+5)^{2}}+\frac{-72}{(12n+6)^{2}}+\frac{-9}{(12n+7)^{2}}+\frac{-9}{(12n+8)^{2}}+\frac{-5}{(12n+10)^{2}}+\frac{1}{(12n+11)^{2}}\right)\right]^{\frac{1}{2}}
+
+72. PI-ARC-002 Machin
+\pi=16\arctan\!\frac{1}{5}-4\arctan\!\frac{1}{239},\qquad \arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}
+
+73. PI-ARC-004 Ferguson three-angle
+\pi=12\arctan\!\frac{1}{4}+4\arctan\!\frac{1}{20}+4\arctan\!\frac{1}{1985},\qquad \arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}
+
+74. PI-CLS-008 Arctangent continued fraction
+\pi=\frac{4}{1+\cfrac{1^2}{3+\cfrac{2^2}{5+\cfrac{3^2}{7+\cdots}}}}
+
+75. PI-ARC-003 Dase three-angle
+\pi=4\arctan\!\frac{1}{2}+4\arctan\!\frac{1}{5}+4\arctan\!\frac{1}{8},\qquad \arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}
+
+76. PI-ARC-001 Euler two-angle
+\pi=4\arctan\!\frac{1}{2}+4\arctan\!\frac{1}{3},\qquad \arctan x=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2n+1}
+
+77. PI-ARC-007 Madhava geometric arctangent
+\pi=\sqrt{12}\sum_{n=0}^{\infty}\frac{(-1)^n}{3^n(2n+1)}
+
+78. PI-BIN-014 Binomial series, Bailey formula 32
+\pi=\left[- \frac{388}{15}+\left(\frac{1}{45}\right)\sum_{n=1}^{\infty}\frac{8^{n} \left(430 n^{2} - 6240 n - 520\right) n! \left(3 n\right)!}{\left(4 n\right)!}\right]
+
+79. PI-DIG-001 Bailey–Borwein–Plouffe
+\pi=\sum_{n=0}^{\infty}\frac{1}{16^n}\left(\frac{4}{8n+1}-\frac{2}{8n+4}-\frac{1}{8n+5}-\frac{1}{8n+6}\right)
+
+80. PI-CLS-009 Arcsine continued fraction
+\pi=\frac{3\sqrt3/2}{1-\cfrac{1\cdot2/4}{3-\cfrac{1\cdot2/4}{5-\cfrac{3\cdot4/4}{7-\cfrac{3\cdot4/4}{9-\cdots}}}}}
+
+81. PI-BIN-013 Binomial series, Bailey formula 31
+\pi=\left[\frac{227 \sqrt{3}}{10}+\left(- \frac{\sqrt{3}}{1080}\right)\sum_{n=1}^{\infty}\frac{9^{n} \left(2743 n^{2} - 130971 n - 12724\right) n! \left(3 n\right)!}{\left(4 n\right)!}\right]
+
+82. PI-HYP-064 Ramanujan-type level 1, nu=403, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{1446799721}{16000134966} - \frac{5018744000 \sqrt{13}}{242668713651},\\z=- \frac{1}{8000 \left(2809615 + 779247 \sqrt{13}\right)^{3}},\\K=\frac{\sqrt{403}}{403 \sqrt{\frac{1}{8000 \left(2809615 + 779247 \sqrt{13}\right)^{3}} + 1}}.\end{gathered}
+
+83. PI-ARC-013 Half-angle reduced arcsine
+\begin{gathered}s_0=1/\sqrt2,\quad s_{j+1}=\frac{s_j}{\sqrt{2(1+\sqrt{1-s_j^2})}},\\\pi=2^{m+2}\sum_{n=0}^{\infty}\frac{\binom{2n}{n}s_m^{2n+1}}{4^n(2n+1)}.\end{gathered}
+
+84. PI-HYP-062 Ramanujan-type level 1, nu=235, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{1425191}{22391082} - \frac{214720 \sqrt{5}}{11195541},\\z=- \frac{1}{85184 \left(3969 \sqrt{5} + 8875\right)^{3}},\\K=\frac{\sqrt{235}}{235 \sqrt{\frac{1}{85184 \left(3969 \sqrt{5} + 8875\right)^{3}} + 1}}.\end{gathered}
+
+85. PI-HYP-076 Ramanujan-type level 2, nu=95, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{50572309}{741263320} - \frac{23655969 \sqrt{2}}{741263320},\\z=\frac{1}{29241 \left(340 \sqrt{2} + 481\right)^{4}},\\K=\frac{\sqrt{190}}{190 \sqrt{1 - \frac{1}{29241 \left(340 \sqrt{2} + 481\right)^{4}}}}.\end{gathered}
+
+86. PI-HYP-092 Ramanujan-type level 2, nu=193, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{1389217}{10776220} - \frac{7934721 \sqrt{193}}{1039905230},\\z=- \frac{256}{4502897701517113344 + 324125668956211200 \sqrt{193}},\\K=\frac{\sqrt{193}}{193 \sqrt{\frac{256}{4502897701517113344 + 324125668956211200 \sqrt{193}} + 1}}.\end{gathered}
+
+87. PI-HYP-075 Ramanujan-type level 2, nu=65, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{9887}{123830} - \frac{5184 \sqrt{65}}{804895},\\z=\frac{1}{81 \left(40 \sqrt{65} + 323\right)^{4}},\\K=\frac{\sqrt{130}}{130 \sqrt{1 - \frac{1}{81 \left(40 \sqrt{65} + 323\right)^{4}}}}.\end{gathered}
+
+88. PI-HYP-059 Ramanujan-type level 1, nu=123, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{351593}{6098358} - \frac{565280 \sqrt{41}}{125016339},\\z=- \frac{1728}{105741103104000 \sqrt{41} + 677073420288000},\\K=\frac{\sqrt{123}}{123 \sqrt{\frac{1728}{105741103104000 \sqrt{41} + 677073420288000} + 1}}.\end{gathered}
+
+89. PI-HYP-089 Ramanujan-type level 2, nu=97, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{9331}{74260} - \frac{34131 \sqrt{97}}{3601610},\\z=- \frac{256}{13693633542144 + 1390377830400 \sqrt{97}},\\K=\frac{\sqrt{97}}{97 \sqrt{\frac{256}{13693633542144 + 1390377830400 \sqrt{97}} + 1}}.\end{gathered}
+
+90. PI-HYP-088 Ramanujan-type level 2, nu=93, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{17551}{264740} - \frac{1272 \sqrt{3}}{66185},\\z=- \frac{1}{36 \left(57 \sqrt{3} + 100\right)^{4}},\\K=\frac{\sqrt{93}}{93 \sqrt{\frac{1}{36 \left(57 \sqrt{3} + 100\right)^{4}} + 1}}.\end{gathered}
+
+91. PI-HYP-086 Ramanujan-type level 2, nu=73, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{4511}{32660} - \frac{14073 \sqrt{73}}{1192090},\\z=- \frac{256}{227094534144 + 26579404800 \sqrt{73}},\\K=\frac{\sqrt{73}}{73 \sqrt{\frac{256}{227094534144 + 26579404800 \sqrt{73}} + 1}}.\end{gathered}
+
+92. PI-HYP-072 Ramanujan-type level 2, nu=39, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{5983}{83720} - \frac{2097 \sqrt{2}}{83720},\\z=\frac{1}{9 \left(52 \sqrt{2} + 75\right)^{4}},\\K=\frac{\sqrt{78}}{78 \sqrt{1 - \frac{1}{9 \left(52 \sqrt{2} + 75\right)^{4}}}}.\end{gathered}
+
+93. PI-HYP-084 Ramanujan-type level 2, nu=49, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{773}{5828} - \frac{48 \sqrt{7}}{1457},\\z=- \frac{\sqrt{7}}{9072 \left(3 \sqrt{7} + 8\right)^{3}},\\K=\frac{1}{7 \sqrt{\frac{\sqrt{7}}{9072 \left(3 \sqrt{7} + 8\right)^{3}} + 1}}.\end{gathered}
+
+94. PI-CMP-001 Nested binomial–arctangent, fixed depth
+\begin{gathered}a_0=1,\ a_{j+1}=\frac{a_j}{1+\sqrt{1+a_j^2}},\quad b=a_{m-1},\\h_N(b)=\sum_{k=1}^N\frac{(-1)^{k-1}(2k)!b^{2k-1}}{4^k(k!)^2(2k-1)},\\\pi=\lim_{N\to\infty}2^{m+2}\sum_{n=0}^{N-1}\frac{(-1)^n h_N(b)^{2n+1}}{2n+1}.\end{gathered}
+
+95. PI-HYP-071 Ramanujan-type level 2, nu=21, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{13}{140} - \frac{\sqrt{6}}{56},\\z=\frac{1}{\left(8 \sqrt{6} + 21\right)^{4}},\\K=\frac{\sqrt{42}}{42 \sqrt{1 - \frac{1}{\left(8 \sqrt{6} + 21\right)^{4}}}}.\end{gathered}
+
+96. PI-ARC-010 Half-angle reduced arctangent
+\pi=2^{m+2}\sum_{n=0}^{\infty}\frac{(-1)^na_m^{2n+1}}{2n+1},\qquad a_0=1,\quad a_{j+1}=\frac{a_j}{1+\sqrt{1+a_j^2}}
+
+97. PI-HYP-083 Ramanujan-type level 2, nu=45, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{1371}{9620} - \frac{132 \sqrt{3}}{2405},\\z=- \frac{1}{4 \left(17 + 10 \sqrt{3}\right)^{4}},\\K=\frac{\sqrt{5}}{15 \sqrt{\frac{1}{4 \left(17 + 10 \sqrt{3}\right)^{4}} + 1}}.\end{gathered}
+
+98. PI-HYP-019 Borwein class-number-two (sqrt 61)
+\begin{gathered}\frac{1}{\pi}=12\sum_{n=0}^{\infty}\frac{(-1)^n(6n)!(A+Bn)}{(3n)!(n!)^3C^{n+1/2}},\\A=1657145277365+212175710912\sqrt{61},\\B=107578229802750+13773980892672\sqrt{61},\\C=\bigl(5280(236674+30303\sqrt{61})\bigr)^3.\end{gathered}
+
+99. PI-HYP-070 Ramanujan-type level 2, nu=17, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{31}{208} - \frac{81 \sqrt{17}}{3536},\\z=\frac{1}{81 \left(4 + \sqrt{17}\right)^{4}},\\K=\frac{\sqrt{34}}{34 \sqrt{1 - \frac{1}{81 \left(4 + \sqrt{17}\right)^{4}}}}.\end{gathered}
+
+100. PI-HYP-082 Ramanujan-type level 2, nu=33, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{73}{620} - \frac{37 \sqrt{33}}{3410},\\z=- \frac{1}{36 \left(13 \sqrt{11} + 25 \sqrt{3}\right)^{2}},\\K=\frac{\sqrt{33}}{33 \sqrt{\frac{1}{36 \left(13 \sqrt{11} + 25 \sqrt{3}\right)^{2}} + 1}}.\end{gathered}
+
+101. PI-HYP-069 Ramanujan-type level 2, nu=14, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{4528}{50995} - \frac{552 \sqrt{7}}{50995},\\z=\frac{512}{81 \left(119 \sqrt{7} + 325\right)^{2}},\\K=\frac{\sqrt{7}}{14 \sqrt{1 - \frac{512}{81 \left(119 \sqrt{7} + 325\right)^{2}}}}.\end{gathered}
+
+102. PI-HYP-063 Ramanujan-type level 1, nu=267, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{2012743871}{51659265306} - \frac{33230537000 \sqrt{89}}{16091861142819},\\z=- \frac{1728}{1043201781864732672000 \sqrt{89} + 9841545927039744000000},\\K=\frac{\sqrt{267}}{267 \sqrt{\frac{1728}{1043201781864732672000 \sqrt{89} + 9841545927039744000000} + 1}}.\end{gathered}
+
+103. PI-HYP-093 Ramanujan-type level 2, nu=253, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{7152017}{57366140} - \frac{995652 \sqrt{11}}{31551377},\\z=- \frac{1}{777924 \left(1121 + 338 \sqrt{11}\right)^{4}},\\K=\frac{\sqrt{253}}{253 \sqrt{\frac{1}{777924 \left(1121 + 338 \sqrt{11}\right)^{4}} + 1}}.\end{gathered}
+
+104. PI-HYP-052 Ramanujan-type level 1, nu=35, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{873}{8246} - \frac{96 \sqrt{5}}{4123},\\z=- \frac{27}{64 \left(15 + 7 \sqrt{5}\right)^{3}},\\K=\frac{\sqrt{35}}{35 \sqrt{\frac{27}{64 \left(15 + 7 \sqrt{5}\right)^{3}} + 1}}.\end{gathered}
+
+105. PI-HYP-133 Ramanujan-type level 3, nu=409, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{1094279}{7115265} - \frac{18207572 \sqrt{409}}{2910143385},\\z=- \frac{108}{4262681593092096 + 210776039405568 \sqrt{409}},\\K=\frac{\sqrt{1227}}{409 \sqrt{\frac{108}{4262681593092096 + 210776039405568 \sqrt{409}} + 1}}.\end{gathered}
+
+106. PI-HYP-042 Ramanujan-type level 1, nu=58, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{6117973}{195168708} - \frac{4314395 \sqrt{29}}{2223529209},\\z=\frac{8}{125 \left(26163 \sqrt{29} + 140989\right)^{3}},\\K=\frac{\sqrt{58}}{116 \sqrt{1 - \frac{8}{125 \left(26163 \sqrt{29} + 140989\right)^{3}}}}.\end{gathered}
+
+107. PI-ARC-009 Euler–Machin combination
+\pi=\sum_{n=0}^{\infty}\frac{2^{n+1}(n!)^2}{(2n+1)!}\left(\frac{20}{13^{n+1}}-\frac{239}{28561^{n+1}}\right)
+
+108. PI-HYP-081 Ramanujan-type level 2, nu=21, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{53}{364} - \frac{4 \sqrt{3}}{91},\\z=- \frac{4}{9 \left(1 + \sqrt{3}\right)^{8}},\\K=\frac{\sqrt{21}}{21 \sqrt{\frac{4}{9 \left(1 + \sqrt{3}\right)^{8}} + 1}}.\end{gathered}
+
+109. PI-HYP-131 Ramanujan-type level 3, nu=241, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{22051}{124785} - \frac{273526 \sqrt{241}}{30073185},\\z=- \frac{108}{846681996096 + 54539581824 \sqrt{241}},\\K=\frac{\sqrt{723}}{241 \sqrt{\frac{108}{846681996096 + 54539581824 \sqrt{241}} + 1}}.\end{gathered}
+
+110. PI-HYP-132 Ramanujan-type level 3, nu=265, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{53662}{498249} - \frac{119771 \sqrt{265}}{26407197},\\z=- \frac{1}{500 \left(5551 + 341 \sqrt{265}\right)^{2}},\\K=\frac{\sqrt{795}}{265 \sqrt{\frac{1}{500 \left(5551 + 341 \sqrt{265}\right)^{2}} + 1}}.\end{gathered}
+
+111. PI-HYP-091 Ramanujan-type level 2, nu=177, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{3562829}{74444860} - \frac{3950637 \sqrt{177}}{2196123370},\\z=- \frac{1}{36 \left(807599 \sqrt{59} + 3581475 \sqrt{3}\right)^{2}},\\K=\frac{\sqrt{177}}{177 \sqrt{\frac{1}{36 \left(807599 \sqrt{59} + 3581475 \sqrt{3}\right)^{2}} + 1}}.\end{gathered}
+
+112. PI-HYP-109 Ramanujan-type level 3, nu=59, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{5472653}{101652870} - \frac{351123 \sqrt{3}}{33884290},\\z=\frac{1}{2 \left(892 + 525 \sqrt{3}\right)^{3}},\\K=\frac{\sqrt{177}}{118 \sqrt{1 - \frac{1}{2 \left(892 + 525 \sqrt{3}\right)^{3}}}}.\end{gathered}
+
+113. PI-HYP-061 Ramanujan-type level 1, nu=187, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{2226071}{24426666} - \frac{67000 \sqrt{17}}{4071111},\\z=- \frac{1}{8000 \left(3451 + 837 \sqrt{17}\right)^{3}},\\K=\frac{\sqrt{187}}{187 \sqrt{\frac{1}{8000 \left(3451 + 837 \sqrt{17}\right)^{3}} + 1}}.\end{gathered}
+
+114. PI-BIN-012 Binomial series, Bailey formula 30
+\pi=\left[\frac{176}{5} - 16 \log{\left(2 \right)}+\left(\frac{1}{15}\right)\sum_{n=1}^{\infty}\frac{\left(- \frac{1}{2}\right)^{n} \left(89012 n^{3} - 77362 n^{2} + 482 n + 3028\right) \left(2 n\right)! \left(3 n\right)!}{\left(5 n\right)!}\right]
+
+115. PI-HYP-130 Ramanujan-type level 3, nu=209, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{5212}{28545} - \frac{3459 \sqrt{57}}{180785},\\z=- \frac{1}{\left(25 \sqrt{19} + 63 \sqrt{3}\right)^{4}},\\K=\frac{\sqrt{627}}{209 \sqrt{\frac{1}{\left(25 \sqrt{19} + 63 \sqrt{3}\right)^{4}} + 1}}.\end{gathered}
+
+116. PI-HYP-041 Ramanujan-type level 1, nu=37, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{144743}{3687948} - \frac{2054375 \sqrt{37}}{955178532},\\z=\frac{1}{125 \left(2837 + 468 \sqrt{37}\right)^{3}},\\K=\frac{\sqrt{37}}{74 \sqrt{1 - \frac{1}{125 \left(2837 + 468 \sqrt{37}\right)^{3}}}}.\end{gathered}
+
+117. PI-HYP-153 Ramanujan-type level 4, nu=58, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{37 \sqrt{29}}{957},\\z=- \frac{4096}{\left(5 + \sqrt{29}\right)^{12}},\\K=\frac{\sqrt{58}}{58 \sqrt{\frac{4096}{\left(5 + \sqrt{29}\right)^{12}} + 1}}.\end{gathered}
+
+118. PI-HYP-129 Ramanujan-type level 3, nu=185, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{12079}{91635} - \frac{3392 \sqrt{37}}{226033},\\z=- \frac{1}{16 \left(2737 + 450 \sqrt{37}\right)^{2}},\\K=\frac{\sqrt{555}}{185 \sqrt{\frac{1}{16 \left(2737 + 450 \sqrt{37}\right)^{2}} + 1}}.\end{gathered}
+
+119. PI-HYP-080 Ramanujan-type level 2, nu=17, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{3}{20} - \frac{3 \sqrt{17}}{170},\\z=- \frac{256}{210944 + 51200 \sqrt{17}},\\K=\frac{\sqrt{17}}{17 \sqrt{\frac{256}{210944 + 51200 \sqrt{17}} + 1}}.\end{gathered}
+
+120. PI-HYP-090 Ramanujan-type level 2, nu=133, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{102157}{862540} - \frac{17076 \sqrt{19}}{819413},\\z=- \frac{1}{324 \left(58 \sqrt{19} + 253\right)^{4}},\\K=\frac{\sqrt{133}}{133 \sqrt{\frac{1}{324 \left(58 \sqrt{19} + 253\right)^{4}} + 1}}.\end{gathered}
+
+121. PI-HYP-060 Ramanujan-type level 1, nu=147, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{1774141}{33728046} - \frac{32320 \sqrt{21}}{5621341},\\z=- \frac{7}{64000 \left(142 \sqrt{21} + 651\right)^{3}},\\K=\frac{\sqrt{3}}{21 \sqrt{\frac{7}{64000 \left(142 \sqrt{21} + 651\right)^{3}} + 1}}.\end{gathered}
+
+122. PI-HYP-127 Ramanujan-type level 3, nu=161, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{1009}{5865} - \frac{384 \sqrt{21}}{13685},\\z=- \frac{1}{16 \left(1196 + 261 \sqrt{21}\right)^{2}},\\K=\frac{\sqrt{483}}{161 \sqrt{\frac{1}{16 \left(1196 + 261 \sqrt{21}\right)^{2}} + 1}}.\end{gathered}
+
+123. PI-HYP-025 Ramanujan-type level 2, nu=71
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=882 \sqrt{1 + 6 \sqrt{2}},\quad A=106983 - 75037 \sqrt{2},\\B=445320 - 292000 \sqrt{2},\\D=20736 \left(1 + \sqrt{2}\right)^{20} \left(1 + 2 \sqrt{2}\right)^{4} \left(1 + 6 \sqrt{2}\right)^{2}.\end{gathered}
+
+124. PI-HYP-074 Ramanujan-type level 2, nu=51, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{10753}{171080} - \frac{2763 \sqrt{17}}{363545},\\z=\frac{1}{9 \left(200 + 49 \sqrt{17}\right)^{4}},\\K=\frac{\sqrt{102}}{102 \sqrt{1 - \frac{1}{9 \left(200 + 49 \sqrt{17}\right)^{4}}}}.\end{gathered}
+
+125. PI-HYP-079 Ramanujan-type level 2, nu=15, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{164}{1015} - \frac{36 \sqrt{5}}{1015},\\z=- \frac{4096}{9 \left(5 \sqrt{5} + 13\right)^{4}},\\K=\frac{\sqrt{15}}{15 \sqrt{\frac{4096}{9 \left(5 \sqrt{5} + 13\right)^{4}} + 1}}.\end{gathered}
+
+126. PI-HYP-068 Ramanujan-type level 2, nu=8, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{626}{4991} - \frac{162 \sqrt{2}}{4991},\\z=\frac{256}{143208 + 101574 \sqrt{2}},\\K=\frac{1}{4 \sqrt{1 - \frac{256}{143208 + 101574 \sqrt{2}}}}.\end{gathered}
+
+127. PI-HYP-128 Ramanujan-type level 3, nu=169, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{941}{5865} - \frac{64 \sqrt{13}}{1955},\\z=- \frac{108}{8697004992 + 2412115200 \sqrt{13}},\\K=\frac{\sqrt{3}}{13 \sqrt{\frac{108}{8697004992 + 2412115200 \sqrt{13}} + 1}}.\end{gathered}
+
+128. PI-HYP-040 Ramanujan-type level 1, nu=28, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{90352}{1274007} - \frac{59000 \sqrt{7}}{3822021},\\z=\frac{64}{125 \left(819 \sqrt{7} + 2168\right)^{3}},\\K=\frac{\sqrt{7}}{28 \sqrt{1 - \frac{64}{125 \left(819 \sqrt{7} + 2168\right)^{3}}}}.\end{gathered}
+
+129. PI-HYP-021 Ramanujan-type level 2, nu=7
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=2 \sqrt{1 + 2 \sqrt{2}},\quad A=-3 + 3 \sqrt{2},\\B=-8 + 16 \sqrt{2},\\D=256 \left(1 + \sqrt{2}\right)^{4} \left(1 + 2 \sqrt{2}\right)^{2}.\end{gathered}
+
+130. PI-HYP-058 Ramanujan-type level 1, nu=115, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{33433}{359766} - \frac{1696 \sqrt{5}}{59961},\\z=- \frac{1}{64 \left(351 \sqrt{5} + 785\right)^{3}},\\K=\frac{\sqrt{115}}{115 \sqrt{\frac{1}{64 \left(351 \sqrt{5} + 785\right)^{3}} + 1}}.\end{gathered}
+
+131. PI-HYP-108 Ramanujan-type level 3, nu=34, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{2033}{28710} - \frac{197 \sqrt{34}}{48807},\\z=\frac{1}{2 \left(938 \sqrt{2} + 325 \sqrt{17}\right)^{2}},\\K=\frac{\sqrt{102}}{68 \sqrt{1 - \frac{1}{2 \left(938 \sqrt{2} + 325 \sqrt{17}\right)^{2}}}}.\end{gathered}
+
+132. PI-HYP-126 Ramanujan-type level 3, nu=145, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{314}{2115} - \frac{523 \sqrt{145}}{61335},\\z=- \frac{1}{4 \left(247 \sqrt{29} + 595 \sqrt{5}\right)^{2}},\\K=\frac{\sqrt{435}}{145 \sqrt{\frac{1}{4 \left(247 \sqrt{29} + 595 \sqrt{5}\right)^{2}} + 1}}.\end{gathered}
+
+133. PI-HYP-140 Ramanujan-type level 4, nu=37, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{101 \sqrt{37}}{3108},\\z=\frac{1}{\left(6 + \sqrt{37}\right)^{6}},\\K=\frac{\sqrt{37}}{37 \sqrt{1 - \frac{1}{\left(6 + \sqrt{37}\right)^{6}}}}.\end{gathered}
+
+134. PI-HYP-087 Ramanujan-type level 2, nu=85, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{1531}{13780} - \frac{7614 \sqrt{17}}{409955},\\z=- \frac{1}{324 \left(41 + 10 \sqrt{17}\right)^{4}},\\K=\frac{\sqrt{85}}{85 \sqrt{\frac{1}{324 \left(41 + 10 \sqrt{17}\right)^{4}} + 1}}.\end{gathered}
+
+135. PI-HYP-124 Ramanujan-type level 3, nu=97, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{16}{99} - \frac{103 \sqrt{97}}{9603},\\z=- \frac{108}{28651104 + 2909088 \sqrt{97}},\\K=\frac{\sqrt{291}}{97 \sqrt{\frac{108}{28651104 + 2909088 \sqrt{97}} + 1}}.\end{gathered}
+
+136. PI-HYP-057 Ramanujan-type level 1, nu=99, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{2085}{22078} - \frac{120 \sqrt{33}}{11039},\\z=- \frac{1728}{18808030478336 + 3274057859072 \sqrt{33}},\\K=\frac{\sqrt{11}}{33 \sqrt{\frac{1728}{18808030478336 + 3274057859072 \sqrt{33}} + 1}}.\end{gathered}
+
+137. PI-HYP-073 Ramanujan-type level 2, nu=41, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{79}{592} - \frac{1863 \sqrt{41}}{121360},\\z=\frac{1}{81 \left(51 + 8 \sqrt{41}\right)^{4}},\\K=\frac{\sqrt{82}}{82 \sqrt{1 - \frac{1}{81 \left(51 + 8 \sqrt{41}\right)^{4}}}}.\end{gathered}
+
+138. PI-HYP-056 Ramanujan-type level 1, nu=91, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{15}{154} - \frac{160 \sqrt{13}}{9009},\\z=- \frac{1}{64 \left(227 + 63 \sqrt{13}\right)^{3}},\\K=\frac{\sqrt{91}}{91 \sqrt{\frac{1}{64 \left(227 + 63 \sqrt{13}\right)^{3}} + 1}}.\end{gathered}
+
+139. PI-HYP-067 Ramanujan-type level 2, nu=6, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{14}{115} - \frac{2 \sqrt{3}}{115},\\z=\frac{128}{9 \left(25 + 17 \sqrt{3}\right)^{2}},\\K=\frac{\sqrt{3}}{6 \sqrt{1 - \frac{128}{9 \left(25 + 17 \sqrt{3}\right)^{2}}}}.\end{gathered}
+
+140. PI-HYP-107 Ramanujan-type level 3, nu=31, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{1007}{13530} - \frac{1877 \sqrt{31}}{419430},\\z=\frac{108}{295573104 + 53090856 \sqrt{31}},\\K=\frac{\sqrt{93}}{62 \sqrt{1 - \frac{108}{295573104 + 53090856 \sqrt{31}}}}.\end{gathered}
+
+141. PI-HYP-125 Ramanujan-type level 3, nu=121, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{8}{45} - \frac{\sqrt{33}}{45},\\z=- \frac{108}{231165792 + 40240800 \sqrt{33}},\\K=\frac{\sqrt{3}}{11 \sqrt{\frac{108}{231165792 + 40240800 \sqrt{33}} + 1}}.\end{gathered}
+
+142. PI-HYP-039 Ramanujan-type level 1, nu=25, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{2515}{52668} - \frac{125 \sqrt{5}}{17556},\\z=\frac{8}{\left(2927 + 1323 \sqrt{5}\right)^{3}},\\K=\frac{1}{10 \sqrt{1 - \frac{8}{\left(2927 + 1323 \sqrt{5}\right)^{3}}}}.\end{gathered}
+
+143. PI-HYP-038 Ramanujan-type level 1, nu=22, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{1013}{19908} - \frac{125 \sqrt{2}}{10428},\\z=\frac{1}{125 \left(108 \sqrt{2} + 155\right)^{3}},\\K=\frac{\sqrt{22}}{44 \sqrt{1 - \frac{1}{125 \left(108 \sqrt{2} + 155\right)^{3}}}}.\end{gathered}
+
+144. PI-CMP-002 Nested binomial–arctangent, growing depth
+\begin{gathered}f(x)=\frac{x}{1+\sqrt{1+x^2}},\quad L_N=N+c,\quad c=1658\ \text{by default},\\\pi=\lim_{N\to\infty}2^{N+c+3}\sum_{n=0}^{N-1}\frac{(-1)^n}{2n+1}\left[\sum_{k=1}^{N}\frac{(-1)^{k-1}(2k)!\bigl(f^{\circ L_N}(1)\bigr)^{2k-1}}{4^k(k!)^2(2k-1)}\right]^{2n+1}.\end{gathered}
+
+145. PI-HYP-106 Ramanujan-type level 3, nu=26, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{947}{11730} - \frac{188 \sqrt{13}}{25415},\\z=\frac{1}{2 \left(350 + 99 \sqrt{13}\right)^{2}},\\K=\frac{\sqrt{78}}{52 \sqrt{1 - \frac{1}{2 \left(350 + 99 \sqrt{13}\right)^{2}}}}.\end{gathered}
+
+146. PI-HYP-037 Ramanujan-type level 1, nu=18, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{17259}{307004} - \frac{8205 \sqrt{6}}{1074514},\\z=\frac{1728}{77092288000 \sqrt{6} + 188837384000},\\K=\frac{\sqrt{2}}{12 \sqrt{1 - \frac{1728}{77092288000 \sqrt{6} + 188837384000}}}.\end{gathered}
+
+147. PI-HYP-024 Ramanujan-type level 2, nu=35
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=162 \sqrt{7},\quad A=- 25 \sqrt{5} + 136 \sqrt{2},\\B=440 \sqrt{5} + 1840 \sqrt{2},\\D=1016064 \left(5 \sqrt{5} + 8 \sqrt{2}\right)^{4}.\end{gathered}
+
+148. PI-HYP-085 Ramanujan-type level 2, nu=57, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{157}{1820} - \frac{101 \sqrt{57}}{17290},\\z=- \frac{1}{36 \left(425 \sqrt{3} + 169 \sqrt{19}\right)^{2}},\\K=\frac{\sqrt{57}}{57 \sqrt{\frac{1}{36 \left(425 \sqrt{3} + 169 \sqrt{19}\right)^{2}} + 1}}.\end{gathered}
+
+149. PI-HYP-105 Ramanujan-type level 3, nu=20, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{128}{1065} - \frac{12 \sqrt{3}}{355},\\z=\frac{8}{\left(261 \sqrt{3} + 455\right)^{2}},\\K=\frac{\sqrt{15}}{20 \sqrt{1 - \frac{8}{\left(261 \sqrt{3} + 455\right)^{2}}}}.\end{gathered}
+
+150. PI-HYP-152 Ramanujan-type level 4, nu=28, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{25}{114} - \frac{8 \sqrt{7}}{133},\\z=- \frac{1}{8 \left(\sqrt{7} + 3\right)^{6}},\\K=\frac{\sqrt{7}}{14 \sqrt{\frac{1}{8 \left(\sqrt{7} + 3\right)^{6}} + 1}}.\end{gathered}
+
+151. PI-HYP-139 Ramanujan-type level 4, nu=25, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{\sqrt{5}}{12},\\z=\frac{1}{\left(2 + \sqrt{5}\right)^{8}},\\K=\frac{1}{5 \sqrt{1 - \frac{1}{\left(2 + \sqrt{5}\right)^{8}}}}.\end{gathered}
+
+152. PI-HYP-104 Ramanujan-type level 3, nu=19, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{49}{510} - \frac{73 \sqrt{19}}{9690},\\z=\frac{108}{3681504 + 845208 \sqrt{19}},\\K=\frac{\sqrt{57}}{38 \sqrt{1 - \frac{108}{3681504 + 845208 \sqrt{19}}}}.\end{gathered}
+
+153. PI-HYP-055 Ramanujan-type level 1, nu=75, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{6965}{92158} - \frac{800 \sqrt{5}}{46079},\\z=- \frac{5}{64 \left(69 \sqrt{5} + 155\right)^{3}},\\K=\frac{\sqrt{3}}{15 \sqrt{\frac{5}{64 \left(69 \sqrt{5} + 155\right)^{3}} + 1}}.\end{gathered}
+
+154. PI-HYP-036 Ramanujan-type level 1, nu=16, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{10}{99} - \frac{10 \sqrt{2}}{231},\\z=\frac{64}{\left(724 + 513 \sqrt{2}\right)^{3}},\\K=\frac{1}{8 \sqrt{1 - \frac{64}{\left(724 + 513 \sqrt{2}\right)^{3}}}}.\end{gathered}
+
+155. PI-HYP-151 Ramanujan-type level 4, nu=22, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{17 \sqrt{2}}{132},\\z=- \frac{1}{\left(1 + \sqrt{2}\right)^{12}},\\K=\frac{\sqrt{22}}{22 \sqrt{\frac{1}{\left(1 + \sqrt{2}\right)^{12}} + 1}}.\end{gathered}
+
+156. PI-HYP-122 Ramanujan-type level 3, nu=65, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{83}{435} - \frac{64 \sqrt{13}}{1885},\\z=- \frac{1}{16 \left(18 + 5 \sqrt{13}\right)^{2}},\\K=\frac{\sqrt{195}}{65 \sqrt{\frac{1}{16 \left(18 + 5 \sqrt{13}\right)^{2}} + 1}}.\end{gathered}
+
+157. PI-HYP-103 Ramanujan-type level 3, nu=16, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{8}{45} - \frac{2 \sqrt{6}}{45},\\z=\frac{108}{1001754 + 408969 \sqrt{6}},\\K=\frac{\sqrt{3}}{8 \sqrt{1 - \frac{108}{1001754 + 408969 \sqrt{6}}}}.\end{gathered}
+
+158. PI-HYP-035 Ramanujan-type level 1, nu=15, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{1052}{13629} - \frac{20 \sqrt{5}}{1239},\\z=\frac{3456}{16554983445 \sqrt{5} + 37018076625},\\K=\frac{\sqrt{15}}{30 \sqrt{1 - \frac{3456}{16554983445 \sqrt{5} + 37018076625}}}.\end{gathered}
+
+159. PI-HYP-154 Ramanujan-type level 1, nu=13, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{125 \sqrt{13}}{20124} + \frac{103}{1548},\\z=- \frac{8}{125 \left(-31 + 9 \sqrt{13}\right)^{3}},\\K=\frac{\sqrt{13}}{13 \sqrt{\frac{8}{125 \left(-31 + 9 \sqrt{13}\right)^{3}} + 1}}.\end{gathered}
+
+160. PI-HYP-054 Ramanujan-type level 1, nu=51, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{185}{1974} - \frac{200 \sqrt{17}}{16779},\\z=- \frac{1728}{671956992 \sqrt{17} + 2770550784},\\K=\frac{\sqrt{51}}{51 \sqrt{\frac{1728}{671956992 \sqrt{17} + 2770550784} + 1}}.\end{gathered}
+
+161. PI-HYP-150 Ramanujan-type level 4, nu=18, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{\sqrt{6}}{14},\\z=- \frac{1}{\left(\sqrt{2} + \sqrt{3}\right)^{8}},\\K=\frac{\sqrt{2}}{6 \sqrt{\frac{1}{\left(\sqrt{2} + \sqrt{3}\right)^{8}} + 1}}.\end{gathered}
+
+162. PI-HYP-123 Ramanujan-type level 3, nu=73, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{37}{207} - \frac{202 \sqrt{73}}{15111},\\z=- \frac{108}{2687040 + 314496 \sqrt{73}},\\K=\frac{\sqrt{219}}{73 \sqrt{\frac{108}{2687040 + 314496 \sqrt{73}} + 1}}.\end{gathered}
+
+163. PI-HYP-023 Ramanujan-type level 2, nu=23
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=18 \sqrt{3 + 4 \sqrt{2}},\quad A=31 - 10 \sqrt{2},\\B=56 \sqrt{2} + 280,\\D=20736 \left(1 + \sqrt{2}\right)^{8} \left(3 + 4 \sqrt{2}\right)^{2}.\end{gathered}
+
+164. PI-HYP-121 Ramanujan-type level 3, nu=59, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{351123 \sqrt{3}}{33884290} + \frac{5472653}{101652870},\\z=- \frac{1}{2 \left(-892 + 525 \sqrt{3}\right)^{3}},\\K=\frac{\sqrt{177}}{59 \sqrt{\frac{1}{2 \left(-892 + 525 \sqrt{3}\right)^{3}} + 1}}.\end{gathered}
+
+165. PI-HYP-066 Ramanujan-type level 2, nu=4, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{6}{35} - \frac{3 \sqrt{2}}{70},\\z=\frac{256}{3656 + 2600 \sqrt{2}},\\K=\frac{\sqrt{2}}{4 \sqrt{1 - \frac{256}{3656 + 2600 \sqrt{2}}}}.\end{gathered}
+
+166. PI-HYP-034 Ramanujan-type level 1, nu=13, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{103}{1548} - \frac{125 \sqrt{13}}{20124},\\z=\frac{8}{125 \left(31 + 9 \sqrt{13}\right)^{3}},\\K=\frac{\sqrt{13}}{26 \sqrt{1 - \frac{8}{125 \left(31 + 9 \sqrt{13}\right)^{3}}}}.\end{gathered}
+
+167. PI-HYP-033 Ramanujan-type level 1, nu=12, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{2938}{35673} - \frac{250 \sqrt{3}}{11891},\\z=\frac{1728}{818626500 \sqrt{3} + 1417905000},\\K=\frac{\sqrt{3}}{12 \sqrt{1 - \frac{1728}{818626500 \sqrt{3} + 1417905000}}}.\end{gathered}
+
+168. PI-HYP-102 Ramanujan-type level 3, nu=14, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{151}{1410} - \frac{12 \sqrt{21}}{1645},\\z=\frac{1}{2 \left(11 \sqrt{7} + 18 \sqrt{3}\right)^{2}},\\K=\frac{\sqrt{42}}{28 \sqrt{1 - \frac{1}{2 \left(11 \sqrt{7} + 18 \sqrt{3}\right)^{2}}}}.\end{gathered}
+
+169. PI-HYP-003 Ramanujan 1914 equation 30
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+Bn)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\quad (A,B)=(-1 + 5 \sqrt{5},30 + 42 \sqrt{5}),\\z=\frac{\left(- \frac{1}{2} + \frac{\sqrt{5}}{2}\right)^{8}}{64},\quad K=32.\end{gathered}
+
+170. PI-HYP-101 Ramanujan-type level 3, nu=13, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{10}{51} - \frac{22 \sqrt{13}}{663},\\z=\frac{16}{\left(133 + 37 \sqrt{13}\right)^{2}},\\K=\frac{\sqrt{39}}{26 \sqrt{1 - \frac{16}{\left(133 + 37 \sqrt{13}\right)^{2}}}}.\end{gathered}
+
+171. PI-HYP-149 Ramanujan-type level 4, nu=16, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{3}{14} - \frac{2 \sqrt{2}}{21},\\z=- \frac{\sqrt{2}}{32 \left(1 + \sqrt{2}\right)^{6}},\\K=\frac{1}{4 \sqrt{\frac{\sqrt{2}}{32 \left(1 + \sqrt{2}\right)^{6}} + 1}}.\end{gathered}
+
+172. PI-HYP-022 Ramanujan-type level 2, nu=15
+\begin{gathered}\frac{1}{\pi}=\frac{1}{K}\sum_{n=0}^{\infty}\frac{(4n)!}{(n!)^4}\frac{A+Bn}{D^n},\\K=98 \sqrt{3},\quad A=71 - 12 \sqrt{2},\\B=120 \sqrt{2} + 760,\\D=2304 \left(5 + 4 \sqrt{2}\right)^{4}.\end{gathered}
+
+173. PI-HYP-032 Ramanujan-type level 1, nu=10, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{83}{1116} - \frac{\sqrt{5}}{93},\\z=\frac{8}{\left(27 \sqrt{5} + 65\right)^{3}},\\K=\frac{\sqrt{10}}{20 \sqrt{1 - \frac{8}{\left(27 \sqrt{5} + 65\right)^{3}}}}.\end{gathered}
+
+174. PI-HYP-031 Ramanujan-type level 1, nu=9, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{25}{308} - \frac{5 \sqrt{3}}{308},\\z=\frac{1728}{76771008 + 44330496 \sqrt{3}},\\K=\frac{1}{6 \sqrt{1 - \frac{1728}{76771008 + 44330496 \sqrt{3}}}}.\end{gathered}
+
+175. PI-HYP-053 Ramanujan-type level 1, nu=37, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{2054375 \sqrt{37}}{955178532} + \frac{144743}{3687948},\\z=- \frac{1}{125 \left(-2837 + 468 \sqrt{37}\right)^{3}},\\K=\frac{\sqrt{37}}{37 \sqrt{\frac{1}{125 \left(-2837 + 468 \sqrt{37}\right)^{3}} + 1}}.\end{gathered}
+
+176. PI-HYP-030 Ramanujan-type level 1, nu=8, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{78}{713} - \frac{375 \sqrt{2}}{9982},\\z=\frac{216}{125 \left(13 \sqrt{2} + 19\right)^{3}},\\K=\frac{\sqrt{2}}{8 \sqrt{1 - \frac{216}{125 \left(13 \sqrt{2} + 19\right)^{3}}}}.\end{gathered}
+
+177. PI-HYP-100 Ramanujan-type level 3, nu=11, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{43}{330} - \frac{3 \sqrt{3}}{110},\\z=\frac{1}{2 \left(4 + 3 \sqrt{3}\right)^{3}},\\K=\frac{\sqrt{33}}{22 \sqrt{1 - \frac{1}{2 \left(4 + 3 \sqrt{3}\right)^{3}}}}.\end{gathered}
+
+178. PI-HYP-148 Ramanujan-type level 4, nu=12, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{13}{66} - \frac{2 \sqrt{3}}{33},\\z=- \frac{1}{2 \left(1 + \sqrt{3}\right)^{6}},\\K=\frac{\sqrt{3}}{6 \sqrt{\frac{1}{2 \left(1 + \sqrt{3}\right)^{6}} + 1}}.\end{gathered}
+
+179. PI-HYP-138 Ramanujan-type level 4, nu=13, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{7 \sqrt{13}}{156},\\z=\frac{64}{\left(3 + \sqrt{13}\right)^{6}},\\K=\frac{\sqrt{13}}{13 \sqrt{1 - \frac{64}{\left(3 + \sqrt{13}\right)^{6}}}}.\end{gathered}
+
+180. PI-HYP-147 Ramanujan-type level 4, nu=10, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{\sqrt{5}}{15},\\z=- \frac{1}{\left(2 + \sqrt{5}\right)^{4}},\\K=\frac{\sqrt{10}}{10 \sqrt{\frac{1}{\left(2 + \sqrt{5}\right)^{4}} + 1}}.\end{gathered}
+
+181. PI-HYP-098 Ramanujan-type level 3, nu=8, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{29}{138} - \frac{3 \sqrt{3}}{46},\\z=\frac{108}{14310 + 8262 \sqrt{3}},\\K=\frac{\sqrt{6}}{8 \sqrt{1 - \frac{108}{14310 + 8262 \sqrt{3}}}}.\end{gathered}
+
+182. PI-HYP-099 Ramanujan-type level 3, nu=10, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{11}{90} - \frac{\sqrt{10}}{90},\\z=\frac{1}{2 \left(7 \sqrt{2} + 5 \sqrt{5}\right)^{2}},\\K=\frac{\sqrt{30}}{20 \sqrt{1 - \frac{1}{2 \left(7 \sqrt{2} + 5 \sqrt{5}\right)^{2}}}}.\end{gathered}
+
+183. PI-HYP-120 Ramanujan-type level 3, nu=33, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{96}{493} - \frac{93 \sqrt{33}}{5423},\\z=- \frac{108}{2912 \sqrt{33} + 16736},\\K=\frac{\sqrt{11}}{11 \sqrt{\frac{108}{2912 \sqrt{33} + 16736} + 1}}.\end{gathered}
+
+184. PI-HYP-119 Ramanujan-type level 3, nu=31, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{1877 \sqrt{31}}{419430} + \frac{1007}{13530},\\z=- \frac{108}{-295573104 + 53090856 \sqrt{31}},\\K=\frac{\sqrt{93}}{31 \sqrt{\frac{108}{-295573104 + 53090856 \sqrt{31}} + 1}}.\end{gathered}
+
+185. PI-HYP-051 Ramanujan-type level 1, nu=25, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{125 \sqrt{5}}{17556} + \frac{2515}{52668},\\z=- \frac{8}{\left(-2927 + 1323 \sqrt{5}\right)^{3}},\\K=\frac{1}{5 \sqrt{\frac{8}{\left(-2927 + 1323 \sqrt{5}\right)^{3}} + 1}}.\end{gathered}
+
+186. PI-HYP-097 Ramanujan-type level 3, nu=7, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{1}{6} - \frac{\sqrt{7}}{42},\\z=\frac{108}{7344 + 2808 \sqrt{7}},\\K=\frac{\sqrt{21}}{14 \sqrt{1 - \frac{108}{7344 + 2808 \sqrt{7}}}}.\end{gathered}
+
+187. PI-HYP-137 Ramanujan-type level 4, nu=9, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{\sqrt{3}}{12},\\z=\frac{16}{\left(1 + \sqrt{3}\right)^{8}},\\K=\frac{1}{3 \sqrt{1 - \frac{16}{\left(1 + \sqrt{3}\right)^{8}}}}.\end{gathered}
+
+188. PI-HYP-029 Ramanujan-type level 1, nu=6, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{25}{276} - \frac{5 \sqrt{2}}{276},\\z=\frac{1728}{1707264 \sqrt{2} + 2417472},\\K=\frac{\sqrt{6}}{12 \sqrt{1 - \frac{1728}{1707264 \sqrt{2} + 2417472}}}.\end{gathered}
+
+189. PI-HYP-146 Ramanujan-type level 4, nu=8, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{3}{14} - \frac{\sqrt{2}}{14},\\z=- \frac{1}{8 \left(1 + \sqrt{2}\right)^{3}},\\K=\frac{\sqrt{2}}{4 \sqrt{\frac{1}{8 \left(1 + \sqrt{2}\right)^{3}} + 1}}.\end{gathered}
+
+190. PI-HYP-096 Ramanujan-type level 3, nu=6, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{33}{230} - \frac{3 \sqrt{6}}{230},\\z=\frac{27}{2 \left(13 + 7 \sqrt{6}\right)^{2}},\\K=\frac{\sqrt{2}}{4 \sqrt{1 - \frac{27}{2 \left(13 + 7 \sqrt{6}\right)^{2}}}}.\end{gathered}
+
+191. PI-HYP-028 Ramanujan-type level 1, nu=5, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{93}{836} - \frac{15 \sqrt{5}}{836},\\z=\frac{216}{\left(25 + 13 \sqrt{5}\right)^{3}},\\K=\frac{\sqrt{5}}{10 \sqrt{1 - \frac{216}{\left(25 + 13 \sqrt{5}\right)^{3}}}}.\end{gathered}
+
+192. PI-HYP-145 Ramanujan-type level 4, nu=7, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{16}{57} - \frac{8 \sqrt{7}}{133},\\z=- \frac{128}{\left(17 \sqrt{7} + 45\right)^{2}},\\K=\frac{\sqrt{7}}{7 \sqrt{\frac{128}{\left(17 \sqrt{7} + 45\right)^{2}} + 1}}.\end{gathered}
+
+193. PI-HYP-144 Ramanujan-type level 4, nu=6, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{\sqrt{2}}{12},\\z=- \frac{1}{\left(1 + \sqrt{2}\right)^{4}},\\K=\frac{\sqrt{6}}{6 \sqrt{\frac{1}{\left(1 + \sqrt{2}\right)^{4}} + 1}}.\end{gathered}
+
+194. PI-HYP-136 Ramanujan-type level 4, nu=5, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4} - \frac{\sqrt{5}}{20},\\z=\frac{1}{\left(2 + \sqrt{5}\right)^{2}},\\K=\frac{\sqrt{5}}{5 \sqrt{1 - \frac{1}{\left(2 + \sqrt{5}\right)^{2}}}}.\end{gathered}
+
+195. PI-SAT-001 Sato-type binomial convolution at level 7
+\begin{gathered}\pi=\frac{22^3}{\sqrt7\displaystyle\sum_{n=0}^{\infty}T_n(11895n+1286)(-22^{-3})^n},\\T_n=\sum_{j=0}^n\binom nj^2\binom{2j}n\binom{n+j}j.\end{gathered}
+
+196. PI-HYP-118 Ramanujan-type level 3, nu=19, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{73 \sqrt{19}}{9690} + \frac{49}{510},\\z=- \frac{108}{-3681504 + 845208 \sqrt{19}},\\K=\frac{\sqrt{57}}{19 \sqrt{\frac{108}{-3681504 + 845208 \sqrt{19}} + 1}}.\end{gathered}
+
+197. PI-HYP-050 Ramanujan-type level 1, nu=15, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{4}{33} - \frac{4 \sqrt{5}}{231},\\z=- \frac{3456}{191025 + 85995 \sqrt{5}},\\K=\frac{\sqrt{15}}{15 \sqrt{\frac{3456}{191025 + 85995 \sqrt{5}} + 1}}.\end{gathered}
+
+198. PI-HYP-135 Ramanujan-type level 4, nu=4, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{2}{7} - \frac{2 \sqrt{2}}{21},\\z=\frac{16 \sqrt{2}}{\left(1 + \sqrt{2}\right)^{6}},\\K=\frac{1}{2 \sqrt{- \frac{16 \sqrt{2}}{\left(1 + \sqrt{2}\right)^{6}} + 1}}.\end{gathered}
+
+199. PI-HYP-117 Ramanujan-type level 3, nu=13, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{2}{9} - \frac{2 \sqrt{13}}{117},\\z=- \frac{216}{621 + 189 \sqrt{13}},\\K=\frac{\sqrt{39}}{13 \sqrt{\frac{216}{621 + 189 \sqrt{13}} + 1}}.\end{gathered}
+
+200. PI-HYP-095 Ramanujan-type level 3, nu=3, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{5}{22} - \frac{\sqrt{3}}{22},\\z=\frac{108}{288 + 168 \sqrt{3}},\\K=\frac{1}{2 \sqrt{1 - \frac{108}{288 + 168 \sqrt{3}}}}.\end{gathered}
+
+201. PI-HYP-078 Ramanujan-type level 2, nu=4, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{4},\frac{1}{2},\frac{3}{4}),\\ A=\frac{162 \sqrt{2}}{4991} + \frac{626}{4991},\\z=- \frac{256}{-143208 + 101574 \sqrt{2}},\\K=\frac{1}{2 \sqrt{\frac{256}{-143208 + 101574 \sqrt{2}} + 1}}.\end{gathered}
+
+202. PI-HYP-116 Ramanujan-type level 3, nu=11, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{3},\frac{1}{2},\frac{2}{3}),\\ A=\frac{3 \sqrt{3}}{110} + \frac{43}{330},\\z=- \frac{1}{2 \left(-4 + 3 \sqrt{3}\right)^{3}},\\K=\frac{\sqrt{33}}{11 \sqrt{\frac{1}{2 \left(-4 + 3 \sqrt{3}\right)^{3}} + 1}}.\end{gathered}
+
+203. PI-HYP-049 Ramanujan-type level 1, nu=9, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{6},\frac{1}{2},\frac{5}{6}),\\ A=\frac{5 \sqrt{3}}{308} + \frac{25}{308},\\z=- \frac{1728}{-76771008 + 44330496 \sqrt{3}},\\K=\frac{1}{3 \sqrt{\frac{1728}{-76771008 + 44330496 \sqrt{3}} + 1}}.\end{gathered}
+
+204. PI-HYP-143 Ramanujan-type level 4, nu=3, alternating
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{10}{33} - \frac{2 \sqrt{3}}{33},\\z=- \frac{128}{\left(1 + \sqrt{3}\right)^{6}},\\K=\frac{\sqrt{3}}{3 \sqrt{\frac{128}{\left(1 + \sqrt{3}\right)^{6}} + 1}}.\end{gathered}
+
+205. PI-HYP-134 Ramanujan-type level 4, nu=2, positive
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{2}{7} - \frac{\sqrt{2}}{14},\\z=\frac{8}{\left(1 + \sqrt{2}\right)^{3}},\\K=\frac{\sqrt{2}}{2 \sqrt{1 - \frac{8}{\left(1 + \sqrt{2}\right)^{3}}}}.\end{gathered}
+
+206. PI-CLS-006 Viete radical product
+\pi=\frac{2}{\prod_{j=1}^{\infty}(r_j/2)},\qquad r_0=0,\quad r_{j+1}=\sqrt{2+r_j}
+
+207. PI-ITR-001 Archimedes polygon iteration
+\begin{gathered}u_0=2\sqrt3,\quad l_0=3,\quad u_{k+1}=\frac{2u_kl_k}{u_k+l_k},\quad l_{k+1}=\sqrt{u_{k+1}l_k},\\\pi=\lim_{N\to\infty}\frac{u_N+l_N}{2},\qquad l_N<\pi<u_N.\end{gathered}
+
+208. PI-SAT-003 Sun W-polynomial series
+\begin{gathered}\pi=\frac{147758475}{\sqrt{95}\displaystyle\sum_{n=0}^{\infty}\frac{41673840n+4777111}{5780^n}W_n(1444/1445)},\\W_n(x)=\sum_{k=0}^n\binom nk\binom{n+k}k\binom{2k}k\binom{2n-2k}{n-k}x^k.\end{gathered}
+
+209. PI-SAT-002 Sun central-trinomial convolution
+\begin{gathered}\pi=\frac{25}{8\displaystyle\sum_{n=0}^{\infty}(3n+1)(-100)^{-n}\sum_{k=0}^n\binom nk^2T_kT_{n-k}},\\T_k=\sum_{j=0}^{\lfloor k/2\rfloor}\binom{k}{2j}\binom{2j}j25^j.\end{gathered}
+
+210. PI-ACC-005 Continued-fraction correction 5
+\begin{gathered}\pi=\lim_{N\to\infty}4\left[\sum_{n=0}^{N-1}\frac{(-1)^n}{2n+1}+(-1)^N R(N)\right],\\R(N)=\frac{1}{4N+\frac{4}{4N+\frac{16}{4N+\frac{36}{4N+\frac{64}{4N}}}}}.\end{gathered}
+
+211. PI-ACC-004 Continued-fraction correction 4
+\begin{gathered}\pi=\lim_{N\to\infty}4\left[\sum_{n=0}^{N-1}\frac{(-1)^n}{2n+1}+(-1)^N R(N)\right],\\R(N)=\frac{1}{4N+\frac{4}{4N+\frac{16}{4N+\frac{36}{4N}}}}.\end{gathered}
+
+212. PI-ACC-003 Madhava correction 3
+\begin{gathered}\pi=\lim_{N\to\infty}4\left[\sum_{n=0}^{N-1}\frac{(-1)^n}{2n+1}+(-1)^N R(N)\right],\\R(N)=\frac{1}{4N+\frac{4}{4N+\frac{16}{4N}}}.\end{gathered}
+
+213. PI-INT-001 Arctangent integral, Simpson evaluation
+\pi=4\int_0^1\frac{dx}{1+x^2}
+
+214. PI-ACC-002 Madhava correction 2
+\begin{gathered}\pi=\lim_{N\to\infty}4\left[\sum_{n=0}^{N-1}\frac{(-1)^n}{2n+1}+(-1)^N R(N)\right],\\R(N)=\frac{1}{4N+\frac{4}{4N}}.\end{gathered}
+
+215. PI-INT-004 Dalzell rational integral
+\pi=\frac{22}{7}-\int_0^1\frac{x^4(1-x)^4}{1+x^2}\,dx
+
+216. PI-PAR-001 Saha–Sinha parametric expansion
+\begin{gathered}\pi=4+\sum_{n=1}^{\infty}\frac{1}{n!}\left(\frac{1}{n+\lambda}-\frac{4}{2n+1}\right)\left(\frac{(2n+1)^2}{4(n+\lambda)}-n\right)_{n-1},\\\lambda>0,\qquad (a)_j=\prod_{r=0}^{j-1}(a+r).\end{gathered}
+
+217. PI-INT-005 Logarithmic integral
+\pi=2\log2+2\int_0^1\frac{\log(1+x^2)}{x^2}\,dx
+
+218. PI-ACC-001 Madhava correction 1
+\begin{gathered}\pi=\lim_{N\to\infty}4\left[\sum_{n=0}^{N-1}\frac{(-1)^n}{2n+1}+(-1)^N R(N)\right],\\R(N)=\frac{1}{4N}.\end{gathered}
+
+219. PI-CLS-002 Nilakantha alternating series
+\pi=3+4\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{(2n)(2n+1)(2n+2)}
+
+220. PI-CLS-004 Alternating zeta square-root series
+\pi=\sqrt{12\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}}
+
+221. PI-INT-002 Quarter-circle area, midpoint evaluation
+\pi=4\int_0^1\sqrt{1-x^2}\,dx
+
+222. PI-INT-003 Gaussian integral, transformed midpoint evaluation
+\pi=4\left[\int_0^1\frac{\exp\!\left(-\left(\frac{t}{1-t}\right)^2\right)}{(1-t)^2}\,dt\right]^2
+
+223. PI-BIN-002 Binomial series, Bailey formula 20
+\pi=\left[12 \log{\left(2 \right)}^{2}+\left(6\right)\sum_{n=1}^{\infty}\frac{4^{- n} \left(2 n\right)!}{n^{2} n!^{2}}\right]^{\frac{1}{2}}
+
+224. PI-CLS-003 Basel square-root series
+\pi=\sqrt{6\sum_{n=1}^{\infty}\frac{1}{n^2}}
+
+225. PI-CLS-005 Wallis product
+\pi=2\prod_{n=1}^{\infty}\frac{4n^2}{4n^2-1}
+
+226. PI-ARC-015 Integrated quarter-circle binomial series
+\pi=\left[4+\left(-4\right)\sum_{n=1}^{\infty}\frac{4^{- n} \left(2 n\right)!}{\left(2 n - 1\right) \left(2 n + 1\right) n!^{2}}\right]
+
+227. PI-CLS-001 Madhava–Gregory–Leibniz
+\pi=4\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}
+
+228. PI-CLS-007 Brouncker continued fraction
+\pi=\frac{4}{1+\cfrac{1^2}{2+\cfrac{3^2}{2+\cfrac{5^2}{2+\cdots}}}}
+
+229. PI-HYP-141 Bauer alternating binomial series (1859)
+\begin{gathered}\frac1\pi=\frac1K\sum_{n=0}^{\infty}\frac{(r_1)_n(r_2)_n(r_3)_n}{(n!)^3}(A+n)z^n,\\(r_1,r_2,r_3)=(\frac{1}{2},\frac{1}{2},\frac{1}{2}),\\ A=\frac{1}{4},\\z=-1,\\K=\frac{1}{2}.\end{gathered}

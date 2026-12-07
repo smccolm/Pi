@@ -1,0 +1,50 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "physical_core_masks": [
+    "0x3",
+    "0xc",
+    "0x30",
+    "0xc0",
+    "0x300",
+    "0xc00",
+    "0x3000",
+    "0xc000",
+    "0x30000",
+    "0xc0000",
+    "0x300000",
+    "0xc00000",
+    "0x3000000",
+    "0xc000000",
+    "0x30000000",
+    "0xc0000000"
+  ],
+  "exe": "E:\\Pi\\.work\\y-cruncher v0.8.7.9547b\\Binaries\\22-ZN4 ~ Kizuna.exe",
+  "exe_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+  "budget_ns": 10000000000,
+  "repeats": 10,
+  "plan": {
+    "backend": "native",
+    "implementation": "Campbell quartic Landen recurrence with terminal elliptic polynomials",
+    "workers": 16,
+    "target": 1030000,
+    "stride": 128750,
+    "seed_terms": 750,
+    "method": "series8",
+    "block": 4,
+    "tasks": 24,
+    "framework": "taskqueue",
+    "allocator": "malloc",
+    "smt": false
+  },
+  "sources": {
+    "campbell_profile\\bench.py": "58aa2d52c7bacf22bd144011126cdb6ef6918e362ae703815a864dd62fc5a3ec",
+    "campbell_profile\\engine.py": "f6e77056d7dde6ef3087c6f3482b642f61ebd64d32685764a32b290e8f84daa6",
+    "campbell_profile\\program.py": "a00ad4b3592bf0ec3a9736c281a7818b45a7994f950c9701abad45a0f14203f6",
+    "cutoff.py": "9d32ba4fe194e97163a0d95577a923eee806d6bdbe3490fdd5a934539404cc6a",
+    "campbell_zen4\\coretrace.py": "d59f98debb6cf86cbb0c1296a627e9d2696ac1b0a6e81252debcb666d779c053",
+    "campbell_zen4\\special.py": "3071937f9360e0a69dab4d314e51e90ff796125d106231e9c743065507d6de91",
+    "campbell_zen4\\field.py": "f54274520497cd56324da2da1b48d37e55dd684a81e379db3791aaf3b4d82f4d",
+    "campbell_y\\expression.py": "3cbba61228ea174db9d007876b635d31e5c0e26d837bfc4fda8493363fa9543a",
+    "campbell\\formula.py": "27513e7884d311416915eaeb2e739ffff13cb4d0f3324cc26484aba2f24ada8c"
+  }
+}

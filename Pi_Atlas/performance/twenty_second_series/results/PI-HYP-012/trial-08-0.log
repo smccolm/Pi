@@ -1,0 +1,84 @@
+Running from console...
+
+Checking processor/OS features...
+
+Required Features:
+    x64, ABM, BMI1, BMI2, ADX,
+    SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2,
+    AVX, FMA3, AVX2,
+    AVX512-(F/CD/VL/BW/DQ/IFMA/VBMI/VBMI2/GFNI)
+
+
+
+Reading Hardware Topology...
+
+Logical Cores:
+    0-31
+
+Physical Cores:
+    even{0-30}
+
+NUMA Node 0:
+    0-31
+
+Scheduling Group 0:
+    0-31
+
+
+
+Opening: : E:\Pi\Pi_Atlas\performance\twenty_second_series\results\PI-HYP-012\tmpao75bssl\0\equation39.cfg
+
+
+
+
+
+Custom Compute a Constant
+
+  1     Constant:   Pi
+  2     Algorithm:  Ramanujan equation 39
+
+  3     Decimal Digits:         361,235
+  4     Hexadecimal Digits:     300,000
+
+  5     Digit Output:           Compressed YCD (.ycd)
+  6     Verify Output:          Disabled
+
+  7     Computation Mode:       Ram Only
+  8     Multi-Threading:        Task Queue  ->  24 / ? / 16  (suppress SMT)
+
+  9     Logical Memory Needed:  25.7 MiB     C malloc()
+        Logical Disk Needed:     0 bytes  +   295 KiB for output
+
+ 20/21  Load/Save Configuration File
+
+  0     Start Computation!
+
+
+Constant:   Pi
+Algorithm:  Ramanujan equation 39
+
+Decimal Digits:       361,235
+Hexadecimal Digits:   300,000
+
+Computation Mode:     Ram Only
+Multi-Threading:      Task Queue  ->  24 / ? / 16  (suppress SMT)
+
+Start Time: Sun Dec  6 04:40:40 2026
+
+Working Memory...  15.6 MiB  (spread: 100%/1)
+Twiddle Tables...  11.2 MiB  (spread: 100%/1)
+
+Begin Computation:
+
+Series CommonP2B3...  61,359 terms  (Expansion Factor = 3.473)
+Time:    0.007 seconds  ( 0.000 minutes )
+Large Division...
+Time:    0.001 seconds  ( 0.000 minutes )
+
+Pi:  0.008 seconds  ( 0.000 minutes )
+
+Writing Hexadecimal Digits:
+Time:    0.012 seconds  ( 0.000 minutes )
+Base Converting:
+Time:    0.001 seconds  ( 0.000 minutes )
+Writing Decimal Digits:

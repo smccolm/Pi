@@ -1,0 +1,1215 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "mpmath": "1.3.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "processor": "",
+    "logical_cpus": 9,
+    "arithmetic_backend": "python",
+    "timing": "perf_counter wall seconds; fresh compute includes setup; verification and target search reported separately; no claim of optimal implementation"
+  },
+  "recorded_utc": "2026-12-05T05:26:58.320155+00:00",
+  "rows": [
+    {
+      "compute_seconds": 0.0005410550002125092,
+      "setup_seconds": 0.0005239530000835657,
+      "working_dps": 100,
+      "steps": 1,
+      "backend": "recurrence",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "matching_digits": 2,
+      "integer_part_matches": true,
+      "absolute_digits": 2,
+      "accuracy_score": 2.121101293879949,
+      "absolute_error_upper": "0.00756656393582",
+      "precision_capped": false,
+      "verification_cap": 85,
+      "value": "3.1491592175256176103084662790471926720856751318620293271869574952082273356290954235383",
+      "value_truncated": false,
+      "reference_terms": [
+        84,
+        25
+      ],
+      "verification_seconds": 0.0003828879998764023,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1"
+    },
+    {
+      "compute_seconds": 0.0004139170000598824,
+      "setup_seconds": 0.0003848900000775757,
+      "working_dps": 102,
+      "steps": 2,
+      "backend": "recurrence",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "matching_digits": 3,
+      "integer_part_matches": true,
+      "absolute_digits": 4,
+      "accuracy_score": 4.92260123115254,
+      "absolute_error_upper": "1.19508492686e-5",
+      "precision_capped": false,
+      "verification_cap": 87,
+      "value": "3.141604604439061885470802135072605099364199682262308478124785784459663386911519789148451",
+      "value_truncated": false,
+      "reference_terms": [
+        86,
+        25
+      ],
+      "verification_seconds": 0.0003407780000088678,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1"
+    },
+    {
+      "compute_seconds": 0.0006324650003080023,
+      "setup_seconds": 0.0005876710001757601,
+      "working_dps": 128,
+      "steps": 3,
+      "backend": "recurrence",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "matching_digits": 7,
+      "integer_part_matches": true,
+      "absolute_digits": 7,
+      "accuracy_score": 7.691472207638797,
+      "absolute_error_upper": "2.03482840906e-8",
+      "precision_capped": false,
+      "verification_cap": 113,
+      "value": "3.14159267393807732902330131680415542925164812192637592254071878469681079078479073522164688408278220003802539802299",
+      "value_truncated": false,
+      "reference_terms": [
+        104,
+        31
+      ],
+      "verification_seconds": 0.00031350099970950396,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1"
+    },
+    {
+      "compute_seconds": 0.0005197919999773148,
+      "setup_seconds": 0.0004600649999702,
+      "working_dps": 154,
+      "steps": 4,
+      "backend": "recurrence",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "matching_digits": 9,
+      "integer_part_matches": true,
+      "absolute_digits": 10,
+      "accuracy_score": 10.442855198591587,
+      "absolute_error_upper": "3.60698886319e-11",
+      "precision_capped": false,
+      "verification_cap": 139,
+      "value": "3.1415926536258631270945526373065712475276905996441237931363880052715896743581460812587914799221820703226290384688377856746588985245835667261",
+      "value_truncated": false,
+      "reference_terms": [
+        123,
+        36
+      ],
+      "verification_seconds": 0.00033561100008228095,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1"
+    },
+    {
+      "compute_seconds": 0.0004947249999531778,
+      "setup_seconds": 0.0004254979999132047,
+      "working_dps": 180,
+      "steps": 5,
+      "backend": "recurrence",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "matching_digits": 12,
+      "integer_part_matches": true,
+      "absolute_digits": 13,
+      "accuracy_score": 13.183500537715014,
+      "absolute_error_upper": "6.55389474373e-14",
+      "precision_capped": false,
+      "verification_cap": 165,
+      "value": "3.141592653589858777410080643865800852587308206591260328187957585998753837507420514862364810506141972469257899272242134500276982559707494070975142530615150428564768775",
+      "value_truncated": false,
+      "reference_terms": [
+        141,
+        42
+      ],
+      "verification_seconds": 0.00035463700032778434,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1"
+    },
+    {
+      "compute_seconds": 0.00044730900026479503,
+      "setup_seconds": 0.00036857100030829315,
+      "working_dps": 206,
+      "steps": 6,
+      "backend": "recurrence",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "matching_digits": 15,
+      "integer_part_matches": true,
+      "absolute_digits": 15,
+      "accuracy_score": 15.916928040705788,
+      "absolute_error_upper": "1.21079873708e-16",
+      "precision_capped": false,
+      "verification_cap": 191,
+      "value": "3.14159265358979335954251709100091217163590883716783649913928338561884696553843677917792466022251367490226025223068160669596287626421614293000089517613325629310130686376299378775004945539303450",
+      "value_truncated": false,
+      "reference_terms": [
+        160,
+        47
+      ],
+      "verification_seconds": 0.0004322949998822878,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1"
+    },
+    {
+      "compute_seconds": 0.0005012230003558216,
+      "setup_seconds": 0.00040216000024884124,
+      "working_dps": 232,
+      "steps": 7,
+      "backend": "recurrence",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "matching_digits": 18,
+      "integer_part_matches": true,
+      "absolute_digits": 18,
+      "accuracy_score": 18.64518146359581,
+      "absolute_error_upper": "2.26369825676e-19",
+      "precision_capped": false,
+      "verification_cap": 217,
+      "value": "3.1415926535897932386890132089554987675006831596609692046642185617270367031562532360774934014527594394383492141456287017866841597921992667363036303811168156393046995637589764897359179926992947571617544510914062216043286",
+      "value_truncated": false,
+      "reference_terms": [
+        178,
+        53
+      ],
+      "verification_seconds": 0.0010908780000136176,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1"
+    },
+    {
+      "compute_seconds": 0.0006222300003173586,
+      "setup_seconds": 0.0005098710003039741,
+      "working_dps": 258,
+      "steps": 8,
+      "backend": "recurrence",
+      "params": {
+        "K": "2*sqrt(2*sqrt(2)+1)",
+        "A": "3*(sqrt(2)-1)",
+        "B": "8*(2*sqrt(2)-1)",
+        "D": "2**8*(1+sqrt(2))**4*(1+2*sqrt(2))**2"
+      },
+      "matching_digits": 20,
+      "integer_part_matches": true,
+      "absolute_digits": 21,
+      "accuracy_score": 21.36954769653679,
+      "absolute_error_upper": "4.2702401881e-22",
+      "precision_capped": false,
+      "verification_cap": 243,
+      "value": "3.141592653589793238463070407298312486940659766796159972162352000860611704975527754730862018359776245041136222251393620317295397193607018787330517542549018063565133880307923294046806367464749795339540387692737058937403984112743042077541374510883",
+      "value_truncated": false,
+      "reference_terms": [
+        197,
+        58
+      ],
+      "verification_seconds": 0.00036791599995922297,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-001",
+      "name": "Kira Kira image, row 1"
+    },
+    {
+      "compute_seconds": 0.0006619900000259804,
+      "setup_seconds": 0.000644214999738324,
+      "working_dps": 100,
+      "steps": 1,
+      "backend": "recurrence",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "matching_digits": 3,
+      "integer_part_matches": true,
+      "absolute_digits": 4,
+      "accuracy_score": 4.335386772241379,
+      "absolute_error_upper": "4.61969419269e-5",
+      "precision_capped": false,
+      "verification_cap": 85,
+      "value": "3.1416388505317201034807443122347965929181555214106611573846310587236859531961357309533",
+      "value_truncated": false,
+      "reference_terms": [
+        84,
+        25
+      ],
+      "verification_seconds": 0.0003867369996441994,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2"
+    },
+    {
+      "compute_seconds": 0.0004656989999602956,
+      "setup_seconds": 0.0003935780000574596,
+      "working_dps": 102,
+      "steps": 2,
+      "backend": "recurrence",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "matching_digits": 9,
+      "integer_part_matches": true,
+      "absolute_digits": 9,
+      "accuracy_score": 9.498265384583561,
+      "absolute_error_upper": "3.17493336936e-10",
+      "precision_capped": false,
+      "verification_cap": 87,
+      "value": "3.141592653907286575398927033984940737050369522133334025098588857875574261278155314678617",
+      "value_truncated": false,
+      "reference_terms": [
+        86,
+        25
+      ],
+      "verification_seconds": 0.00033560700012458256,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2"
+    },
+    {
+      "compute_seconds": 0.0003969170002164901,
+      "setup_seconds": 0.0003502049999042356,
+      "working_dps": 128,
+      "steps": 3,
+      "backend": "recurrence",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "matching_digits": 14,
+      "integer_part_matches": true,
+      "absolute_digits": 14,
+      "accuracy_score": 14.63294821281756,
+      "absolute_error_upper": "2.32836888605e-15",
+      "precision_capped": false,
+      "verification_cap": 113,
+      "value": "3.14159265358979556683152943265714803809702733603428368284253434104277977621778378904570084752267302113669463259335",
+      "value_truncated": false,
+      "reference_terms": [
+        104,
+        31
+      ],
+      "verification_seconds": 0.00039936199982548715,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2"
+    },
+    {
+      "compute_seconds": 0.0003975079998781439,
+      "setup_seconds": 0.00033966999990298063,
+      "working_dps": 154,
+      "steps": 4,
+      "backend": "recurrence",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "matching_digits": 19,
+      "integer_part_matches": true,
+      "absolute_digits": 19,
+      "accuracy_score": 19.751033495281227,
+      "absolute_error_upper": "1.7740526505e-20",
+      "precision_capped": false,
+      "verification_cap": 139,
+      "value": "3.1415926535897932384803839097844892398794073333093251908555781294827045735952068519946490257932267178907882434875243082815740197492851552921",
+      "value_truncated": false,
+      "reference_terms": [
+        123,
+        36
+      ],
+      "verification_seconds": 0.00048604499988869065,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2"
+    },
+    {
+      "compute_seconds": 0.00042226100003972533,
+      "setup_seconds": 0.0003508940003484895,
+      "working_dps": 180,
+      "steps": 5,
+      "backend": "recurrence",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "matching_digits": 24,
+      "integer_part_matches": true,
+      "absolute_digits": 24,
+      "accuracy_score": 24.858742655033893,
+      "absolute_error_upper": "1.38438646619e-25",
+      "precision_capped": false,
+      "verification_cap": 165,
+      "value": "3.141592653589793238462643521718149503563490737317306053273336811550316562377913465116092940289372069681652110729746687617593624604574951733922362357449886547838405199",
+      "value_truncated": false,
+      "reference_terms": [
+        141,
+        42
+      ],
+      "verification_seconds": 0.0003228059999855759,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2"
+    },
+    {
+      "compute_seconds": 0.0005253190001894836,
+      "setup_seconds": 0.00044161699997857795,
+      "working_dps": 206,
+      "steps": 6,
+      "backend": "recurrence",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "matching_digits": 28,
+      "integer_part_matches": true,
+      "absolute_digits": 29,
+      "accuracy_score": 29.959416321768085,
+      "absolute_error_upper": "1.09795281933e-30",
+      "precision_capped": false,
+      "verification_cap": 191,
+      "value": "3.14159265358979323846264338328060083701649541055367176204636356658863090388005972536407510206083733888650070814081386043197270763667608399785904203276063218370719468871142958248215435774350393",
+      "value_truncated": false,
+      "reference_terms": [
+        160,
+        47
+      ],
+      "verification_seconds": 0.0003365369998391543,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2"
+    },
+    {
+      "compute_seconds": 0.0005296489998727338,
+      "setup_seconds": 0.0004357309999249992,
+      "working_dps": 232,
+      "steps": 7,
+      "backend": "recurrence",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "matching_digits": 34,
+      "integer_part_matches": true,
+      "absolute_digits": 35,
+      "accuracy_score": 35.055020656659714,
+      "absolute_error_upper": "8.81006968046e-36",
+      "precision_capped": false,
+      "verification_cap": 217,
+      "value": "3.1415926535897932384626433832795028930072390798308457674318389044020045605784312101879014321465683061763696656735499566763098544693124319271131113507587193107491557161713356229231110228407375770681486245126386955732777",
+      "value_truncated": false,
+      "reference_terms": [
+        178,
+        53
+      ],
+      "verification_seconds": 0.00044301599973550765,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2"
+    },
+    {
+      "compute_seconds": 0.000489940000079514,
+      "setup_seconds": 0.0003789410002354998,
+      "working_dps": 258,
+      "steps": 8,
+      "backend": "recurrence",
+      "params": {
+        "K": "98*sqrt(3)",
+        "A": "71-12*sqrt(2)",
+        "B": "40*(19+3*sqrt(2))",
+        "D": "48**2*(5+4*sqrt(2))**4"
+      },
+      "matching_digits": 39,
+      "integer_part_matches": true,
+      "absolute_digits": 40,
+      "accuracy_score": 40.146803500597805,
+      "absolute_error_upper": "7.13175638158e-41",
+      "precision_capped": false,
+      "verification_cap": 243,
+      "value": "3.141592653589793238462643383279502884197240716938921652015513139937765208790398514716285761260845782604865414367342508521284074892687872575194614404282463900470940458827853615654247947585468020838662869997393838413308808213877621117612483440861",
+      "value_truncated": false,
+      "reference_terms": [
+        197,
+        58
+      ],
+      "verification_seconds": 0.00042983899993487285,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-002",
+      "name": "Kira Kira image, row 2"
+    },
+    {
+      "compute_seconds": 0.0005142949999026314,
+      "setup_seconds": 0.0004972689998794522,
+      "working_dps": 100,
+      "steps": 1,
+      "backend": "recurrence",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "matching_digits": 5,
+      "integer_part_matches": true,
+      "absolute_digits": 6,
+      "accuracy_score": 6.027842060430359,
+      "absolute_error_upper": "9.3790303145e-7",
+      "precision_capped": false,
+      "verification_cap": 85,
+      "value": "3.1415935914928246881582234070503880303563558349782944437886625378455929187095856357121",
+      "value_truncated": false,
+      "reference_terms": [
+        84,
+        25
+      ],
+      "verification_seconds": 0.0004858490001424798,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3"
+    },
+    {
+      "compute_seconds": 0.00039849500035415986,
+      "setup_seconds": 0.0003673500000331842,
+      "working_dps": 102,
+      "steps": 2,
+      "backend": "recurrence",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "matching_digits": 12,
+      "integer_part_matches": true,
+      "absolute_digits": 12,
+      "accuracy_score": 12.969118669881004,
+      "absolute_error_upper": "1.07369598751e-13",
+      "precision_capped": false,
+      "verification_cap": 87,
+      "value": "3.141592653589900608061394484413899708745133115898258700338221682405095132406024977310103",
+      "value_truncated": false,
+      "reference_terms": [
+        86,
+        25
+      ],
+      "verification_seconds": 0.00041996500021923566,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3"
+    },
+    {
+      "compute_seconds": 0.0004439849999471335,
+      "setup_seconds": 0.00039718800007904065,
+      "working_dps": 128,
+      "steps": 3,
+      "backend": "recurrence",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "matching_digits": 19,
+      "integer_part_matches": true,
+      "absolute_digits": 19,
+      "accuracy_score": 19.883678593144776,
+      "absolute_error_upper": "1.30713789941e-20",
+      "precision_capped": false,
+      "verification_cap": 113,
+      "value": "3.14159265358979323847571476227356505928058380248089304784211754786975420266293211280616469197768935199812062015622",
+      "value_truncated": false,
+      "reference_terms": [
+        104,
+        31
+      ],
+      "verification_seconds": 0.0004524330001913768,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3"
+    },
+    {
+      "compute_seconds": 0.0005393780002123094,
+      "setup_seconds": 0.00048017600011007744,
+      "working_dps": 154,
+      "steps": 4,
+      "backend": "recurrence",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "matching_digits": 26,
+      "integer_part_matches": true,
+      "absolute_digits": 26,
+      "accuracy_score": 26.782023468256963,
+      "absolute_error_upper": "1.65187253249e-27",
+      "precision_capped": false,
+      "verification_cap": 139,
+      "value": "3.1415926535897932384626433849313754166903206150497145390967400590387659558625080055490425172331057123635004424812515787004816948467260367235",
+      "value_truncated": false,
+      "reference_terms": [
+        123,
+        36
+      ],
+      "verification_seconds": 0.00030263899998317356,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3"
+    },
+    {
+      "compute_seconds": 0.0005636830001094495,
+      "setup_seconds": 0.000477961000342475,
+      "working_dps": 180,
+      "steps": 5,
+      "backend": "recurrence",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "matching_digits": 32,
+      "integer_part_matches": true,
+      "absolute_digits": 33,
+      "accuracy_score": 33.67014759819719,
+      "absolute_error_upper": "2.1372356107e-34",
+      "precision_capped": false,
+      "verification_cap": 165,
+      "value": "3.141592653589793238462643383279503097920730469715738836262309585365467937750926194434967872848533592263412200178410378123143927756242696811276636931475787200189192531",
+      "value_truncated": false,
+      "reference_terms": [
+        141,
+        42
+      ],
+      "verification_seconds": 0.0004506679997575702,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3"
+    },
+    {
+      "compute_seconds": 0.0012955540000803012,
+      "setup_seconds": 0.0012100589997317002,
+      "working_dps": 206,
+      "steps": 6,
+      "backend": "recurrence",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "matching_digits": 40,
+      "integer_part_matches": true,
+      "absolute_digits": 40,
+      "accuracy_score": 40.55131459551305,
+      "absolute_error_upper": "2.80986467498e-41",
+      "precision_capped": false,
+      "verification_cap": 191,
+      "value": "3.14159265358979323846264338327950288419719749802185561436257571559552622426813428510704101869801499722886927547076024569172260519868133255351129811087364906311548603450818825829012296514774636",
+      "value_truncated": false,
+      "reference_terms": [
+        160,
+        47
+      ],
+      "verification_seconds": 0.00037851099978070124,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3"
+    },
+    {
+      "compute_seconds": 0.0006060380001144949,
+      "setup_seconds": 0.0005083900000499852,
+      "working_dps": 232,
+      "steps": 7,
+      "backend": "recurrence",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "matching_digits": 47,
+      "integer_part_matches": true,
+      "absolute_digits": 47,
+      "accuracy_score": 47.42745728736941,
+      "absolute_error_upper": "3.7371687843e-48",
+      "precision_capped": false,
+      "verification_cap": 217,
+      "value": "3.1415926535897932384626433832795028841971693993788429897592483445838660199503568915493845508883056008421730048030886430316342515501465582356819160145760487729203191271972726788996545041071334195130503271190219803844673",
+      "value_truncated": false,
+      "reference_terms": [
+        178,
+        53
+      ],
+      "verification_seconds": 0.0004314719999456429,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3"
+    },
+    {
+      "compute_seconds": 0.0005802939999739465,
+      "setup_seconds": 0.00046827999995002756,
+      "working_dps": 258,
+      "steps": 8,
+      "backend": "recurrence",
+      "params": {
+        "K": "18*sqrt(4*sqrt(2)+3)",
+        "A": "31-10*sqrt(2)",
+        "B": "56*(5+sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**8*(3+4*sqrt(2))**2"
+      },
+      "matching_digits": 53,
+      "integer_part_matches": true,
+      "absolute_digits": 54,
+      "accuracy_score": 54.29980673936271,
+      "absolute_error_upper": "5.01410311107e-55",
+      "precision_capped": false,
+      "verification_cap": 243,
+      "value": "3.141592653589793238462643383279502884197169399375105821476354903415137961493873140747210622563534212135556940427304091979290656398161795707306471257302155069841337214286631086429124212546595366055871031374655072380044058735014418175748610310788",
+      "value_truncated": false,
+      "reference_terms": [
+        197,
+        58
+      ],
+      "verification_seconds": 0.0004146930000388238,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-003",
+      "name": "Kira Kira image, row 3"
+    },
+    {
+      "compute_seconds": 0.0005632960001094034,
+      "setup_seconds": 0.0005437630002234073,
+      "working_dps": 100,
+      "steps": 1,
+      "backend": "recurrence",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "matching_digits": 7,
+      "integer_part_matches": true,
+      "absolute_digits": 8,
+      "accuracy_score": 8.101915246084141,
+      "absolute_error_upper": "7.90832946445e-9",
+      "precision_capped": false,
+      "verification_cap": 85,
+      "value": "3.1415926614981227029137163507609992990926686269731003746604950186323986630977758721849",
+      "value_truncated": false,
+      "reference_terms": [
+        84,
+        25
+      ],
+      "verification_seconds": 0.00039375799997287686,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4"
+    },
+    {
+      "compute_seconds": 0.0006221769999683602,
+      "setup_seconds": 0.0005852300000697142,
+      "working_dps": 102,
+      "steps": 2,
+      "backend": "recurrence",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "matching_digits": 16,
+      "integer_part_matches": true,
+      "absolute_digits": 17,
+      "accuracy_score": 17.202919987511493,
+      "absolute_error_upper": "6.26729319866e-18",
+      "precision_capped": false,
+      "verification_cap": 87,
+      "value": "3.141592653589793244729936581937589114514229459091475329706833466869307641809724653587278",
+      "value_truncated": false,
+      "reference_terms": [
+        86,
+        25
+      ],
+      "verification_seconds": 0.0004831969999941066,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4"
+    },
+    {
+      "compute_seconds": 0.0007342029998653743,
+      "setup_seconds": 0.000681805000112945,
+      "working_dps": 128,
+      "steps": 3,
+      "backend": "recurrence",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "matching_digits": 26,
+      "integer_part_matches": true,
+      "absolute_digits": 26,
+      "accuracy_score": 26.278399718178008,
+      "absolute_error_upper": "5.26744830147e-27",
+      "precision_capped": false,
+      "verification_cap": 113,
+      "value": "3.14159265358979323846264338854695118566301340789014212432161352118180364113423960119552427892221213667796456412363",
+      "value_truncated": false,
+      "reference_terms": [
+        104,
+        31
+      ],
+      "verification_seconds": 0.00045799500003340654,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4"
+    },
+    {
+      "compute_seconds": 0.0006434859997170861,
+      "setup_seconds": 0.000533631000052992,
+      "working_dps": 154,
+      "steps": 4,
+      "backend": "recurrence",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "matching_digits": 35,
+      "integer_part_matches": true,
+      "absolute_digits": 35,
+      "accuracy_score": 35.33797167694316,
+      "absolute_error_upper": "4.59227960985e-36",
+      "precision_capped": false,
+      "verification_cap": 139,
+      "value": "3.1415926535897932384626433832795028887894490092262127812507018496780442747565396142296631485412145259026132838460060000837773967837262892932",
+      "value_truncated": false,
+      "reference_terms": [
+        123,
+        36
+      ],
+      "verification_seconds": 0.0004508329998316185,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4"
+    },
+    {
+      "compute_seconds": 0.0005984730000818672,
+      "setup_seconds": 0.0005197469999984605,
+      "working_dps": 180,
+      "steps": 5,
+      "backend": "recurrence",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "matching_digits": 42,
+      "integer_part_matches": true,
+      "absolute_digits": 44,
+      "accuracy_score": 44.3874473541148,
+      "absolute_error_upper": "4.09781781219e-45",
+      "precision_capped": false,
+      "verification_cap": 165,
+      "value": "3.141592653589793238462643383279502884197169403472923633160082632840481860611146480800112068619828238834440271832084722256328761407995485968922091514263721404884061345",
+      "value_truncated": false,
+      "reference_terms": [
+        141,
+        42
+      ],
+      "verification_seconds": 0.00045296000007510884,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4"
+    },
+    {
+      "compute_seconds": 0.0006382000001394772,
+      "setup_seconds": 0.0005412370001067757,
+      "working_dps": 206,
+      "steps": 6,
+      "backend": "recurrence",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "matching_digits": 53,
+      "integer_part_matches": true,
+      "absolute_digits": 53,
+      "accuracy_score": 53.4300285679397,
+      "absolute_error_upper": "3.71510790272e-54",
+      "precision_capped": false,
+      "verification_cap": 191,
+      "value": "3.14159265358979323846264338327950288419716939937510582469005249502739295419012398362817356727701200017656979429324069459405385756850885181237169020390285521044654526958722380074027266957518961",
+      "value_truncated": false,
+      "reference_terms": [
+        160,
+        47
+      ],
+      "verification_seconds": 0.00038754200022594887,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4"
+    },
+    {
+      "compute_seconds": 0.0008233020002990088,
+      "setup_seconds": 0.0007168760002969066,
+      "working_dps": 232,
+      "steps": 7,
+      "backend": "recurrence",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "matching_digits": 62,
+      "integer_part_matches": true,
+      "absolute_digits": 62,
+      "accuracy_score": 62.467621449325385,
+      "absolute_error_upper": "3.40705034198e-63",
+      "precision_capped": false,
+      "verification_cap": 217,
+      "value": "3.1415926535897932384626433832795028841971693993751058209749445957148667482663168781468525212763877604077088002666979049150288254999278263762787297075851278102686663126054164449968870752433203993937152705970261722750663",
+      "value_truncated": false,
+      "reference_terms": [
+        178,
+        53
+      ],
+      "verification_seconds": 0.0005115899998600071,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4"
+    },
+    {
+      "compute_seconds": 0.0007518960001107189,
+      "setup_seconds": 0.0006168009999782953,
+      "working_dps": 258,
+      "steps": 8,
+      "backend": "recurrence",
+      "params": {
+        "K": "162*sqrt(7)",
+        "A": "136*sqrt(2)-25*sqrt(5)",
+        "B": "40*(46*sqrt(2)+11*sqrt(5))",
+        "D": "1008**2*(8*sqrt(2)+5*sqrt(5))**4"
+      },
+      "matching_digits": 71,
+      "integer_part_matches": true,
+      "absolute_digits": 71,
+      "accuracy_score": 71.50144364523744,
+      "absolute_error_upper": "3.15178333423e-72",
+      "precision_capped": false,
+      "verification_cap": 243,
+      "value": "3.141592653589793238462643383279502884197169399375105820974944592307816409437992332861056466872452064476661175521326183391444340078596705137898338613320759380826882731093466462059777388809699195906988691815015036391032235389773592301258998491543",
+      "value_truncated": false,
+      "reference_terms": [
+        197,
+        58
+      ],
+      "verification_seconds": 0.00046788000008746167,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-004",
+      "name": "Kira Kira image, row 4"
+    },
+    {
+      "compute_seconds": 0.000659884000015154,
+      "setup_seconds": 0.0006420770000659104,
+      "working_dps": 100,
+      "steps": 1,
+      "backend": "recurrence",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "matching_digits": 12,
+      "integer_part_matches": true,
+      "absolute_digits": 12,
+      "accuracy_score": 12.796316880640912,
+      "absolute_error_upper": "1.59839134536e-13",
+      "precision_capped": false,
+      "verification_cap": 85,
+      "value": "3.1415926535899530775971790371922084542619119624870497358797923606404004258908726648299",
+      "value_truncated": false,
+      "reference_terms": [
+        84,
+        25
+      ],
+      "verification_seconds": 0.00037888299993937835,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5"
+    },
+    {
+      "compute_seconds": 0.0005002650000278663,
+      "setup_seconds": 0.00047066499973880127,
+      "working_dps": 102,
+      "steps": 2,
+      "backend": "recurrence",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "matching_digits": 26,
+      "integer_part_matches": true,
+      "absolute_digits": 26,
+      "accuracy_score": 26.73820484105028,
+      "absolute_error_upper": "1.82723817049e-27",
+      "precision_capped": false,
+      "verification_cap": 87,
+      "value": "3.141592653589793238462643385106741054687066991137215251432122272646910844268845524026598",
+      "value_truncated": false,
+      "reference_terms": [
+        86,
+        25
+      ],
+      "verification_seconds": 0.0010053250002783898,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5"
+    },
+    {
+      "compute_seconds": 0.0015340029999606486,
+      "setup_seconds": 0.0014686290001009183,
+      "working_dps": 128,
+      "steps": 3,
+      "backend": "recurrence",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "matching_digits": 40,
+      "integer_part_matches": true,
+      "absolute_digits": 40,
+      "accuracy_score": 40.65611502383973,
+      "absolute_error_upper": "2.20742001559e-41",
+      "precision_capped": false,
+      "verification_cap": 113,
+      "value": "3.14159265358979323846264338327950288419719147357526172125337042831704237661789758296590074061385500788860832492960",
+      "value_truncated": false,
+      "reference_terms": [
+        104,
+        31
+      ],
+      "verification_seconds": 0.0004822320001949265,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5"
+    },
+    {
+      "compute_seconds": 0.0007655160002286721,
+      "setup_seconds": 0.000706788000115921,
+      "working_dps": 154,
+      "steps": 4,
+      "backend": "recurrence",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "matching_digits": 53,
+      "integer_part_matches": true,
+      "absolute_digits": 54,
+      "accuracy_score": 54.55851355432187,
+      "absolute_error_upper": "2.76367166369e-55",
+      "precision_capped": false,
+      "verification_cap": 139,
+      "value": "3.1415926535897932384626433832795028841971693993751058212513117586766610353045716691837752386495064069794800632215206377143321153921220022716",
+      "value_truncated": false,
+      "reference_terms": [
+        123,
+        36
+      ],
+      "verification_seconds": 0.001198078000015812,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5"
+    },
+    {
+      "compute_seconds": 0.0008400839997193543,
+      "setup_seconds": 0.0007633999998688523,
+      "working_dps": 180,
+      "steps": 5,
+      "backend": "recurrence",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "matching_digits": 68,
+      "integer_part_matches": true,
+      "absolute_digits": 68,
+      "accuracy_score": 68.45097577960517,
+      "absolute_error_upper": "3.54017083896e-69",
+      "precision_capped": false,
+      "verification_cap": 165,
+      "value": "3.141592653589793238462643383279502884197169399375105820974944592307819946457047956312065415011199288847726695434696855640288249895034474513923507177414288313674140618",
+      "value_truncated": false,
+      "reference_terms": [
+        141,
+        42
+      ],
+      "verification_seconds": 0.00041913200038834475,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5"
+    },
+    {
+      "compute_seconds": 0.005406246999882569,
+      "setup_seconds": 0.00531360200011477,
+      "working_dps": 206,
+      "steps": 6,
+      "backend": "recurrence",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "matching_digits": 82,
+      "integer_part_matches": true,
+      "absolute_digits": 82,
+      "accuracy_score": 82.33662395894042,
+      "absolute_error_upper": "4.6065526693e-83",
+      "precision_capped": false,
+      "verification_cap": 191,
+      "value": "3.14159265358979323846264338327950288419716939937510582097494459230781640628620899867410035203512504047379662766829228439512131495813096478595467433286438132393352696531633836826793386277032921",
+      "value_truncated": false,
+      "reference_terms": [
+        160,
+        47
+      ],
+      "verification_seconds": 0.0005540050001400232,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5"
+    },
+    {
+      "compute_seconds": 0.0007319149999602814,
+      "setup_seconds": 0.0005899709999539482,
+      "working_dps": 232,
+      "steps": 7,
+      "backend": "recurrence",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "matching_digits": 96,
+      "integer_part_matches": true,
+      "absolute_digits": 96,
+      "accuracy_score": 96.21732991727886,
+      "absolute_error_upper": "6.06275589711e-97",
+      "precision_capped": false,
+      "verification_cap": 217,
+      "value": "3.1415926535897932384626433832795028841971693993751058209749445923078164062862089986280348253421176742577377979593180967446806487413803002690692807543770908433831476572621114441178533744039192419289201366774690310401736",
+      "value_truncated": false,
+      "reference_terms": [
+        178,
+        53
+      ],
+      "verification_seconds": 0.0005874580001545837,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5"
+    },
+    {
+      "compute_seconds": 0.0007206159998531803,
+      "setup_seconds": 0.0005970239999442128,
+      "working_dps": 258,
+      "steps": 8,
+      "backend": "recurrence",
+      "params": {
+        "K": "882*sqrt(6*sqrt(2)+1)",
+        "A": "106983-75037*sqrt(2)",
+        "B": "40*(11133-7300*sqrt(2))",
+        "D": "12**4*(1+sqrt(2))**20*(1+2*sqrt(2))**4*(1+6*sqrt(2))**2"
+      },
+      "matching_digits": 109,
+      "integer_part_matches": true,
+      "absolute_digits": 110,
+      "accuracy_score": 110.0942940794841,
+      "absolute_error_upper": "8.04833269397e-111",
+      "precision_capped": false,
+      "verification_cap": 243,
+      "value": "3.141592653589793238462643383279502884197169399375105820974944592307816406286208998628034825342117067982148086521330639341059299095090223108456442997221391734029257121982737959551017121655477670306468762054124309600186307789841869882229725812415",
+      "value_truncated": false,
+      "reference_terms": [
+        197,
+        58
+      ],
+      "verification_seconds": 0.000439827999798581,
+      "verification": "Exact decimal-prefix comparison against an integer Machin enclosure. Error bound concerns this finite computed value, not a proof of the infinite identity.",
+      "id": "PI-IMG-005",
+      "name": "Kira Kira image, row 5"
+    }
+  ]
+}

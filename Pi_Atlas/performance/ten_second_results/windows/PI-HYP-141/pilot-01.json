@@ -1,0 +1,75 @@
+{
+  "plan": {
+    "backend": "native",
+    "workers": 32,
+    "target": 11871579,
+    "elasticity": 0.76,
+    "first": 0.1,
+    "kernel": "catalogue",
+    "implementation": "FLINT integer-polynomial binary splitting"
+  },
+  "mode": "batch",
+  "run": {
+    "id": "PI-HYP-141",
+    "backend": "native",
+    "implementation": "FLINT integer-polynomial binary splitting",
+    "workers": 32,
+    "strategy": "batch",
+    "budget_ns": 10000000000,
+    "window_start_qpc_ns": 96628002785200,
+    "deadline_qpc_ns": 96638002785200,
+    "pid": 37388,
+    "kill_requested_ns": 10000146900,
+    "joined_ns": 10007049300,
+    "observed_exit_code": -15,
+    "cpu_seconds": 53.234375,
+    "average_cpu_cores": 5.3234375,
+    "rejected_late_messages": 0,
+    "checkpoint_count": 4,
+    "checkpoints": [
+      {
+        "received_ns": 2074300,
+        "steps": 2,
+        "working_dps": 80,
+        "work": 2,
+        "bytes": 47
+      },
+      {
+        "received_ns": 372094300,
+        "steps": 1187157,
+        "working_dps": 113,
+        "work": 1187157,
+        "bytes": 60
+      },
+      {
+        "received_ns": 4406573800,
+        "steps": 13801530,
+        "working_dps": 126,
+        "work": 13801530,
+        "bytes": 66
+      },
+      {
+        "received_ns": 7796301600,
+        "steps": 15733744,
+        "working_dps": 127,
+        "work": 15733744,
+        "bytes": 66
+      }
+    ],
+    "status": "published",
+    "steps": 15733744,
+    "working_dps": 127,
+    "work": 15733744,
+    "last_report_ns": 7796301600,
+    "matching_digits": 2,
+    "verification_places": 256,
+    "integer_part_matches": true,
+    "candidate_mismatch_digit": 2,
+    "pi_mismatch_digit": 1,
+    "certificate_sha256": "ee592654c26d0d38951eef5902c0ce869657ff8b27b90993ecc81a7cb279b820",
+    "certificate_bytes": 74,
+    "verification_seconds": 0.000535300001502037,
+    "started_utc": "2026-12-05T23:19:14.681650+00:00",
+    "finished_utc": "2026-12-05T23:19:25.079637+00:00"
+  }
+}

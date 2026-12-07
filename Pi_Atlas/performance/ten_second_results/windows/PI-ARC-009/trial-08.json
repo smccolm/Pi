@@ -1,0 +1,49 @@
+{
+  "id": "PI-ARC-009",
+  "backend": "native",
+  "implementation": "parallel Euler component sums",
+  "workers": 16,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 72089418661400,
+  "deadline_qpc_ns": 72099418661400,
+  "pid": 26772,
+  "kill_requested_ns": 10000238100,
+  "joined_ns": 10020538800,
+  "observed_exit_code": -15,
+  "cpu_seconds": 19.359375,
+  "average_cpu_cores": 1.9359375,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 1065800,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 46
+    },
+    {
+      "received_ns": 1133164900,
+      "steps": 96521,
+      "working_dps": 136590,
+      "work": 136560,
+      "bytes": 56731
+    }
+  ],
+  "status": "published",
+  "steps": 96521,
+  "working_dps": 136590,
+  "work": 136560,
+  "last_report_ns": 1133164900,
+  "matching_digits": 136576,
+  "verification_places": 196608,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 3,
+  "pi_mismatch_digit": 6,
+  "certificate_sha256": "8144da5b7b960a49ceb5e81b23618b1c7f36e4813972faf4290f58415271df10",
+  "certificate_bytes": 56739,
+  "verification_seconds": 0.00021440000273287296,
+  "started_utc": "2026-12-05T16:30:16.108655+00:00",
+  "finished_utc": "2026-12-05T16:30:26.508838+00:00"
+}

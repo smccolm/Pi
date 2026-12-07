@@ -1,0 +1,67 @@
+[
+  {
+    "id": "PI-HYP-021",
+    "level": 2,
+    "N": 7,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "positive_normalization": true,
+    "D_table": "256*(11 + 8*sqrt(2))**2",
+    "lambda_table": "9/56 - 3*sqrt(2)/56"
+  },
+  {
+    "id": "PI-HYP-022",
+    "level": 2,
+    "N": 15,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "positive_normalization": true,
+    "D_table": "2304*(5 + 4*sqrt(2))**4",
+    "lambda_table": "29/280 - 9*sqrt(2)/280"
+  },
+  {
+    "id": "PI-HYP-023",
+    "level": 2,
+    "N": 23,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "positive_normalization": true,
+    "D_table": "20736*(147 + 104*sqrt(2))**2",
+    "lambda_table": "25/184 - 81*sqrt(2)/1288"
+  },
+  {
+    "id": "PI-HYP-024",
+    "level": 2,
+    "N": 35,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "positive_normalization": true,
+    "D_table": "1016064*(5*sqrt(5) + 8*sqrt(2))**4",
+    "lambda_table": "1543/16120 - 147*sqrt(10)/8060"
+  },
+  {
+    "id": "PI-HYP-025",
+    "level": 2,
+    "N": 71,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "positive_normalization": true,
+    "D_table": "20736*(467539 + 330600*sqrt(2))**2",
+    "lambda_table": "1949011/14174440 - 1110429*sqrt(2)/14174440"
+  }
+]

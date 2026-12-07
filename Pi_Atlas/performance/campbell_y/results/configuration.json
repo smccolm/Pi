@@ -1,0 +1,41 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "exe": "E:\\Pi\\.work\\y-cruncher v0.8.7.9547b\\Binaries\\22-ZN4 ~ Kizuna.exe",
+  "solver_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+  "budget_ns": 10000000000,
+  "repeats": 10,
+  "plans": {
+    "Campbell": {
+      "backend": "native",
+      "workers": 32,
+      "implementation": "y-cruncher Zen 4 finite expression",
+      "width": 4,
+      "schedule": [
+        312,
+        5000
+      ],
+      "stride": 312
+    },
+    "Chudnovsky": {
+      "backend": "native",
+      "workers": 32,
+      "implementation": "y-cruncher Zen 4 finite expression",
+      "width": 8,
+      "schedule": [
+        530,
+        8480
+      ],
+      "stride": 530
+    }
+  },
+  "sources": {
+    "campbell_y\\expression.py": "3cbba61228ea174db9d007876b635d31e5c0e26d837bfc4fda8493363fa9543a",
+    "campbell_y\\solver.py": "41ec49eb9a833dc620d55c01b9d03ca58b4ae5b7fd0905369edcaffda9ae2eb2",
+    "campbell_y\\benchmark_pair.py": "f2ef7d7fe3c450c30af4a7ec6d5517246707e3197c3e680493f5534f156c6bde",
+    "cutoff.py": "9d32ba4fe194e97163a0d95577a923eee806d6bdbe3490fdd5a934539404cc6a",
+    "ten_verify.py": "248dc9afaee95193b8b33c1a6f71af328ed40a0e86147cce85f9dac39d2ac2df",
+    "campbell\\formula.py": "27513e7884d311416915eaeb2e739ffff13cb4d0f3324cc26484aba2f24ada8c",
+    "chudnovsky\\external.py": "aaef96c3e5030ac3e2b164b56e7c198399eacc7bf758d7e0740e7639de11e385"
+  },
+  "score": "Matching consecutive decimal places after the decimal point in the last on-time dyadic."
+}

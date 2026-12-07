@@ -1,0 +1,56 @@
+{
+  "id": "PI-INT-002",
+  "backend": "cuda",
+  "implementation": "CUDA parallel compensated binary64",
+  "workers": 1,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 98586316869000,
+  "deadline_qpc_ns": 98596316869000,
+  "pid": 33748,
+  "kill_requested_ns": 10000107100,
+  "joined_ns": 10048775800,
+  "observed_exit_code": -15,
+  "cpu_seconds": 10.03125,
+  "average_cpu_cores": 1.003125,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 3,
+  "checkpoints": [
+    {
+      "received_ns": 3177000,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 7
+    },
+    {
+      "received_ns": 642181900,
+      "steps": 15108469680,
+      "working_dps": 163,
+      "work": 15108469680,
+      "bytes": 7
+    },
+    {
+      "received_ns": 8514762400,
+      "steps": 186653880479,
+      "working_dps": 176,
+      "work": 186653880479,
+      "bytes": 7
+    }
+  ],
+  "status": "published",
+  "steps": 186653880479,
+  "working_dps": 176,
+  "work": 186653880479,
+  "last_report_ns": 8514762400,
+  "matching_digits": 15,
+  "verification_places": 384,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 5,
+  "pi_mismatch_digit": 2,
+  "certificate_sha256": "5d87ad769568e3b025d8ba8a18b017565b8e5c5d73ea7f981c2e39c3b4407b7f",
+  "certificate_bytes": 15,
+  "verification_seconds": 9.639999188948423e-05,
+  "started_utc": "2026-12-05T23:51:52.608799+00:00",
+  "finished_utc": "2026-12-05T23:52:03.435024+00:00"
+}

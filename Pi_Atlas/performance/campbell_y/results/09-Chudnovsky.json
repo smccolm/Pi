@@ -1,0 +1,47 @@
+{
+  "id": "Chudnovsky",
+  "backend": "native",
+  "implementation": "y-cruncher Zen 4 finite expression",
+  "workers": 32,
+  "strategy": "fresh-targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 130298463996200,
+  "deadline_qpc_ns": 130308463996200,
+  "pid": 37388,
+  "kill_requested_ns": 10000198100,
+  "joined_ns": 10007691400,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 651320100,
+      "steps": 530,
+      "working_dps": 7537,
+      "work": 6259,
+      "bytes": 3130,
+      "formula_file_sha256": "037955bcfc05b26f0cceddc091280f73f51ca3063902030efb357dc53c64f045"
+    },
+    {
+      "received_ns": 9433186800,
+      "steps": 8480,
+      "working_dps": 120281,
+      "work": 99891,
+      "bytes": 49946,
+      "formula_file_sha256": "8f22a6ddf02a08031c548c50dd8b101ef56e84a5affcb7a6543b3461a7a2a1e4"
+    }
+  ],
+  "status": "published",
+  "steps": 8480,
+  "working_dps": 120281,
+  "work": 99891,
+  "last_report_ns": 9433186800,
+  "certificate_sha256": "e5fb53e47adf128c127b2ee6e1e2ecbf79d618dc4cbf4741e131929486982fb8",
+  "trial": 9,
+  "started_utc": "2026-12-06T08:40:23.744394+00:00",
+  "matching_digits": 120261,
+  "verification_places": 131072,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 9,
+  "pi_mismatch_digit": 4
+}

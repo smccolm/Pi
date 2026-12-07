@@ -1,0 +1,544 @@
+{
+  "research_date": "2026-12-05",
+  "catalogue_count": 226,
+  "bailey_72": [
+    {
+      "source": "S02",
+      "formula_number": 1,
+      "status": "represented",
+      "catalogue_id": "PI-CLS-001"
+    },
+    {
+      "source": "S02",
+      "formula_number": 2,
+      "status": "represented",
+      "catalogue_id": "PI-ARC-001"
+    },
+    {
+      "source": "S02",
+      "formula_number": 3,
+      "status": "represented",
+      "catalogue_id": "PI-ARC-002"
+    },
+    {
+      "source": "S02",
+      "formula_number": 4,
+      "status": "represented",
+      "catalogue_id": "PI-ARC-003"
+    },
+    {
+      "source": "S02",
+      "formula_number": 5,
+      "status": "represented",
+      "catalogue_id": "PI-ARC-004"
+    },
+    {
+      "source": "S02",
+      "formula_number": 6,
+      "status": "represented",
+      "catalogue_id": "PI-ARC-005"
+    },
+    {
+      "source": "S02",
+      "formula_number": 7,
+      "status": "represented",
+      "catalogue_id": "PI-ARC-006"
+    },
+    {
+      "source": "S02",
+      "formula_number": 8,
+      "status": "represented",
+      "catalogue_id": "PI-ARC-007"
+    },
+    {
+      "source": "S02",
+      "formula_number": 9,
+      "status": "represented",
+      "catalogue_id": "PI-ARC-014"
+    },
+    {
+      "source": "S02",
+      "formula_number": 10,
+      "status": "represented",
+      "catalogue_id": "PI-CLS-005"
+    },
+    {
+      "source": "S02",
+      "formula_number": 11,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-017"
+    },
+    {
+      "source": "S02",
+      "formula_number": 12,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-018"
+    },
+    {
+      "source": "S02",
+      "formula_number": 13,
+      "status": "represented",
+      "catalogue_id": "PI-DIG-001"
+    },
+    {
+      "source": "S02",
+      "formula_number": 14,
+      "status": "related regrouping",
+      "catalogue_id": "PI-DIG-002",
+      "note": "The implemented Bellard grouping has different finite block boundaries. This printed regrouping is not counted as a separate entry."
+    },
+    {
+      "source": "S02",
+      "formula_number": 15,
+      "status": "represented",
+      "catalogue_id": "PI-DIG-003"
+    },
+    {
+      "source": "S02",
+      "formula_number": 16,
+      "status": "represented",
+      "catalogue_id": "PI-DIG-004"
+    },
+    {
+      "source": "S02",
+      "formula_number": 17,
+      "status": "represented",
+      "catalogue_id": "PI-DIG-005"
+    },
+    {
+      "source": "S02",
+      "formula_number": 18,
+      "status": "represented",
+      "catalogue_id": "PI-DIG-006"
+    },
+    {
+      "source": "S02",
+      "formula_number": 19,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-001"
+    },
+    {
+      "source": "S02",
+      "formula_number": 20,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-002"
+    },
+    {
+      "source": "S02",
+      "formula_number": 21,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-003"
+    },
+    {
+      "source": "S02",
+      "formula_number": 22,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-004"
+    },
+    {
+      "source": "S02",
+      "formula_number": 23,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-005"
+    },
+    {
+      "source": "S02",
+      "formula_number": 24,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-006"
+    },
+    {
+      "source": "S02",
+      "formula_number": 25,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-007"
+    },
+    {
+      "source": "S02",
+      "formula_number": 26,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-008"
+    },
+    {
+      "source": "S02",
+      "formula_number": 27,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-009"
+    },
+    {
+      "source": "S02",
+      "formula_number": 28,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-010"
+    },
+    {
+      "source": "S02",
+      "formula_number": 29,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-011"
+    },
+    {
+      "source": "S02",
+      "formula_number": 30,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-012"
+    },
+    {
+      "source": "S02",
+      "formula_number": 31,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-013"
+    },
+    {
+      "source": "S02",
+      "formula_number": 32,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-014"
+    },
+    {
+      "source": "S02",
+      "formula_number": 33,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-015"
+    },
+    {
+      "source": "S02",
+      "formula_number": 34,
+      "status": "quarantined: printed lower index fails",
+      "note": "Both the author PDF and journal HTML print n=0. Exact rational tail bounds prove the resulting putative value of pi exceeds 4; see audit_source_expressions.py. Starting at n=1 removes exactly the constant term and agrees numerically; this potential repair is not silently substituted for the source.",
+      "candidate_repair": "n=1 instead of n=0",
+      "missing_constant": 5692
+    },
+    {
+      "source": "S02",
+      "formula_number": 35,
+      "status": "quarantined: printed lower index fails",
+      "note": "Both the author PDF and journal HTML print n=0. Exact rational tail bounds prove the resulting putative value of pi exceeds 4; see audit_source_expressions.py. Starting at n=1 removes exactly the constant term and agrees numerically; this potential repair is not silently substituted for the source.",
+      "candidate_repair": "n=1 instead of n=0",
+      "missing_constant": 7517
+    },
+    {
+      "source": "S02",
+      "formula_number": 36,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-002"
+    },
+    {
+      "source": "S02",
+      "formula_number": 37,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-008"
+    },
+    {
+      "source": "S02",
+      "formula_number": 38,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-010"
+    },
+    {
+      "source": "S02",
+      "formula_number": 39,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-012"
+    },
+    {
+      "source": "S02",
+      "formula_number": 40,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-013"
+    },
+    {
+      "source": "S02",
+      "formula_number": 41,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-014"
+    },
+    {
+      "source": "S02",
+      "formula_number": 42,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-009"
+    },
+    {
+      "source": "S02",
+      "formula_number": 43,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-011"
+    },
+    {
+      "source": "S02",
+      "formula_number": 44,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-015"
+    },
+    {
+      "source": "S02",
+      "formula_number": 45,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-019"
+    },
+    {
+      "source": "S02",
+      "formula_number": 46,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-020"
+    },
+    {
+      "source": "S02",
+      "formula_number": 47,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-141"
+    },
+    {
+      "source": "S02",
+      "formula_number": 48,
+      "status": "represented",
+      "catalogue_id": "PI-HYP-001"
+    },
+    {
+      "source": "S02",
+      "formula_number": 49,
+      "status": "represented",
+      "catalogue_id": "PI-BIN-018"
+    },
+    {
+      "source": "S02",
+      "formula_number": 50,
+      "status": "queued: proof-status review",
+      "note": "Almkvist–Guillera inverse-square series. Author lecture material labels related formulas conjectural. A current proof and exact normalization have not been established in this audit; no assertion that it remains unproved today."
+    },
+    {
+      "source": "S02",
+      "formula_number": 51,
+      "status": "represented",
+      "catalogue_id": "PI-INT-001"
+    },
+    {
+      "source": "S02",
+      "formula_number": 52,
+      "status": "represented",
+      "catalogue_id": "PI-INT-002"
+    },
+    {
+      "source": "S02",
+      "formula_number": 53,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 54,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 55,
+      "status": "represented",
+      "catalogue_id": "PI-INT-004"
+    },
+    {
+      "source": "S02",
+      "formula_number": 56,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 57,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 58,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 59,
+      "status": "queued: pi-free computational formulation",
+      "note": "Printed integration limit is pi/2; a pi-free transformation and explicit approximation sequence are required before admission."
+    },
+    {
+      "source": "S02",
+      "formula_number": 60,
+      "status": "queued: pi-free computational formulation",
+      "note": "Printed integration limit is pi/2; a pi-free transformation and explicit approximation sequence are required before admission."
+    },
+    {
+      "source": "S02",
+      "formula_number": 61,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 62,
+      "status": "represented",
+      "catalogue_id": "PI-INT-005"
+    },
+    {
+      "source": "S02",
+      "formula_number": 63,
+      "status": "equivalent integral",
+      "catalogue_id": "PI-INT-003",
+      "note": "Substitution x=u squared reduces this gamma integral to the Gaussian integral already implemented."
+    },
+    {
+      "source": "S02",
+      "formula_number": 64,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 65,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 66,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 67,
+      "status": "queued: quadrature implementation",
+      "note": "Located integral identity. Endpoint treatment, extraction of pi and numerical rule have not yet been implemented and verified."
+    },
+    {
+      "source": "S02",
+      "formula_number": 68,
+      "status": "represented",
+      "catalogue_id": "PI-ITR-001"
+    },
+    {
+      "source": "S02",
+      "formula_number": 69,
+      "status": "represented",
+      "catalogue_id": "PI-ITR-002"
+    },
+    {
+      "source": "S02",
+      "formula_number": 70,
+      "status": "represented",
+      "catalogue_id": "PI-ITR-003"
+    },
+    {
+      "source": "S02",
+      "formula_number": 71,
+      "status": "represented",
+      "catalogue_id": "PI-ITR-004"
+    },
+    {
+      "source": "S02",
+      "formula_number": 72,
+      "status": "represented",
+      "catalogue_id": "PI-ITR-005"
+    }
+  ],
+  "bailey_status_counts": {
+    "represented": 55,
+    "related regrouping": 1,
+    "quarantined: printed lower index fails": 2,
+    "queued: proof-status review": 1,
+    "queued: quadrature implementation": 10,
+    "queued: pi-free computational formulation": 2,
+    "equivalent integral": 1
+  },
+  "language_routes": [
+    {
+      "language": "English",
+      "route": "Author papers, journals, arXiv and DLMF; references followed backward and forward",
+      "result": "Implemented modular, binomial, correction, iteration and convolution records; exact locators are in the catalogue."
+    },
+    {
+      "language": "Latin",
+      "route": "Euler archive, De summis serierum reciprocarum, E41",
+      "url": "https://scholarlycommons.pacific.edu/euler-works/41/",
+      "result": "Historical source trail for the reciprocal-power family. A translation is not an additional identity."
+    },
+    {
+      "language": "Chinese",
+      "query": "圆周率 刘徽 割圆术 祖冲之 迭代 公式",
+      "url": "https://zh.wikisource.org/zh-hans/劉徽割圓術",
+      "result": "Read a primary-text transcription of Liu Hui circle division. Its polygon-doubling mechanism is related to the existing polygon family; no claim that all historical algorithms are identical. Chinese searches also led to Sun papers, which are written in English."
+    },
+    {
+      "language": "French",
+      "route": "UNISCIEL course, numerical series, Example 2",
+      "url": "https://uel.unisciel.fr/mathematiques/serie/serie_ch01/co/apprendre_20.html",
+      "result": "Integrated binomial series admitted as PI-ARC-015; equivalent geometric identities are cross-related."
+    },
+    {
+      "language": "Japanese",
+      "route": "National Diet Library, Edo mathematics, pi column",
+      "url": "https://www.ndl.go.jp/math/s1/c4.html",
+      "result": "Historical discovery trail for wasan and polygon/radical methods. Primary wasan manuscripts remain unexamined; no extra entry is credited from this secondary exhibit."
+    },
+    {
+      "language": "German",
+      "query": "Kreiszahl Lambert Kettenbruch arctan Euler Original",
+      "result": "Continued-fraction leads. Implementations are grounded in the explicit NIST equations, not the search summaries."
+    },
+    {
+      "language": "Russian",
+      "query": "формулы числа пи быстро сходящиеся ряды Борвейн",
+      "result": "Discovery search did not establish an additional primary-source identity in this pass; no claimed coverage of the Russian corpus."
+    },
+    {
+      "language": "Persian",
+      "query": "کاشانی رساله محیطیه",
+      "result": "Historical leads for al-Kashi. Original Arabic/Persian manuscripts and their exact sequences remain in the research queue; no executable entry claimed from these search results."
+    },
+    {
+      "language": "Sanskrit and Malayalam tradition, through an English study",
+      "route": "Krishnachandran 2024, verses, translations and rationales",
+      "url": "https://arxiv.org/html/2405.11134v1",
+      "result": "Three Madhava corrections and two explicitly later extensions implemented. This is not a claim of an independent philological reading of the manuscripts."
+    }
+  ],
+  "research_queue": [
+    {
+      "id": "RQ-001",
+      "source": "S24",
+      "scope": "Tables 12–54, higher modular levels; Table 55 coefficient constructions",
+      "work": "Generate and validate the appropriate coefficient sequences, not the level-1–4 Pochhammer coefficients. One level-7 example is implemented; the remainder are not counted."
+    },
+    {
+      "id": "RQ-002",
+      "source": "S27,S28,S29",
+      "scope": "Full Sun theorem lists and separate conjecture lists",
+      "work": "The six implemented proved examples are a starting subset. Audit theorem numbers, transformations and current proof status before admitting further members."
+    },
+    {
+      "id": "RQ-003",
+      "source": "S26",
+      "scope": "Quintic, septic and other higher-order algorithms",
+      "work": "Verify pi-free initial values, branches, cancellation and step equivalences. Do not inflate counts by grouping repeated updates."
+    },
+    {
+      "id": "RQ-004",
+      "source": "S02",
+      "scope": "Remaining quadrature and inverse-square candidates",
+      "work": "The 72-row coverage ledger names each missing implementation or unresolved expression."
+    },
+    {
+      "id": "RQ-005",
+      "source": "historical primary manuscripts",
+      "scope": "Wasan, Arabic/Persian, and additional Chinese and Indian texts",
+      "work": "Trace exact recurrences and translations, separate approximations from convergent methods, and compare the finite approximation sequences."
+    },
+    {
+      "id": "RQ-006",
+      "source": "S03,S09",
+      "scope": "Computer backends and parallel crossover",
+      "work": "Quadratic-field splitting, persistent workers, optimized multiplication, adaptive precision and memory measurement. New backends keep the identity ID."
+    }
+  ],
+  "scope": "This is a completed, reproducible expansion pass over named sources, not an exhaustive inventory across all languages or time."
+}

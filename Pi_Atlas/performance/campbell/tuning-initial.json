@@ -1,0 +1,122 @@
+[
+  {
+    "n": 1280,
+    "workers": 32,
+    "block": 32,
+    "groups": 64,
+    "method": "generic",
+    "coefficients_s": 0.11143360000278335,
+    "sum_and_reciprocal_s": 0.21878289998858236,
+    "seconds": 0.33262590000231285
+  },
+  {
+    "n": 1280,
+    "workers": 16,
+    "block": 12,
+    "groups": 64,
+    "method": "blocks",
+    "coefficients_s": 0.11212140000134241,
+    "sum_and_reciprocal_s": 0.10373449999315199,
+    "seconds": 0.2186158999975305
+  },
+  {
+    "n": 1280,
+    "workers": 32,
+    "block": 12,
+    "groups": 64,
+    "method": "blocks",
+    "coefficients_s": 0.1018266000028234,
+    "sum_and_reciprocal_s": 0.09076389999245293,
+    "seconds": 0.19756800000322983
+  },
+  {
+    "n": 1280,
+    "workers": 32,
+    "block": 32,
+    "groups": 64,
+    "method": "blocks",
+    "coefficients_s": 0.10097520000999793,
+    "sum_and_reciprocal_s": 0.12684499999159016,
+    "seconds": 0.2358348000125261
+  },
+  {
+    "n": 1280,
+    "workers": 32,
+    "block": 64,
+    "groups": 96,
+    "method": "blocks",
+    "coefficients_s": 0.10082320000219624,
+    "sum_and_reciprocal_s": 0.21732780001184437,
+    "seconds": 0.3255038999923272
+  },
+  {
+    "n": 1280,
+    "workers": 16,
+    "block": 32,
+    "groups": 32,
+    "method": "blocks",
+    "coefficients_s": 0.10274250000657048,
+    "sum_and_reciprocal_s": 0.12272509999456815,
+    "seconds": 0.23315590000129305
+  },
+  {
+    "n": 4200,
+    "workers": 32,
+    "block": 32,
+    "groups": 64,
+    "method": "generic",
+    "coefficients_s": 0.3797651000058977,
+    "sum_and_reciprocal_s": 1.6179562000033911,
+    "seconds": 2.002580400003353
+  },
+  {
+    "n": 4200,
+    "workers": 16,
+    "block": 12,
+    "groups": 64,
+    "method": "blocks",
+    "coefficients_s": 0.4394636999932118,
+    "sum_and_reciprocal_s": 0.7044542000076035,
+    "seconds": 1.1464208999968832
+  },
+  {
+    "n": 4200,
+    "workers": 32,
+    "block": 12,
+    "groups": 64,
+    "method": "blocks",
+    "coefficients_s": 0.44642429999657907,
+    "sum_and_reciprocal_s": 0.463987700000871,
+    "seconds": 0.9156274999986636
+  },
+  {
+    "n": 4200,
+    "workers": 32,
+    "block": 32,
+    "groups": 64,
+    "method": "blocks",
+    "coefficients_s": 0.4478910000034375,
+    "sum_and_reciprocal_s": 0.6982590999978129,
+    "seconds": 1.1541346000012709
+  },
+  {
+    "n": 4200,
+    "workers": 32,
+    "block": 64,
+    "groups": 96,
+    "method": "blocks",
+    "coefficients_s": 0.45373660000041127,
+    "sum_and_reciprocal_s": 1.1208723000017926,
+    "seconds": 1.5831584999978077
+  },
+  {
+    "n": 4200,
+    "workers": 16,
+    "block": 32,
+    "groups": 32,
+    "method": "blocks",
+    "coefficients_s": 0.44954970000253525,
+    "sum_and_reciprocal_s": 0.7799604000028921,
+    "seconds": 1.2365293999901041
+  }
+]

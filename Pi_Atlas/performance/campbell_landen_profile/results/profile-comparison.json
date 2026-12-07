@@ -1,0 +1,252 @@
+{
+  "terms": 1880000,
+  "matched_hex_places": 240243357,
+  "baseline": {
+    "profile": "baseline",
+    "hex_places": 240243357,
+    "working_dps": 289281706,
+    "stages_seconds": {
+      "formula_generation": 0.006743100006133318,
+      "launch_and_allocation": 1.2920270999893546,
+      "algebraic_seed": 3.417818799993256,
+      "quartic_recurrence": 10.491160900011891,
+      "terminal_and_final": 2.152227100013988,
+      "write_hex": 0.26001989998621866,
+      "convert_decimal": 0.37583509998512454,
+      "decimal_write_and_exit": 0.9231545000220649
+    },
+    "time_to_hex_seconds": 17.619996900000842,
+    "time_to_exit_seconds": 18.91898650000803,
+    "operations": {
+      "InvSqrt(5)...": {
+        "count": 1,
+        "seconds": 0.186
+      },
+      "InvSqrt(13)...": {
+        "count": 1,
+        "seconds": 0.183
+      },
+      "InvSqrt(17)...": {
+        "count": 1,
+        "seconds": 0.188
+      },
+      "Large Multiply...": {
+        "count": 24,
+        "seconds": 2.709000000000001
+      },
+      "Shift...": {
+        "count": 24,
+        "seconds": 0.016
+      },
+      "Small Divide...": {
+        "count": 8,
+        "seconds": 0.11699999999999999
+      },
+      "Radical x^(-1/3)...": {
+        "count": 1,
+        "seconds": 0.419
+      },
+      "Inverting...": {
+        "count": 12,
+        "seconds": 2.477
+      },
+      "Large Square...": {
+        "count": 30,
+        "seconds": 2.1069999999999998
+      },
+      "Large Invsqrt...": {
+        "count": 1,
+        "seconds": 0.354
+      },
+      "Radical x^(-1/4)...": {
+        "count": 9,
+        "seconds": 4.599
+      },
+      "InvSqrt(3315)...": {
+        "count": 1,
+        "seconds": 0.181
+      }
+    },
+    "checkpoint_sha256": "ef34923a82c26a7c0ab0ea4464dc305a42d8b8d231e9ad3f3e0a5132b2b7cde5",
+    "engine_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51"
+  },
+  "optimized": {
+    "profile": "optimized",
+    "hex_places": 240243357,
+    "working_dps": 289281706,
+    "stages_seconds": {
+      "formula_generation": 0.006403699982911348,
+      "launch_and_allocation": 1.3014995999983512,
+      "algebraic_seed": 3.3037196999939624,
+      "quartic_recurrence": 8.958494700025767,
+      "terminal_and_final": 2.130413299979409,
+      "write_hex": 0.26001920000999235,
+      "convert_decimal": 0.34148189998813905,
+      "decimal_write_and_exit": 0.9244127999991179
+    },
+    "time_to_hex_seconds": 15.960550199990394,
+    "time_to_exit_seconds": 17.22644489997765,
+    "operations": {
+      "InvSqrt(5)...": {
+        "count": 1,
+        "seconds": 0.177
+      },
+      "InvSqrt(13)...": {
+        "count": 1,
+        "seconds": 0.182
+      },
+      "InvSqrt(17)...": {
+        "count": 1,
+        "seconds": 0.183
+      },
+      "Large Multiply...": {
+        "count": 13,
+        "seconds": 1.369
+      },
+      "Shift...": {
+        "count": 26,
+        "seconds": 0.024
+      },
+      "Small Divide...": {
+        "count": 9,
+        "seconds": 0.136
+      },
+      "Radical x^(-1/3)...": {
+        "count": 1,
+        "seconds": 0.399
+      },
+      "Inverting...": {
+        "count": 13,
+        "seconds": 2.5540000000000003
+      },
+      "Large Square...": {
+        "count": 39,
+        "seconds": 2.533
+      },
+      "Large Invsqrt...": {
+        "count": 1,
+        "seconds": 0.324
+      },
+      "Radical x^(-1/4)...": {
+        "count": 9,
+        "seconds": 4.224
+      },
+      "InvSqrt(3315)...": {
+        "count": 1,
+        "seconds": 0.179
+      }
+    },
+    "checkpoint_sha256": "ef34923a82c26a7c0ab0ea4464dc305a42d8b8d231e9ad3f3e0a5132b2b7cde5",
+    "engine_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+    "terms": 1880000,
+    "elliptic_updates": 9,
+    "tasks": 28,
+    "smt": true
+  },
+  "matched_precision_chudnovsky": {
+    "profile": "chudnovsky",
+    "hex_places": 240243357,
+    "working_dps": 289281706,
+    "stages_seconds": {
+      "formula_generation": 9.00006853044033e-07,
+      "launch_and_allocation": 0.3263697999936994,
+      "binary_splitting": 3.8532699000206776,
+      "final_arithmetic": 0.5643928999779746,
+      "write_hex": 0.2612191000080202,
+      "convert_decimal": 0.36165790000814013,
+      "decimal_write_and_exit": 0.6571680000051856
+    },
+    "time_to_hex_seconds": 5.005252600007225,
+    "time_to_exit_seconds": 6.024078500020551,
+    "operations": {
+      "Series CommonP2B3...  20,398,336 terms  (Expansion Factor = 2.585)": {
+        "count": 1,
+        "seconds": 3.853
+      },
+      "Large Division...": {
+        "count": 1,
+        "seconds": 0.263
+      },
+      "InvSqrt(10005)...": {
+        "count": 1,
+        "seconds": 0.182
+      },
+      "Large Multiply...": {
+        "count": 1,
+        "seconds": 0.119
+      }
+    },
+    "checkpoint_sha256": "bd0cd453419e2d3d6d786b23ef7cc981ca558760e956b24c080ac1c39acf93db",
+    "engine_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51"
+  },
+  "matched_profile_bytes": true,
+  "optimized_profile_witness": {
+    "matching_digits": 289281658,
+    "first_mismatch_position": 289281659,
+    "candidate_digit": 9,
+    "pi_digit": 7,
+    "verification_places": 289281754,
+    "finite_tail_relative_error_upper": 1.7621627728747717e-147
+  },
+  "frozen_plan": {
+    "backend": "native",
+    "implementation": "Campbell finite sum using unscaled-10, terminal block 2",
+    "workers": 16,
+    "seed_terms": 750,
+    "target": 2060000,
+    "stride": 257500,
+    "method": "unscaled-10",
+    "block": 2,
+    "tasks": 28,
+    "framework": "taskqueue",
+    "allocator": "malloc",
+    "smt": true
+  },
+  "previous_20s_best": 289281658,
+  "new_20s_best": 316978838,
+  "new_20s_median": 316978838.0,
+  "verified_ranking": [
+    {
+      "id": "PI-HYP-018",
+      "name": "Chudnovsky",
+      "best": 823618067,
+      "median": 823618067.0,
+      "minimum": 823618067,
+      "mean_correct_digits_per_second": 41180903.35,
+      "median_receipt_seconds": 18.59264435,
+      "target_receipts": 10
+    },
+    {
+      "id": "PI-HYP-017",
+      "name": "Ramanujan 1914 equation 44 (1103 series)",
+      "best": 605672351,
+      "median": 605672351.0,
+      "minimum": 605672351,
+      "mean_correct_digits_per_second": 30283617.55,
+      "median_receipt_seconds": 18.60629375,
+      "target_receipts": 10
+    },
+    {
+      "id": "PI-HYP-012",
+      "name": "Ramanujan 1914 equation 39",
+      "best": 499709792,
+      "median": 499709792.0,
+      "minimum": 499709792,
+      "mean_correct_digits_per_second": 24985489.6,
+      "median_receipt_seconds": 18.399128150000003,
+      "target_receipts": 10
+    },
+    {
+      "id": "Campbell-13260",
+      "name": "Campbell\u2019s 153-digit-per-term series",
+      "best": 316978838,
+      "median": 316978838.0,
+      "minimum": 316978838,
+      "mean_correct_digits_per_second": 15848941.9,
+      "median_receipt_seconds": 18.315431750000002,
+      "target_receipts": 10
+    }
+  ],
+  "raw_trials": "comparison.json",
+  "report_sha256": "34bbc3bae1f80b9b9a5da5f33acd57ea797cc3abfd1725de22ce471ce1a8cab1"
+}

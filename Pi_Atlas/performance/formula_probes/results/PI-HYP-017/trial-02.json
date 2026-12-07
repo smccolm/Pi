@@ -1,0 +1,45 @@
+{
+  "id": "PI-HYP-017",
+  "backend": "native",
+  "implementation": "Ramanujan (1910) on Zen 4 Kizuna",
+  "workers": 32,
+  "strategy": "fresh targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 139171720218900,
+  "deadline_qpc_ns": 139181720218900,
+  "pid": 33548,
+  "kill_requested_ns": 10000119200,
+  "joined_ns": 10008671400,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 187752600,
+      "steps": 45282,
+      "working_dps": 361236,
+      "work": 300000,
+      "bytes": 150001
+    },
+    {
+      "received_ns": 8814306900,
+      "steps": 36278061,
+      "working_dps": 289590856,
+      "work": 240500000,
+      "bytes": 120250001
+    }
+  ],
+  "status": "published",
+  "steps": 36278061,
+  "working_dps": 289590856,
+  "work": 240500000,
+  "last_report_ns": 8814306900,
+  "certificate_sha256": "4dafa693131896c2425f4f39ad549f6624b1ff8ca72c86f974c28735c4dbee0c",
+  "trial": 2,
+  "started_utc": "2026-12-06T11:08:16.820186+00:00",
+  "matching_digits": 289590856,
+  "first_mismatch_position": 289590857,
+  "candidate_digit": 1,
+  "pi_digit": 5,
+  "verification_places": 289590904
+}

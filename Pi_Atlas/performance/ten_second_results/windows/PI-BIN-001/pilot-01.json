@@ -1,0 +1,75 @@
+{
+  "plan": {
+    "backend": "native",
+    "workers": 32,
+    "target": 4548553,
+    "elasticity": 0.76,
+    "first": 0.1,
+    "kernel": "catalogue",
+    "implementation": "FLINT integer-polynomial binary splitting"
+  },
+  "mode": "batch",
+  "run": {
+    "id": "PI-BIN-001",
+    "backend": "native",
+    "implementation": "FLINT integer-polynomial binary splitting",
+    "workers": 32,
+    "strategy": "batch",
+    "budget_ns": 10000000000,
+    "window_start_qpc_ns": 73320405991600,
+    "deadline_qpc_ns": 73330405991600,
+    "pid": 34396,
+    "kill_requested_ns": 10000156600,
+    "joined_ns": 10015996500,
+    "observed_exit_code": -15,
+    "cpu_seconds": 91.265625,
+    "average_cpu_cores": 9.1265625,
+    "rejected_late_messages": 0,
+    "checkpoint_count": 4,
+    "checkpoints": [
+      {
+        "received_ns": 1915200,
+        "steps": 2,
+        "working_dps": 80,
+        "work": 2,
+        "bytes": 1
+      },
+      {
+        "received_ns": 489631700,
+        "steps": 755518,
+        "working_dps": 454885,
+        "work": 454855,
+        "bytes": 188900
+      },
+      {
+        "received_ns": 4390503700,
+        "steps": 7040123,
+        "working_dps": 4238594,
+        "work": 4238564,
+        "bytes": 1760051
+      },
+      {
+        "received_ns": 8925899900,
+        "steps": 8025735,
+        "working_dps": 4831992,
+        "work": 4831962,
+        "bytes": 2006455
+      }
+    ],
+    "status": "published",
+    "steps": 8025735,
+    "working_dps": 4831992,
+    "work": 4831962,
+    "last_report_ns": 8925899900,
+    "matching_digits": 4831962,
+    "verification_places": 4849664,
+    "integer_part_matches": true,
+    "candidate_mismatch_digit": 3,
+    "pi_mismatch_digit": 6,
+    "certificate_sha256": "3e76f3961715bdee89afa63bfb91b015abfb46cefd186766af465bab85b708bf",
+    "certificate_bytes": 2006463,
+    "verification_seconds": 0.3816135000088252,
+    "started_utc": "2026-12-05T16:50:47.075098+00:00",
+    "finished_utc": "2026-12-05T16:50:57.879080+00:00"
+  }
+}

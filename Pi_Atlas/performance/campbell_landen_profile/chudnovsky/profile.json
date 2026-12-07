@@ -1,0 +1,36 @@
+{
+  "profile": "chudnovsky",
+  "hex_places": 240243357,
+  "working_dps": 289281706,
+  "stages_seconds": {
+    "formula_generation": 9.00006853044033e-07,
+    "launch_and_allocation": 0.3263697999936994,
+    "binary_splitting": 3.8532699000206776,
+    "final_arithmetic": 0.5643928999779746,
+    "write_hex": 0.2612191000080202,
+    "convert_decimal": 0.36165790000814013,
+    "decimal_write_and_exit": 0.6571680000051856
+  },
+  "time_to_hex_seconds": 5.005252600007225,
+  "time_to_exit_seconds": 6.024078500020551,
+  "operations": {
+    "Series CommonP2B3...  20,398,336 terms  (Expansion Factor = 2.585)": {
+      "count": 1,
+      "seconds": 3.853
+    },
+    "Large Division...": {
+      "count": 1,
+      "seconds": 0.263
+    },
+    "InvSqrt(10005)...": {
+      "count": 1,
+      "seconds": 0.182
+    },
+    "Large Multiply...": {
+      "count": 1,
+      "seconds": 0.119
+    }
+  },
+  "checkpoint_sha256": "bd0cd453419e2d3d6d786b23ef7cc981ca558760e956b24c080ac1c39acf93db",
+  "engine_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51"
+}

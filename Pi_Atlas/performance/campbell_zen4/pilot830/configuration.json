@@ -1,0 +1,51 @@
+{
+  "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+  "physical_core_masks": [
+    "0x3",
+    "0xc",
+    "0x30",
+    "0xc0",
+    "0x300",
+    "0xc00",
+    "0x3000",
+    "0xc000",
+    "0x30000",
+    "0xc0000",
+    "0x300000",
+    "0xc00000",
+    "0x3000000",
+    "0xc000000",
+    "0x30000000",
+    "0xc0000000"
+  ],
+  "exe": "E:\\Pi\\.work\\y-cruncher v0.8.7.9547b\\Binaries\\22-ZN4 ~ Kizuna.exe",
+  "exe_sha256": "63413c70bf143ee50f86016157baf4ebe89eb4032bcaf2f0406b8f215479ee51",
+  "budget_ns": 10000000000,
+  "repeats": 1,
+  "pilot": true,
+  "plan": {
+    "backend": "native",
+    "implementation": "Campbell finite sum via specialized elliptic recurrence",
+    "workers": 16,
+    "target": 830000,
+    "stride": 103750,
+    "seed_terms": 750,
+    "smt": false,
+    "squared": true,
+    "tasks": 0
+  },
+  "sources": {
+    "campbell_zen4\\coretrace.py": "d59f98debb6cf86cbb0c1296a627e9d2696ac1b0a6e81252debcb666d779c053",
+    "campbell_zen4\\field.py": "f54274520497cd56324da2da1b48d37e55dd684a81e379db3791aaf3b4d82f4d",
+    "campbell_zen4\\kizuna.py": "98c2ccf8c76d25373a84144edb848eb888439c98de69263ebada2b98f0cf3c4d",
+    "campbell_zen4\\run.py": "13707e382bd015e8459345946656fdb793da1d8fce48fa565ea7601caf274f53",
+    "campbell_zen4\\special.py": "3071937f9360e0a69dab4d314e51e90ff796125d106231e9c743065507d6de91",
+    "campbell_zen4\\verify_identity.py": "3ce259f58016d728d3456d50b5e4cf77a4cc50285ae637fa3307d094d001eee2",
+    "cutoff.py": "9d32ba4fe194e97163a0d95577a923eee806d6bdbe3490fdd5a934539404cc6a",
+    "ten_verify.py": "248dc9afaee95193b8b33c1a6f71af328ed40a0e86147cce85f9dac39d2ac2df",
+    "campbell\\formula.py": "27513e7884d311416915eaeb2e739ffff13cb4d0f3324cc26484aba2f24ada8c",
+    "campbell\\check_formula.py": "e6b3578a98e09f773a57be999e0fefe285e8adc2a2b307401b27ac299d3f3ce3",
+    "campbell_y\\expression.py": "3cbba61228ea174db9d007876b635d31e5c0e26d837bfc4fda8493363fa9543a",
+    "chudnovsky\\external.py": "aaef96c3e5030ac3e2b164b56e7c198399eacc7bf758d7e0740e7639de11e385"
+  }
+}

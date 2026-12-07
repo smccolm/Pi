@@ -1,0 +1,45 @@
+{
+  "id": "PI-ITR-002",
+  "backend": "native",
+  "implementation": "Atlas Gauss-Legendre finite iteration on Zen 4 Kizuna",
+  "workers": 32,
+  "strategy": "fresh targets",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 139286547508800,
+  "deadline_qpc_ns": 139296547508800,
+  "pid": 39028,
+  "kill_requested_ns": 10000011000,
+  "joined_ns": 10009459900,
+  "observed_exit_code": -15,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 2,
+  "checkpoints": [
+    {
+      "received_ns": 225883600,
+      "steps": 18,
+      "working_dps": 361236,
+      "work": 300000,
+      "bytes": 150001
+    },
+    {
+      "received_ns": 8276074000,
+      "steps": 26,
+      "working_dps": 105360499,
+      "work": 87500000,
+      "bytes": 43750001
+    }
+  ],
+  "status": "published",
+  "steps": 26,
+  "working_dps": 105360499,
+  "work": 87500000,
+  "last_report_ns": 8276074000,
+  "certificate_sha256": "17bdc639941315ecb29252d3512248d5b22d0c3d24b4f125e4273b90f83e0bd1",
+  "trial": 2,
+  "started_utc": "2026-12-06T11:10:11.642694+00:00",
+  "matching_digits": 105360498,
+  "first_mismatch_position": 105360499,
+  "candidate_digit": 1,
+  "pi_digit": 4,
+  "verification_places": 105360547
+}

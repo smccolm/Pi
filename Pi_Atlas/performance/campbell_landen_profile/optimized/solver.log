@@ -1,0 +1,394 @@
+Running from console...
+
+Checking processor/OS features...
+
+Required Features:
+    x64, ABM, BMI1, BMI2, ADX,
+    SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2,
+    AVX, FMA3, AVX2,
+    AVX512-(F/CD/VL/BW/DQ/IFMA/VBMI/VBMI2/GFNI)
+
+
+
+Reading Hardware Topology...
+
+Logical Cores:
+    0-31
+
+Physical Cores:
+    even{0-30}
+
+NUMA Node 0:
+    0-31
+
+Scheduling Group 0:
+    0-31
+
+
+
+Opening: : E:\Pi\Pi_Atlas\performance\campbell_landen_profile\optimized\formula.cfg
+
+
+
+
+
+Custom Compute a Constant
+
+  1     Constant:   Pi
+  2     Algorithm:  Campbell 13260 elliptic finite sum
+
+  3     Decimal Digits:         289,281,826
+  4     Hexadecimal Digits:     240,243,357
+
+  5     Digit Output:           Compressed YCD (.ycd)
+  6     Verify Output:          Disabled
+
+  7     Computation Mode:       Ram Only
+  8     Multi-Threading:        Task Queue  ->  28 / ? / 32  (all cores)
+
+  9     Logical Memory Needed:  8.65 GiB     C malloc()
+        Logical Disk Needed:     0 bytes  +   231 MiB for output
+
+ 20/21  Load/Save Configuration File
+
+  0     Start Computation!
+
+
+Constant:   Pi
+Algorithm:  Campbell 13260 elliptic finite sum
+
+Decimal Digits:       289,281,826
+Hexadecimal Digits:   240,243,357
+
+Computation Mode:     Ram Only
+Multi-Threading:      Task Queue  ->  28 / ? / 32  (all cores)
+
+Start Time: Sun Dec  6 05:37:00 2026
+
+Working Memory...  8.64 GiB  (spread: 100%/1)
+Twiddle Tables...  11.2 MiB  (spread: 100%/1)
+
+Begin Computation:
+
+InvSqrt(5)...
+Time:    0.177 seconds  ( 0.003 minutes )
+InvSqrt(13)...
+Time:    0.182 seconds  ( 0.003 minutes )
+InvSqrt(17)...
+Time:    0.183 seconds  ( 0.003 minutes )
+Large Multiply...
+Time:    0.107 seconds  ( 0.002 minutes )
+Large Multiply...
+Time:    0.107 seconds  ( 0.002 minutes )
+Large Multiply...
+Time:    0.105 seconds  ( 0.002 minutes )
+Large Multiply...
+Time:    0.105 seconds  ( 0.002 minutes )
+
+Shift...
+Time:    0.004 seconds  ( 0.000 minutes )
+Small Divide...
+Time:    0.015 seconds  ( 0.000 minutes )
+Small Divide...
+Time:    0.015 seconds  ( 0.000 minutes )
+Small Divide...
+Time:    0.015 seconds  ( 0.000 minutes )
+Radical x^(-1/3)...
+Time:    0.399 seconds  ( 0.007 minutes )
+Inverting...
+Time:    0.195 seconds  ( 0.003 minutes )
+Large Square...
+Time:    0.067 seconds  ( 0.001 minutes )
+
+Small Divide...
+Time:    0.016 seconds  ( 0.000 minutes )
+Large Invsqrt...
+Time:    0.324 seconds  ( 0.005 minutes )
+
+Shift...
+Time:    0.004 seconds  ( 0.000 minutes )
+Small Divide...
+Time:    0.016 seconds  ( 0.000 minutes )
+Small Divide...
+Time:    0.014 seconds  ( 0.000 minutes )
+Small Divide...
+Time:    0.015 seconds  ( 0.000 minutes )
+
+Inverting...
+Time:    0.198 seconds  ( 0.003 minutes )
+
+Large Multiply...
+Time:    0.105 seconds  ( 0.002 minutes )
+Large Multiply...
+Time:    0.104 seconds  ( 0.002 minutes )
+Small Divide...
+Time:    0.015 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.004 seconds  ( 0.000 minutes )
+
+Radical x^(-1/4)...
+Time:    0.473 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.193 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.068 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.066 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Radical x^(-1/4)...
+Time:    0.470 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.197 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.066 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+
+Radical x^(-1/4)...
+Time:    0.473 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.194 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.066 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Radical x^(-1/4)...
+Time:    0.469 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.193 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.066 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.062 seconds  ( 0.001 minutes )
+
+Radical x^(-1/4)...
+Time:    0.464 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.193 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Radical x^(-1/4)...
+Time:    0.467 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.198 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.063 seconds  ( 0.001 minutes )
+
+Radical x^(-1/4)...
+Time:    0.466 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.194 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.069 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+
+Radical x^(-1/4)...
+Time:    0.469 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.193 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.067 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.062 seconds  ( 0.001 minutes )
+
+Radical x^(-1/4)...
+Time:    0.473 seconds  ( 0.008 minutes )
+Inverting...
+Time:    0.202 seconds  ( 0.003 minutes )
+
+Large Square...
+Time:    0.066 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.066 seconds  ( 0.001 minutes )
+
+Large Square...
+Time:    0.066 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.065 seconds  ( 0.001 minutes )
+
+Shift...
+Time:    0.004 seconds  ( 0.000 minutes )
+Inverting...
+Time:    0.202 seconds  ( 0.003 minutes )
+Large Multiply...
+Time:    0.106 seconds  ( 0.002 minutes )
+Shift...
+Time:    0.004 seconds  ( 0.000 minutes )
+Large Square...
+Time:    0.067 seconds  ( 0.001 minutes )
+Large Square...
+Time:    0.064 seconds  ( 0.001 minutes )
+
+Small Divide...
+Time:    0.015 seconds  ( 0.000 minutes )
+Shift...
+Time:    0.004 seconds  ( 0.000 minutes )
+Large Multiply...
+Time:    0.108 seconds  ( 0.002 minutes )
+Large Multiply...
+Time:    0.102 seconds  ( 0.002 minutes )
+InvSqrt(3315)...
+Time:    0.179 seconds  ( 0.003 minutes )
+
+Large Multiply...
+Time:    0.106 seconds  ( 0.002 minutes )
+
+Large Multiply...
+Time:    0.105 seconds  ( 0.002 minutes )
+
+Large Multiply...
+Time:    0.103 seconds  ( 0.002 minutes )
+
+Large Multiply...
+Time:    0.106 seconds  ( 0.002 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+Shift...
+Time:    0.000 seconds  ( 0.000 minutes )
+Inverting...
+Time:    0.202 seconds  ( 0.003 minutes )
+
+Pi:  14.393 seconds  ( 0.240 minutes )
+
+Writing Hexadecimal Digits:
+Time:    0.260 seconds  ( 0.004 minutes )
+Base Converting:
+Time:    0.341 seconds  ( 0.006 minutes )
+Writing Decimal Digits:
+Time:    0.264 seconds  ( 0.004 minutes )
+
+Start Time: Sun Dec  6 05:37:00 2026
+End Time:   Sun Dec  6 05:37:17 2026
+
+Total Computation Time:     14.734 seconds  ( 0.246 minutes )
+Start-to-End Wall Time:     16.421 seconds  ( 0.274 minutes )
+
+CPU Utilization:         2214.15 %  +   38.28 % kernel overhead
+Multi-core Efficiency:     69.19 %  +    1.20 % kernel overhead
+
+Last Decimal Digits:  Pi
+7518447045 6429068585 5047138619 6795371568 3569071092  :  289,281,800
+4489369191 5456975359 695465
+
+Spot Check: Unavailable - Digit file not found.
+
+Program:              y-cruncher v0.8.7 Build 9547-icx
+Tuning Profile:       Windows/22-ZN4 ~ Kizuna => Kizuna (20241023)
+Processor(s):         AMD Ryzen 9 7950X 16-Core Processor 
+Topology:             32 threads / 16 cores / 1 socket / 1 NUMA node
+Usable Memory:        67,756,347,392 (63.1 GiB)
+Est. CPU Frequency:   5,449,486,712 Hz
+
+Validation File: Pi - 20261206-053717.txt
+

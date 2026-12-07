@@ -1,0 +1,91 @@
+{
+  "id": "PI-ARC-007",
+  "backend": "native",
+  "implementation": "Integer-polynomial binary splitting per rational component",
+  "workers": 16,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 71761729941700,
+  "deadline_qpc_ns": 71771729941700,
+  "pid": 36752,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10007752300,
+  "observed_exit_code": -15,
+  "cpu_seconds": 10.015625,
+  "average_cpu_cores": 1.0015625,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 8,
+  "checkpoints": [
+    {
+      "received_ns": 1277100,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 47
+    },
+    {
+      "received_ns": 78003900,
+      "steps": 203933,
+      "working_dps": 97319,
+      "work": 97289,
+      "bytes": 40424
+    },
+    {
+      "received_ns": 965604800,
+      "steps": 1359423,
+      "working_dps": 648628,
+      "work": 648598,
+      "bytes": 269350
+    },
+    {
+      "received_ns": 2006157000,
+      "steps": 1549737,
+      "working_dps": 739431,
+      "work": 739401,
+      "bytes": 307055
+    },
+    {
+      "received_ns": 3237690900,
+      "steps": 1766697,
+      "working_dps": 842947,
+      "work": 842917,
+      "bytes": 350039
+    },
+    {
+      "received_ns": 4716110200,
+      "steps": 2014030,
+      "working_dps": 960955,
+      "work": 960925,
+      "bytes": 399041
+    },
+    {
+      "received_ns": 6464610000,
+      "steps": 2295990,
+      "working_dps": 1095484,
+      "work": 1095454,
+      "bytes": 454903
+    },
+    {
+      "received_ns": 8536035500,
+      "steps": 2617424,
+      "working_dps": 1248847,
+      "work": 1248817,
+      "bytes": 518586
+    }
+  ],
+  "status": "published",
+  "steps": 2617424,
+  "working_dps": 1248847,
+  "work": 1248817,
+  "last_report_ns": 8536035500,
+  "matching_digits": 1248834,
+  "verification_places": 1310720,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 7,
+  "pi_mismatch_digit": 9,
+  "certificate_sha256": "bc0191b2325695192b51f632f6b19dc91d0330dd9bc1afdeb6ae1882b073d11a",
+  "certificate_bytes": 518594,
+  "verification_seconds": 0.001220100006321445,
+  "started_utc": "2026-12-05T16:24:48.414681+00:00",
+  "finished_utc": "2026-12-05T16:24:58.809708+00:00"
+}

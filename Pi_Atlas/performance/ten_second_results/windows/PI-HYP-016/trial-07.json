@@ -1,0 +1,56 @@
+{
+  "id": "PI-HYP-016",
+  "backend": "native",
+  "implementation": "FLINT integer-polynomial binary splitting",
+  "workers": 32,
+  "strategy": "batch",
+  "budget_ns": 10000000000,
+  "window_start_qpc_ns": 80703585826700,
+  "deadline_qpc_ns": 80713585826700,
+  "pid": 29972,
+  "kill_requested_ns": 10000000100,
+  "joined_ns": 10010401300,
+  "observed_exit_code": -15,
+  "cpu_seconds": 86.53125,
+  "average_cpu_cores": 8.653125,
+  "rejected_late_messages": 0,
+  "checkpoint_count": 3,
+  "checkpoints": [
+    {
+      "received_ns": 1700000,
+      "steps": 2,
+      "working_dps": 80,
+      "work": 2,
+      "bytes": 47
+    },
+    {
+      "received_ns": 441753900,
+      "steps": 413411,
+      "working_dps": 1650040,
+      "work": 1650010,
+      "bytes": 685178
+    },
+    {
+      "received_ns": 5173668300,
+      "steps": 4185300,
+      "working_dps": 16704669,
+      "work": 16704639,
+      "bytes": 6936477
+    }
+  ],
+  "status": "published",
+  "steps": 4185300,
+  "working_dps": 16704669,
+  "work": 16704639,
+  "last_report_ns": 5173668300,
+  "matching_digits": 16704666,
+  "verification_places": 16711680,
+  "integer_part_matches": true,
+  "candidate_mismatch_digit": 3,
+  "pi_mismatch_digit": 0,
+  "certificate_sha256": "9d0bb98499624724625a00ca832043c0c5f598748a6fd16dfb5dc4b01c589039",
+  "certificate_bytes": 6936485,
+  "verification_seconds": 1.232188000009046,
+  "started_utc": "2026-12-05T18:53:50.272004+00:00",
+  "finished_utc": "2026-12-05T18:54:01.914028+00:00"
+}
